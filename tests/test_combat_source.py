@@ -4,7 +4,7 @@ import time
 import unittest
 from unittest.mock import patch
 
-from combat_source import fetch_snapshot, is_fresh, save_run_status, status_label, parse_page_snapshot
+from combat_source import fetch_snapshot, is_fresh, save_run_status, status_label, parse_page_snapshot, fetch_page_snapshot
 
 
 class FakeResponse:
@@ -35,6 +35,34 @@ class SourceFetchTests(unittest.TestCase):
         ]) as mocked, patch("combat_source.time.sleep"):
             result = fetch_snapshot(595, 621, previous, parser)
         return result, mocked.call_count
+
+    def test_large_html_flight_script_is_not_truncated(self):
+        # Synthetic fixture reproduces the observed large Qin/Zhuge page.
+        # No browser session content or personal data is included.
+        import io
+        summary = {"battles": 200, "uniqueGovernors": 20,
+                   "killPointsGained": 1230, "killPointsLost": 1000,
+                   "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
+                   "tps": 46, "hps": 1}
+        data = {"generatedAtMs": 1796000000000,
+                "pairing": {"primaryCommanderId": 509, "secondaryCommanderId": 179},
+                "ranges": {"7d": {"scenarios": {"openField": {"summary": summary}}}},
+                "padding": "x" * (8 * 1024 * 1024)}
+        flight = "a:" + json.dumps(["$", "$L2d", None, {"data": data}])
+        html = ("<script>self.__next_f.push(" + json.dumps([1, flight]) + ")</script>").encode()
+        self.assertGreater(len(html), 8 * 1024 * 1024)
+        response = io.BytesIO(html)
+        response.status = 200
+        with patch("combat_source.urlopen", return_value=response):
+            self.assertEqual(fetch_page_snapshot(509, 179)["tradePercent"], 123.0)
+
+    def test_html_limit_raises_explicit_error(self):
+        import io
+        response = io.BytesIO(b"x" * 17)
+        response.status = 200
+        with patch("combat_source.MAX_HTML_BYTES", 16), patch("combat_source.urlopen", return_value=response):
+            with self.assertRaisesRegex(ValueError, "exceeds 16 bytes"):
+                fetch_page_snapshot(509, 179)
 
     def test_nextjs_page_matches_weighted_trade(self):
         summary = {"battles": 1044316, "uniqueGovernors": 4733,

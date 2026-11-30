@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
 MAX_FRESH_AGE_HOURS = 8
+MAX_HTML_BYTES = 32 * 1024 * 1024
 ENDPOINT = "https://rokbattles.com/proxy/v2/global/combat-lab"
 
 
@@ -250,7 +251,12 @@ def fetch_page_snapshot(primary, secondary):
     with urlopen(request, timeout=35) as response:
         if response.status != 200:
             raise ValueError(f"HTML HTTP {response.status}")
-        html = response.read(8 * 1024 * 1024).decode("utf-8")
+        # Large pair pages can exceed 8 MiB inside a single Flight script.
+        # Read through EOF, with a bounded limit and an explicit overflow error.
+        raw = response.read(MAX_HTML_BYTES + 1)
+        if len(raw) > MAX_HTML_BYTES:
+            raise ValueError(f"HTML response exceeds {MAX_HTML_BYTES} bytes; refusing truncated JSON")
+        html = raw.decode("utf-8")
     return parse_page_snapshot(html, primary, secondary)
 
 def site_age_hours(generated_ms):
