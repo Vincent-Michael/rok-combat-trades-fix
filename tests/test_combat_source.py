@@ -52,6 +52,19 @@ class SourceFetchTests(unittest.TestCase):
         self.assertEqual(result["tradePercent"], 139.5559)
         self.assertEqual(result["dps"], 458.421)
 
+    def test_independent_legacy_script_without_newline(self):
+        summary = {"battles": 200, "uniqueGovernors": 20,
+                   "killPointsGained": 1230, "killPointsLost": 1000,
+                   "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
+                   "tps": 46, "hps": 1}
+        data = {"generatedAtMs": 1796000000000,
+                "pairing": {"primaryCommanderId": 509, "secondaryCommanderId": 179},
+                "ranges": {"7d": {"scenarios": {"openField": {"summary": summary}}}}}
+        def script(row):
+            return "<script>self.__next_f.push(" + json.dumps([1, row]) + ")</script>"
+        html = script("1:" + json.dumps({"foo": "bar"})) + script("a:" + json.dumps(["$", "$L2d", None, {"data": data}]))
+        self.assertEqual(parse_page_snapshot(html, 509, 179)["tradePercent"], 123.0)
+
     def test_split_flight_chunks_nested_data_and_unrelated_rows(self):
         summary = {"battles": 200, "uniqueGovernors": 20,
                    "killPointsGained": 1230, "killPointsLost": 1000,

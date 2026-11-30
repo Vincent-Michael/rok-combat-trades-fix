@@ -91,7 +91,7 @@ def _objects(value):
             stack.extend(v for v in item if isinstance(v, (dict, list)))
 
 
-def parse_page_snapshot(html, primary, secondary):
+def _parse_fragmented_page_snapshot(html, primary, secondary):
     """Find exact pairing + 7d/Open Field summary in any JSON Flight row."""
     finder = _FlightScripts()
     finder.feed(html)
@@ -134,6 +134,73 @@ def parse_page_snapshot(html, primary, secondary):
     if matches:
         return max(matches, key=lambda x: x["generatedAtMs"])
     raise ValueError(f"No matching 7d/Open field Next.js data found ({len(finder.chunks)} chunks, {len(records)} JSON rows)")
+
+
+class _LegacyFlightScripts(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_script = False
+        self.scripts = []
+    def handle_starttag(self, tag, attrs):
+        self.in_script = tag == "script"
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_script = False
+    def handle_data(self, data):
+        if self.in_script and "self.__next_f.push(" in data and "generatedAtMs" in data:
+            self.scripts.append(data)
+
+
+def _parse_legacy_page_snapshot(html, primary, secondary):
+    """Read the exact 7d/Open field summary embedded in Next.js Flight HTML."""
+    finder = _LegacyFlightScripts()
+    finder.feed(html)
+    for script in finder.scripts:
+        start = script.find("self.__next_f.push(")
+        raw = script[start + len("self.__next_f.push("):].rstrip()
+        if not raw.endswith(")"):
+            continue
+        flight = json.loads(raw[:-1])
+        if not isinstance(flight, list) or len(flight) < 2 or not isinstance(flight[1], str):
+            continue
+        payload = flight[1]
+        if ":" not in payload:
+            continue
+        tree = json.loads(payload.split(":", 1)[1])
+        if not isinstance(tree, list) or len(tree) < 4 or not isinstance(tree[3], dict):
+            continue
+        data = tree[3].get("data", {})
+        pairing = data.get("pairing", {})
+        if (pairing.get("primaryCommanderId"), pairing.get("secondaryCommanderId")) != (primary, secondary):
+            continue
+        summary = data["ranges"]["7d"]["scenarios"]["openField"]["summary"]
+        stamp = int(data["generatedAtMs"])
+        if stamp <= 0:
+            raise ValueError("Invalid site generation timestamp")
+        gained, lost = int(summary["killPointsGained"]), int(summary["killPointsLost"])
+        trade = round(float(summary["weightedTradePercent"]), 4)
+        return {
+            "generatedAtMs": stamp,
+            "generatedAtUTC": datetime.fromtimestamp(stamp / 1000, timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+            "primary": primary, "secondary": secondary,
+            "battles": int(summary["battles"]),
+            "uniqueGovernors": int(summary["uniqueGovernors"]),
+            "killPointsGained": gained, "killPointsLost": lost,
+            "tradePercent": trade,
+            "dps": round(float(summary["dps"]), 3),
+            "sps": round(float(summary["sps"]), 3),
+            "tps": round(float(summary["tps"]), 3),
+            "hps": round(float(summary["hps"]), 3),
+        }
+    raise ValueError("No matching 7d/Open field Next.js data found")
+
+
+def parse_page_snapshot(html, primary, secondary):
+    """Preserve the previously proven per-script parser before trying fragments."""
+    try:
+        return _parse_legacy_page_snapshot(html, primary, secondary)
+    except (ValueError, KeyError, TypeError, AttributeError, IndexError, OverflowError):
+        return _parse_fragmented_page_snapshot(html, primary, secondary)
 
 
 def fetch_page_snapshot(primary, secondary):
