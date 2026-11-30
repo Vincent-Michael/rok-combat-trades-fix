@@ -123,7 +123,7 @@ def main():
     for name, p, s, *_ in PAIRS:
         key = f"{p}-{s}"
         prior = store["snapshots"].get(key)
-        data, status, err = fetch(p, s, prior.get('generatedAtMs') if prior else None)
+        data, status, err = fetch(p, s, prior.get('generatedAtMs') if prior else None, prior)
         if data:
             data["checkedAtUTC"] = now
             if prior is None or data["generatedAtMs"] != prior["generatedAtMs"]:

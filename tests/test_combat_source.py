@@ -52,6 +52,36 @@ class SourceFetchTests(unittest.TestCase):
         self.assertEqual(result["tradePercent"], 139.5559)
         self.assertEqual(result["dps"], 458.421)
 
+    def test_split_flight_chunks_nested_data_and_unrelated_rows(self):
+        summary = {"battles": 200, "uniqueGovernors": 20,
+                   "killPointsGained": 1230, "killPointsLost": 1000,
+                   "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
+                   "tps": 46, "hps": 1}
+        data = {"generatedAtMs": 1796000000000,
+                "pairing": {"primaryCommanderId": 509, "secondaryCommanderId": 179},
+                "ranges": {"7d": {"scenarios": {"openField": {"summary": "$c"}}}}}
+        wrong = dict(data, pairing={"primaryCommanderId": 179, "secondaryCommanderId": 509},
+                     generatedAtMs=1796000001000)
+        flight = ("1:I[1,2]\n" + "a:" + json.dumps({"nested": [{"data": wrong}, {"data": data}]})
+                  + "\nc:" + json.dumps(summary) + "\n")
+        chunks = [flight[i:i+37] for i in range(0, len(flight), 37)]
+        html = "".join("<script>self.__next_f.push(" + json.dumps([1, chunk]) + ");</script>"
+                       for chunk in chunks)
+        result = parse_page_snapshot(html, 509, 179)
+        self.assertEqual(result["tradePercent"], 123.0)
+        self.assertEqual(result["generatedAtMs"], 1796000000000)
+        with self.assertRaises(ValueError):
+            parse_page_snapshot(html, 509, 6)
+
+    def test_html_retry_recovers_without_api(self):
+        now = int(time.time() * 1000)
+        snapshot = parser({"generatedAtMs": now}, 509, 179)
+        with patch("combat_source.fetch_page_snapshot", side_effect=[ValueError("partial HTML"), snapshot]) as page, patch("combat_source.urlopen") as api, patch("combat_source.time.sleep"):
+            result = fetch_snapshot(509, 179, now - 1000, parser)
+        self.assertEqual(result, (snapshot, "new", None))
+        self.assertEqual(page.call_count, 2)
+        api.assert_not_called()
+
     def test_new_generation_skips_retries_when_fresh(self):
         now = int(time.time() * 1000)
         (data, status, error), attempts = self.check([now], now - 60_000)

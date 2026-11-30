@@ -1,8 +1,16 @@
 name: RoK Combat Trades
 
-# The only configured trigger is workflow_dispatch, called by cron-job.org
+# Scheduled workflow_dispatch is called by cron-job.org
 # at 01:50, 09:50 and 17:50 Europe/Berlin.
 on:
+  push:
+    branches: [main]
+    paths:
+      - combat_source.py
+      - monitor_*.py
+      - tests/**
+      - scripts/should_collect.py
+      - .github/workflows/monitor.yml
   workflow_dispatch:
     inputs:
       force_refresh:
@@ -33,7 +41,7 @@ jobs:
       - name: Skip completed reporting windows
         id: gate
         env:
-          FORCE_REFRESH: ${{ inputs.force_refresh || 'false' }}
+          FORCE_REFRESH: ${{ github.event_name == 'push' || inputs.force_refresh || 'false' }}
         run: python3 scripts/should_collect.py
 
       - uses: actions/setup-python@v6
