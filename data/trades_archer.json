@@ -14,7 +14,7 @@
       "sps": 67.573,
       "tps": 45.591,
       "hps": 1.571,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "509-179": {
       "generatedAtMs": 1795941334319,
@@ -46,7 +46,7 @@
       "sps": 50.225,
       "tps": 82.762,
       "hps": 60.705,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "611-6": {
       "generatedAtMs": 1796027797470,
@@ -62,7 +62,7 @@
       "sps": 66.508,
       "tps": 92.296,
       "hps": 89.074,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "611-187": {
       "generatedAtMs": 1796027797470,
@@ -78,7 +78,7 @@
       "sps": 49.118,
       "tps": 80.827,
       "hps": 64.969,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "187-179": {
       "generatedAtMs": 1796027797470,
@@ -94,7 +94,7 @@
       "sps": 41.41,
       "tps": 71.423,
       "hps": 2.041,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "187-611": {
       "generatedAtMs": 1796027797470,
@@ -110,7 +110,7 @@
       "sps": 43.462,
       "tps": 68.977,
       "hps": 66.721,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "179-187": {
       "generatedAtMs": 1796027797470,
@@ -126,7 +126,7 @@
       "sps": 47.779,
       "tps": 103.228,
       "hps": 3.357,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "179-459": {
       "generatedAtMs": 1796027797470,
@@ -142,7 +142,7 @@
       "sps": 38.671,
       "tps": 71.993,
       "hps": 1.572,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     },
     "187-186": {
       "generatedAtMs": 1796027797470,
@@ -158,7 +158,7 @@
       "sps": 41.302,
       "tps": 80.645,
       "hps": 5.029,
-      "checkedAtUTC": "2026-11-30T09:16:20Z"
+      "checkedAtUTC": "2026-11-30T10:08:40Z"
     }
   },
   "history": [
@@ -4618,39 +4618,39 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-11-30T10:04:48Z",
-  "lastRunSuccessCount": 0,
+  "lastCheckedAtUTC": "2026-11-30T10:08:40Z",
+  "lastRunSuccessCount": 9,
   "lastErrors": {
-    "509-6": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "509-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); attempt 1: HTTP 403",
-    "611-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "611-6": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "611-187": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "187-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "187-186": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "187-611": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "179-187": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
-    "179-459": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403"
+    "509-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); attempt 1: HTTP 403"
   },
   "lastRunNewCount": 0,
-  "lastRunUnchangedCount": 0,
-  "lastRunFailureCount": 10,
-  "lastRunFreshCount": 0,
+  "lastRunUnchangedCount": 9,
+  "lastRunFailureCount": 1,
+  "lastRunFreshCount": 9,
   "lastRunStaleCount": 1,
   "lastWarnings": {
-    "509-179": "Retained last verified snapshot; retrieval failed; STALE (>8h)"
+    "509-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "509-179": "Retained last verified snapshot; retrieval failed; STALE (>8h)",
+    "611-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-186": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-611": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-459": "Site-generated snapshot UNCHANGED; within 8h"
   },
   "lastRunStatuses": {
-    "509-6": "error",
+    "509-6": "unchanged",
     "509-179": "error",
-    "611-179": "error",
-    "611-6": "error",
-    "611-187": "error",
-    "187-179": "error",
-    "187-186": "error",
-    "187-611": "error",
-    "179-187": "error",
-    "179-459": "error"
+    "611-179": "unchanged",
+    "611-6": "unchanged",
+    "611-187": "unchanged",
+    "187-179": "unchanged",
+    "187-186": "unchanged",
+    "187-611": "unchanged",
+    "179-187": "unchanged",
+    "179-459": "unchanged"
   },
   "lastRunRevisedCount": 0
 }
