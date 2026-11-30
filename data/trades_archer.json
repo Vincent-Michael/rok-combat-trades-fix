@@ -4618,30 +4618,39 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-11-30T09:16:20Z",
-  "lastRunSuccessCount": 9,
+  "lastCheckedAtUTC": "2026-11-30T10:04:48Z",
+  "lastRunSuccessCount": 0,
   "lastErrors": {
-    "509-179": "HTML source: ValueError: No matching 7d/Open field Next.js data found; attempt 1: HTTPError: HTTP Error 403: Forbidden; attempt 2: HTTPError: HTTP Error 403: Forbidden; attempt 3: HTTPError: HTTP Error 403: Forbidden"
+    "509-6": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "509-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); attempt 1: HTTP 403",
+    "611-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "611-6": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "611-187": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "187-179": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "187-186": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "187-611": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "179-187": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403",
+    "179-459": "HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (15 chunks, 47 JSON rows); attempt 1: HTTP 403"
   },
-  "lastRunNewCount": 9,
+  "lastRunNewCount": 0,
   "lastRunUnchangedCount": 0,
-  "lastRunFailureCount": 1,
-  "lastRunFreshCount": 9,
+  "lastRunFailureCount": 10,
+  "lastRunFreshCount": 0,
   "lastRunStaleCount": 1,
   "lastWarnings": {
     "509-179": "Retained last verified snapshot; retrieval failed; STALE (>8h)"
   },
   "lastRunStatuses": {
-    "509-6": "new",
+    "509-6": "error",
     "509-179": "error",
-    "611-179": "new",
-    "611-6": "new",
-    "611-187": "new",
-    "187-179": "new",
-    "187-186": "new",
-    "187-611": "new",
-    "179-187": "new",
-    "179-459": "new"
+    "611-179": "error",
+    "611-6": "error",
+    "611-187": "error",
+    "187-179": "error",
+    "187-186": "error",
+    "187-611": "error",
+    "179-187": "error",
+    "179-459": "error"
   },
   "lastRunRevisedCount": 0
 }
