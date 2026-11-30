@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 """ROK Battles Combat Lab infantry monitor; Python 3.10+, standard library only."""
 import json
-import os
 import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import HTTPError, URLError
 from combat_source import fetch_snapshot, save_run_status, status_label, report_status_summary
 
 # Manual data-refresh trigger: retain 7d/Open field setting.

@@ -1,10 +1,19 @@
 """Regression tests: stale, unchanged, newer and failed Combat Lab responses."""
+import io
 import json
 import time
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError
 
-from combat_source import fetch_snapshot, is_fresh, save_run_status, status_label, parse_page_snapshot, fetch_page_snapshot
+from combat_source import (
+    fetch_page_snapshot,
+    fetch_snapshot,
+    is_fresh,
+    parse_page_snapshot,
+    save_run_status,
+    status_label,
+)
 
 
 class FakeResponse:
@@ -30,7 +39,7 @@ def parser(payload, primary, secondary):
 
 class SourceFetchTests(unittest.TestCase):
     def check(self, values, previous):
-        with patch("combat_source.fetch_page_snapshot", side_effect=ValueError("fixture has no HTML")) as page_mock, patch("combat_source.urlopen", side_effect=[
+        with patch("combat_source.fetch_page_snapshot", side_effect=ValueError("fixture has no HTML")), patch("combat_source.urlopen", side_effect=[
             FakeResponse(v) if isinstance(v, int) else v for v in values
         ]) as mocked, patch("combat_source.time.sleep"):
             result = fetch_snapshot(595, 621, previous, parser)
@@ -39,7 +48,6 @@ class SourceFetchTests(unittest.TestCase):
     def test_large_html_flight_script_is_not_truncated(self):
         # Synthetic fixture reproduces the observed large Qin/Zhuge page.
         # No browser session content or personal data is included.
-        import io
         summary = {"battles": 200, "uniqueGovernors": 20,
                    "killPointsGained": 1230, "killPointsLost": 1000,
                    "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
@@ -57,7 +65,6 @@ class SourceFetchTests(unittest.TestCase):
             self.assertEqual(fetch_page_snapshot(509, 179)["tradePercent"], 123.0)
 
     def test_html_limit_raises_explicit_error(self):
-        import io
         response = io.BytesIO(b"x" * 17)
         response.status = 200
         with patch("combat_source.MAX_HTML_BYTES", 16), patch("combat_source.urlopen", return_value=response):
@@ -137,6 +144,24 @@ class SourceFetchTests(unittest.TestCase):
         self.assertEqual(result, (snapshot, "new", None))
         self.assertEqual(page.call_count, 2)
         api.assert_not_called()
+
+    def test_html_access_denied_stops_without_api_request(self):
+        forbidden = HTTPError("https://rokbattles.com", 403, "Forbidden", {}, None)
+        with patch("combat_source.fetch_page_snapshot", side_effect=forbidden) as page, patch("combat_source.urlopen") as api:
+            snapshot, status, error = fetch_snapshot(509, 179, None, parser)
+        self.assertIsNone(snapshot)
+        self.assertEqual(status, "error")
+        self.assertIn("403", error)
+        page.assert_called_once()
+        api.assert_not_called()
+
+    def test_same_generation_revision_ignores_checked_timestamp(self):
+        now = int(time.time() * 1000)
+        snapshot = parser({"generatedAtMs": now}, 509, 179)
+        previous = dict(snapshot, checkedAtUTC="earlier")
+        with patch("combat_source.fetch_page_snapshot", return_value=snapshot):
+            self.assertEqual(fetch_snapshot(509, 179, now, parser, previous)[1], "unchanged")
+            self.assertEqual(fetch_snapshot(509, 179, now, parser, dict(previous, generatedAtUTC="old"))[1], "revised")
 
     def test_new_generation_skips_retries_when_fresh(self):
         now = int(time.time() * 1000)

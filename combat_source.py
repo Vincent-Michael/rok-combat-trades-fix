@@ -7,16 +7,15 @@ Never replace a verified snapshot with a response carrying an older generation t
 import json
 import math
 import time
-from html.parser import HTMLParser
 from datetime import datetime, timezone
+from html.parser import HTMLParser
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
 
 MAX_FRESH_AGE_HOURS = 8
 MAX_HTML_BYTES = 32 * 1024 * 1024
 ENDPOINT = "https://rokbattles.com/proxy/v2/global/combat-lab"
-
 
 
 class _FlightScripts(HTMLParser):
@@ -95,6 +94,28 @@ def _objects(value):
             stack.extend(v for v in item if isinstance(v, (dict, list)))
 
 
+def _build_snapshot(data, summary, primary, secondary):
+    """Normalize source metrics for the shared 7d/Open Field snapshot schema."""
+    stamp = int(data["generatedAtMs"])
+    if stamp <= 0:
+        raise ValueError("Invalid site generation timestamp")
+    return {
+        "generatedAtMs": stamp,
+        "generatedAtUTC": datetime.fromtimestamp(
+            stamp / 1000, timezone.utc
+        ).strftime("%Y-%m-%d %H:%M UTC"),
+        "primary": primary,
+        "secondary": secondary,
+        "battles": int(summary["battles"]),
+        "uniqueGovernors": int(summary["uniqueGovernors"]),
+        "killPointsGained": int(summary["killPointsGained"]),
+        "killPointsLost": int(summary["killPointsLost"]),
+        "tradePercent": round(float(summary["weightedTradePercent"]), 4),
+        **{key: round(float(summary[key]), 3)
+           for key in ("dps", "sps", "tps", "hps")},
+    }
+
+
 def _parse_fragmented_page_snapshot(html, primary, secondary):
     """Find exact pairing + 7d/Open Field summary in any JSON Flight row."""
     finder = _FlightScripts()
@@ -114,25 +135,18 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 scenarios = _resolve(window["scenarios"], records)
                 scenario = _resolve(scenarios["openField"], records)
                 summary = _resolve(scenario["summary"], records)
-                stamp = int(data["generatedAtMs"])
-                gained, lost = int(summary["killPointsGained"]), int(summary["killPointsLost"])
-                trade = round(float(summary["weightedTradePercent"]), 4)
-                battles, governors = int(summary["battles"]), int(summary["uniqueGovernors"])
-                if stamp <= 0 or gained < 0 or lost <= 0 or battles < 0 or governors < 0:
+                snapshot = _build_snapshot(data, summary, primary, secondary)
+                gained = snapshot["killPointsGained"]
+                lost = snapshot["killPointsLost"]
+                trade = snapshot["tradePercent"]
+                if gained < 0 or lost <= 0 or snapshot["battles"] < 0 or snapshot["uniqueGovernors"] < 0:
                     continue
                 if not math.isfinite(trade) or abs(trade - gained / lost * 100) >= .2:
                     continue
-                rates = {k: round(float(summary[k]), 3) for k in ("dps", "sps", "tps", "hps")}
-                if not all(math.isfinite(v) and v >= 0 for v in rates.values()):
+                if not all(math.isfinite(snapshot[k]) and snapshot[k] >= 0
+                           for k in ("dps", "sps", "tps", "hps")):
                     continue
-                matches.append({
-                    "generatedAtMs": stamp,
-                    "generatedAtUTC": datetime.fromtimestamp(stamp / 1000, timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-                    "primary": primary, "secondary": secondary,
-                    "battles": battles, "uniqueGovernors": governors,
-                    "killPointsGained": gained, "killPointsLost": lost,
-                    "tradePercent": trade, **rates,
-                })
+                matches.append(snapshot)
             except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
                 continue
     if matches:
@@ -216,24 +230,7 @@ def _parse_legacy_page_snapshot(html, primary, secondary):
         if (pairing.get("primaryCommanderId"), pairing.get("secondaryCommanderId")) != (primary, secondary):
             continue
         summary = data["ranges"]["7d"]["scenarios"]["openField"]["summary"]
-        stamp = int(data["generatedAtMs"])
-        if stamp <= 0:
-            raise ValueError("Invalid site generation timestamp")
-        gained, lost = int(summary["killPointsGained"]), int(summary["killPointsLost"])
-        trade = round(float(summary["weightedTradePercent"]), 4)
-        return {
-            "generatedAtMs": stamp,
-            "generatedAtUTC": datetime.fromtimestamp(stamp / 1000, timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-            "primary": primary, "secondary": secondary,
-            "battles": int(summary["battles"]),
-            "uniqueGovernors": int(summary["uniqueGovernors"]),
-            "killPointsGained": gained, "killPointsLost": lost,
-            "tradePercent": trade,
-            "dps": round(float(summary["dps"]), 3),
-            "sps": round(float(summary["sps"]), 3),
-            "tps": round(float(summary["tps"]), 3),
-            "hps": round(float(summary["hps"]), 3),
-        }
+        return _build_snapshot(data, summary, primary, secondary)
     raise ValueError("No matching 7d/Open field Next.js data found")
 
 
@@ -259,6 +256,7 @@ def fetch_page_snapshot(primary, secondary):
         html = raw.decode("utf-8")
     return parse_page_snapshot(html, primary, secondary)
 
+
 def site_age_hours(generated_ms):
     return max(0.0, (time.time() * 1000 - generated_ms) / 3_600_000)
 
@@ -270,9 +268,9 @@ def is_fresh(snapshot):
 def fetch_snapshot(primary, secondary, previous_generated_ms, parser, previous_snapshot=None):
     """Return (verified snapshot, status, error). Status: new, revised, unchanged, error.
 
-    Try up to three requests with unique cache-busting URLs after the first.
-    A stale source timestamp or unchanged generation time triggers retries, but
-    cannot be refreshed forcibly by query parameters. No data is invented.
+    Try the public HTML page twice, then the JSON endpoint if needed.
+    Stop on explicit access denial or rate limiting. Never replace a snapshot
+    with an older source timestamp; an unchanged source is not an error.
     """
     issues = []
     best = None
@@ -280,7 +278,14 @@ def fetch_snapshot(primary, secondary, previous_generated_ms, parser, previous_s
         try:
             page_snapshot = fetch_page_snapshot(primary, secondary)
             if previous_generated_ms is None or page_snapshot['generatedAtMs'] >= previous_generated_ms:
-                status = 'new' if previous_generated_ms is None or page_snapshot['generatedAtMs'] > previous_generated_ms else ('revised' if isinstance(previous_snapshot, dict) and any(page_snapshot.get(k) != previous_snapshot.get(k) for k in page_snapshot) else 'unchanged')
+                if previous_generated_ms is None or page_snapshot['generatedAtMs'] > previous_generated_ms:
+                    status = 'new'
+                elif isinstance(previous_snapshot, dict) and any(
+                    page_snapshot.get(k) != previous_snapshot.get(k) for k in page_snapshot
+                ):
+                    status = 'revised'
+                else:
+                    status = 'unchanged'
                 return page_snapshot, status, None
             issues.append('HTML page snapshot older than stored data')
         except HTTPError as exc:

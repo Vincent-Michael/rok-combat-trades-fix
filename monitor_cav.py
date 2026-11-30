@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
 """ROK Battles Combat Lab cavalry monitor; Python 3.10+, standard library only."""
 import json
-import os
 import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import HTTPError, URLError
-from combat_source import fetch_snapshot, save_run_status, status_label, report_status_summary
+from combat_source import fetch_snapshot, save_run_status
 from combat_presentation import build_trade_report, build_trade_svg
 
 # Cavalry-only snapshot history. Retain 7d/Open field setting.
@@ -91,10 +89,6 @@ def parse_payload(payload, primary, secondary):
 def fetch(primary, secondary, previous_generated_ms=None, previous_snapshot=None):
     """Fetch only verified 7d/Open Field data using shared retry/freshness logic."""
     return fetch_snapshot(primary, secondary, previous_generated_ms, parse_payload, previous_snapshot)
-
-
-def fmt_num(value, digits=0):
-    return "N/A" if value is None else f"{value:,.{digits}f}"
 
 
 def build_report(store, results, now):
