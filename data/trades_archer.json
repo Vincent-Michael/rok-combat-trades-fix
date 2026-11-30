@@ -14,23 +14,23 @@
       "sps": 67.573,
       "tps": 45.591,
       "hps": 1.571,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "509-179": {
-      "generatedAtMs": 1795941334319,
-      "generatedAtUTC": "2026-11-29 08:35 UTC",
+      "generatedAtMs": 1796027797470,
+      "generatedAtUTC": "2026-11-30 08:36 UTC",
       "primary": 509,
       "secondary": 179,
-      "battles": 2004808,
-      "uniqueGovernors": 10452,
-      "killPointsGained": 33555184697,
-      "killPointsLost": 27231551947,
-      "tradePercent": 123.2217,
-      "dps": 406.025,
-      "sps": 57.926,
-      "tps": 46.622,
-      "hps": 1.211,
-      "checkedAtUTC": "2026-11-29T09:16:17Z"
+      "battles": 1669333,
+      "uniqueGovernors": 10788,
+      "killPointsGained": 31583807377,
+      "killPointsLost": 25728403242,
+      "tradePercent": 122.7585,
+      "dps": 437.824,
+      "sps": 62.837,
+      "tps": 50.706,
+      "hps": 1.714,
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "611-179": {
       "generatedAtMs": 1796027797470,
@@ -46,7 +46,7 @@
       "sps": 50.225,
       "tps": 82.762,
       "hps": 60.705,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "611-6": {
       "generatedAtMs": 1796027797470,
@@ -62,7 +62,7 @@
       "sps": 66.508,
       "tps": 92.296,
       "hps": 89.074,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "611-187": {
       "generatedAtMs": 1796027797470,
@@ -78,7 +78,7 @@
       "sps": 49.118,
       "tps": 80.827,
       "hps": 64.969,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "187-179": {
       "generatedAtMs": 1796027797470,
@@ -94,7 +94,7 @@
       "sps": 41.41,
       "tps": 71.423,
       "hps": 2.041,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "187-611": {
       "generatedAtMs": 1796027797470,
@@ -110,7 +110,7 @@
       "sps": 43.462,
       "tps": 68.977,
       "hps": 66.721,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "179-187": {
       "generatedAtMs": 1796027797470,
@@ -126,7 +126,7 @@
       "sps": 47.779,
       "tps": 103.228,
       "hps": 3.357,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "179-459": {
       "generatedAtMs": 1796027797470,
@@ -142,7 +142,7 @@
       "sps": 38.671,
       "tps": 71.993,
       "hps": 1.572,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     },
     "187-186": {
       "generatedAtMs": 1796027797470,
@@ -158,7 +158,7 @@
       "sps": 41.302,
       "tps": 80.645,
       "hps": 5.029,
-      "checkedAtUTC": "2026-11-30T10:13:38Z"
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     }
   },
   "history": [
@@ -4615,22 +4615,36 @@
       "tps": 71.993,
       "hps": 1.572,
       "checkedAtUTC": "2026-11-30T09:16:20Z"
+    },
+    {
+      "pairing": "Qin Shi Huang / Zhuge Liang",
+      "generatedAtMs": 1796027797470,
+      "generatedAtUTC": "2026-11-30 08:36 UTC",
+      "primary": 509,
+      "secondary": 179,
+      "battles": 1669333,
+      "uniqueGovernors": 10788,
+      "killPointsGained": 31583807377,
+      "killPointsLost": 25728403242,
+      "tradePercent": 122.7585,
+      "dps": 437.824,
+      "sps": 62.837,
+      "tps": 50.706,
+      "hps": 1.714,
+      "checkedAtUTC": "2026-11-30T10:20:12Z"
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-11-30T10:13:38Z",
-  "lastRunSuccessCount": 9,
-  "lastErrors": {
-    "509-179": "HTML source attempt 1: ValueError: No matching 7d/Open field data: 11 chunks, 36 JSON rows; pairs=none; target=0; windows=none; scenarios=none; summaries=0; HTML source attempt 2: ValueError: No matching 7d/Open field data: 11 chunks, 36 JSON rows; pairs=none; target=0; windows=none; scenarios=none; summaries=0; attempt 1: HTTP 403"
-  },
-  "lastRunNewCount": 0,
+  "lastCheckedAtUTC": "2026-11-30T10:20:12Z",
+  "lastRunSuccessCount": 10,
+  "lastErrors": {},
+  "lastRunNewCount": 1,
   "lastRunUnchangedCount": 9,
-  "lastRunFailureCount": 1,
-  "lastRunFreshCount": 9,
-  "lastRunStaleCount": 1,
+  "lastRunFailureCount": 0,
+  "lastRunFreshCount": 10,
+  "lastRunStaleCount": 0,
   "lastWarnings": {
     "509-6": "Site-generated snapshot UNCHANGED; within 8h",
-    "509-179": "Retained last verified snapshot; retrieval failed; STALE (>8h)",
     "611-179": "Site-generated snapshot UNCHANGED; within 8h",
     "611-6": "Site-generated snapshot UNCHANGED; within 8h",
     "611-187": "Site-generated snapshot UNCHANGED; within 8h",
@@ -4642,7 +4656,7 @@
   },
   "lastRunStatuses": {
     "509-6": "unchanged",
-    "509-179": "error",
+    "509-179": "new",
     "611-179": "unchanged",
     "611-6": "unchanged",
     "611-187": "unchanged",
