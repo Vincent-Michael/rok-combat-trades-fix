@@ -86,6 +86,21 @@ class SourceFetchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_page_snapshot(html, 509, 6)
 
+    def test_independent_nested_flight_rows_without_newlines(self):
+        data = {"generatedAtMs": 1796000000000,
+                "pairing": {"primaryCommanderId": 509, "secondaryCommanderId": 179},
+                "ranges": {"7d": {"scenarios": {"openField": {"summary": "$c"}}}}}
+        summary = {"battles": 200, "uniqueGovernors": 20,
+                   "killPointsGained": 1230, "killPointsLost": 1000,
+                   "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
+                   "tps": 46, "hps": 1}
+        def script(row):
+            return "<script>self.__next_f.push(" + json.dumps([1, row]) + ");</script>"
+        html = script("1:" + json.dumps({"foo": "bar"})) + script("a:" + json.dumps({"nested": {"data": data}})) + script("c:" + json.dumps(summary))
+        self.assertEqual(parse_page_snapshot(html, 509, 179)["tradePercent"], 123.0)
+        with self.assertRaisesRegex(ValueError, "target=0"):
+            parse_page_snapshot(html, 509, 6)
+
     def test_html_retry_recovers_without_api(self):
         now = int(time.time() * 1000)
         snapshot = parser({"generatedAtMs": now}, 509, 179)

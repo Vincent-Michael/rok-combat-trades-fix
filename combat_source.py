@@ -57,15 +57,18 @@ def _flight_records(chunks):
     """Decode JSON Flight rows independently; ignore non-JSON protocol rows."""
     records = {}
     decoder = json.JSONDecoder()
-    for line in "".join(chunks).splitlines():
-        key, sep, body = line.partition(":")
-        if not sep or not key or any(c not in "0123456789abcdefABCDEF" for c in key):
-            continue
-        try:
-            obj, _ = decoder.raw_decode(body.lstrip())
-        except ValueError:
-            continue
-        records[key] = obj
+    # Some server-rendered pages send complete records without a trailing
+    # newline; others split a record across multiple chunks.
+    for stream in ["".join(chunks), *chunks]:
+        for line in stream.splitlines():
+            key, sep, body = line.partition(":")
+            if not sep or not key or any(c not in "0123456789abcdefABCDEF" for c in key):
+                continue
+            try:
+                obj, _ = decoder.raw_decode(body.lstrip())
+            except ValueError:
+                continue
+            records.setdefault(key, obj)
     return records
 
 
@@ -133,7 +136,45 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 continue
     if matches:
         return max(matches, key=lambda x: x["generatedAtMs"])
-    raise ValueError(f"No matching 7d/Open field Next.js data found ({len(finder.chunks)} chunks, {len(records)} JSON rows)")
+    # Log structure only, not raw HTML, tokens, or any unrelated payload.
+    pairs = set()
+    windows = set()
+    scenarios_found = set()
+    matched_pairs = 0
+    summaries_found = 0
+    for tree in records.values():
+        for obj in _objects(tree):
+            pairing = _resolve(obj.get("pairing", {}), records)
+            if not isinstance(pairing, dict):
+                continue
+            try:
+                ids = (int(pairing["primaryCommanderId"]), int(pairing["secondaryCommanderId"]))
+            except (KeyError, TypeError, ValueError):
+                continue
+            pairs.add(f"{ids[0]}-{ids[1]}")
+            if ids != (primary, secondary):
+                continue
+            matched_pairs += 1
+            ranges = _resolve(obj.get("ranges", {}), records)
+            if not isinstance(ranges, dict):
+                continue
+            windows.update(str(k) for k in ranges if k in ("7d", "30d", "180d", "365d", "1y", "6m", "1m"))
+            window = _resolve(ranges.get("7d", {}), records)
+            if not isinstance(window, dict):
+                continue
+            scenarios = _resolve(window.get("scenarios", {}), records)
+            if not isinstance(scenarios, dict):
+                continue
+            scenarios_found.update(str(k) for k in scenarios if k in ("all", "openField", "swarming", "rally", "garrison"))
+            scenario = _resolve(scenarios.get("openField", {}), records)
+            if isinstance(scenario, dict) and isinstance(_resolve(scenario.get("summary"), records), dict):
+                summaries_found += 1
+    raise ValueError(
+        f"No matching 7d/Open field data: {len(finder.chunks)} chunks, {len(records)} JSON rows; "
+        f"pairs={','.join(sorted(pairs)[:8]) or 'none'}; target={matched_pairs}; "
+        f"windows={','.join(sorted(windows)) or 'none'}; "
+        f"scenarios={','.join(sorted(scenarios_found)) or 'none'}; summaries={summaries_found}"
+    )
 
 
 class _LegacyFlightScripts(HTMLParser):
@@ -241,7 +282,7 @@ def fetch_snapshot(primary, secondary, previous_generated_ms, parser, previous_s
             if exc.code in (401, 403, 429):
                 return None, "error", "; ".join(issues)
         except Exception as exc:
-            issues.append(f'HTML source attempt {html_attempt + 1}: {type(exc).__name__}: {str(exc)[:160]}')
+            issues.append(f'HTML source attempt {html_attempt + 1}: {type(exc).__name__}: {str(exc)[:400]}')
         if html_attempt == 0:
             time.sleep(2)
     previous_core = ({k: v for k, v in previous_snapshot.items() if k not in ("checkedAtUTC",)}
