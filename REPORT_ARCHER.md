@@ -1,6 +1,6 @@
 # RoK Combat Lab — Archer Trade Report
 
-**Workflow checked UTC:** 2026-11-30T10:08:40Z  
+**Workflow checked UTC:** 2026-11-30T10:13:38Z  
 **API site-generated UTC:** 2026-11-29 08:35 UTC, 2026-11-30 08:36 UTC  
 **Successful monitor checks:** 9/10  
 **Source verification:** API checks: 9/10; distinct site snapshots: 0/10; revised at same timestamp: 0/10; unchanged: 9/10; fresh site timestamps (<=8h): 9/10; stale site timestamps: 1/10  
@@ -55,6 +55,6 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Distinct-snapshot changes:** Qin Shi Huang / Yi Seong-Gye -0.06 pp; Qin Shi Huang / Zhuge Liang -0.21 pp; Alp Arslan / Yi Seong-Gye +0.01 pp; Hermann / Alp Arslan -0.10 pp; Alp Arslan / Hermann +0.35 pp; Alp Arslan / Zhuge Liang +0.06 pp; Hermann / Zhuge Liang +0.07 pp; Zhuge Liang / Philip II +0.54 pp; Hermann / Ashurbanipal +0.07 pp; Zhuge Liang / Hermann -0.09 pp.
 **Old verified snapshots retained after failed requests:** Qin Shi Huang / Zhuge Liang.
 **Source age warning:** 1/10 site-generated snapshots exceed 8 hours. These are historical 7-day rolling windows, NOT current live statistics.
-**Retrieval failures:** Qin Shi Huang / Zhuge Liang: HTML source attempt 1: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); HTML source attempt 2: ValueError: No matching 7d/Open field Next.js data found (11 chunks, 36 JSON rows); attempt 1: HTTP 403.
+**Retrieval failures:** Qin Shi Huang / Zhuge Liang: HTML source attempt 1: ValueError: No matching 7d/Open field data: 11 chunks, 36 JSON rows; pairs=none; target=0; windows=none; scenarios=none; summaries=0; HTML source attempt 2: ValueError: No matching 7d/Open field data: 11 chunks, 36 JSON rows; pairs=none; target=0; windows=none; scenarios=none; summaries=0; attempt 1: HTTP 403.
 
-**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-11-30T10:08:40Z · API generated: 2026-11-29 08:35 UTC, 2026-11-30 08:36 UTC · Retrievals: 9/10 · Fresh site data: 9/10 · Stale source: 1/10 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-11-30T10:13:38Z · API generated: 2026-11-29 08:35 UTC, 2026-11-30 08:36 UTC · Retrievals: 9/10 · Fresh site data: 9/10 · Stale source: 1/10 · Historical data preserved; no 1-year baselines.
