@@ -14,7 +14,7 @@
       "sps": 88.931,
       "tps": 59.667,
       "hps": 2.436,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "619-575": {
       "generatedAtMs": 1796286970697,
@@ -30,7 +30,7 @@
       "sps": 82.532,
       "tps": 65.686,
       "hps": 6.637,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "540-619": {
       "generatedAtMs": 1796286970697,
@@ -46,7 +46,7 @@
       "sps": 89.762,
       "tps": 74.59,
       "hps": 7.139,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "540-579": {
       "generatedAtMs": 1796286970697,
@@ -62,7 +62,7 @@
       "sps": 61.455,
       "tps": 105.914,
       "hps": 180.884,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "540-576": {
       "generatedAtMs": 1796286970697,
@@ -78,7 +78,7 @@
       "sps": 61.179,
       "tps": 80.701,
       "hps": 1.925,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "575-579": {
       "generatedAtMs": 1796286970697,
@@ -94,7 +94,7 @@
       "sps": 58.958,
       "tps": 70.356,
       "hps": 286.194,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "575-616": {
       "generatedAtMs": 1796286970697,
@@ -110,7 +110,7 @@
       "sps": 62.719,
       "tps": 72.407,
       "hps": 18.664,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "575-620": {
       "generatedAtMs": 1796286970697,
@@ -126,7 +126,7 @@
       "sps": 68.326,
       "tps": 67.581,
       "hps": 11.62,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "540-575": {
       "generatedAtMs": 1796286970697,
@@ -142,7 +142,7 @@
       "sps": 73.062,
       "tps": 104.492,
       "hps": 6.785,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "620-575": {
       "generatedAtMs": 1796286970697,
@@ -158,7 +158,7 @@
       "sps": 74.571,
       "tps": 70.153,
       "hps": 10.799,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "620-619": {
       "generatedAtMs": 1796286970697,
@@ -174,7 +174,7 @@
       "sps": 68.788,
       "tps": 53.12,
       "hps": 5.224,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "103-575": {
       "generatedAtMs": 1796286970697,
@@ -190,7 +190,7 @@
       "sps": 115.804,
       "tps": 123.335,
       "hps": 2.318,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "619-616": {
       "generatedAtMs": 1796286970697,
@@ -206,7 +206,7 @@
       "sps": 42.927,
       "tps": 81.125,
       "hps": 2.993,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     },
     "540-616": {
       "generatedAtMs": 1796286970697,
@@ -222,7 +222,7 @@
       "sps": 53.253,
       "tps": 92.576,
       "hps": 4.082,
-      "checkedAtUTC": "2026-12-03T09:15:58Z"
+      "checkedAtUTC": "2026-12-03T11:18:15Z"
     }
   },
   "history": [
@@ -8643,30 +8643,45 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-12-03T09:15:58Z",
+  "lastCheckedAtUTC": "2026-12-03T11:18:15Z",
   "lastRunSuccessCount": 14,
   "lastErrors": {},
-  "lastRunNewCount": 14,
-  "lastRunUnchangedCount": 0,
+  "lastRunNewCount": 0,
+  "lastRunUnchangedCount": 14,
   "lastRunFailureCount": 0,
   "lastRunFreshCount": 14,
   "lastRunStaleCount": 0,
-  "lastWarnings": {},
+  "lastWarnings": {
+    "619-620": "Site-generated snapshot UNCHANGED; within 8h",
+    "619-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "103-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "619-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-619": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-579": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-576": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-579": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-620": "Site-generated snapshot UNCHANGED; within 8h",
+    "620-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "620-619": "Site-generated snapshot UNCHANGED; within 8h"
+  },
   "lastRunStatuses": {
-    "619-620": "new",
-    "619-575": "new",
-    "103-575": "new",
-    "619-616": "new",
-    "540-619": "new",
-    "540-575": "new",
-    "540-579": "new",
-    "540-576": "new",
-    "540-616": "new",
-    "575-579": "new",
-    "575-616": "new",
-    "575-620": "new",
-    "620-575": "new",
-    "620-619": "new"
+    "619-620": "unchanged",
+    "619-575": "unchanged",
+    "103-575": "unchanged",
+    "619-616": "unchanged",
+    "540-619": "unchanged",
+    "540-575": "unchanged",
+    "540-579": "unchanged",
+    "540-576": "unchanged",
+    "540-616": "unchanged",
+    "575-579": "unchanged",
+    "575-616": "unchanged",
+    "575-620": "unchanged",
+    "620-575": "unchanged",
+    "620-619": "unchanged"
   },
   "lastRunRevisedCount": 0
 }
