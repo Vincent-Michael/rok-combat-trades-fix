@@ -15,7 +15,7 @@
       "sps": 69.084,
       "tps": 69.37,
       "hps": 4.024,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "621-596": {
       "generatedAtMs": 1796286970697,
@@ -31,7 +31,7 @@
       "sps": 63.726,
       "tps": 88.816,
       "hps": 0.157,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "621-185": {
       "generatedAtMs": 1796286970697,
@@ -47,7 +47,7 @@
       "sps": 70.641,
       "tps": 75.025,
       "hps": 7.171,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-621": {
       "generatedAtMs": 1796286970697,
@@ -63,7 +63,7 @@
       "sps": 101.81,
       "tps": 68.627,
       "hps": 8.293,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-596": {
       "generatedAtMs": 1796286970697,
@@ -79,7 +79,7 @@
       "sps": 90.497,
       "tps": 71.675,
       "hps": 3.688,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "545-185": {
       "generatedAtMs": 1796286970697,
@@ -95,7 +95,7 @@
       "sps": 67.031,
       "tps": 87.75,
       "hps": 6.762,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-545": {
       "generatedAtMs": 1796286970697,
@@ -111,7 +111,7 @@
       "sps": 81.805,
       "tps": 79.348,
       "hps": 10.348,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "545-621": {
       "generatedAtMs": 1796286970697,
@@ -127,7 +127,7 @@
       "sps": 85.294,
       "tps": 77.849,
       "hps": 1.447,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-185": {
       "generatedAtMs": 1796286970697,
@@ -143,7 +143,7 @@
       "sps": 77.193,
       "tps": 75.548,
       "hps": 7.821,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-616": {
       "generatedAtMs": 1796286970697,
@@ -159,7 +159,7 @@
       "sps": 60.104,
       "tps": 74.906,
       "hps": 12.28,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "545-616": {
       "generatedAtMs": 1796286970697,
@@ -175,7 +175,7 @@
       "sps": 47.64,
       "tps": 78.745,
       "hps": 6.781,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "545-596": {
       "generatedAtMs": 1796286970697,
@@ -191,7 +191,7 @@
       "sps": 53.006,
       "tps": 85.171,
       "hps": 11.428,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "595-194": {
       "generatedAtMs": 1796286970697,
@@ -207,7 +207,7 @@
       "sps": 70.213,
       "tps": 76.263,
       "hps": 12.451,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     },
     "10-621": {
       "generatedAtMs": 1796286970697,
@@ -223,7 +223,7 @@
       "sps": 241.652,
       "tps": 189.971,
       "hps": 75.329,
-      "checkedAtUTC": "2026-12-03T11:17:52Z"
+      "checkedAtUTC": "2026-12-03T11:21:55Z"
     }
   },
   "history": [
@@ -8626,7 +8626,7 @@
       "checkedAtUTC": "2026-12-03T09:15:36Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-03T11:17:52Z",
+  "lastCheckedAtUTC": "2026-12-03T11:21:55Z",
   "lastRunSuccessCount": 14,
   "lastErrors": {},
   "resetNote": "Manual reset requested; the next successful 7-day/Open field API run starts a new comparison baseline.",

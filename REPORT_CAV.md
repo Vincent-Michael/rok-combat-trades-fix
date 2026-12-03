@@ -1,6 +1,6 @@
 # RoK Combat Lab — Cavalry Trade Report
 
-**Workflow checked UTC:** 2026-12-03T11:18:15Z  
+**Workflow checked UTC:** 2026-12-03T11:22:18Z  
 **API site-generated UTC:** 2026-12-03 08:36 UTC  
 **Successful monitor checks:** 14/14  
 **Source verification:** API checks: 14/14; distinct site snapshots: 0/14; revised at same timestamp: 0/14; unchanged: 14/14; fresh site timestamps (<=8h): 14/14; stale site timestamps: 0/14  
@@ -62,4 +62,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Arthur Pendragon / Ivan IV (691,675 reports). **Smallest dataset:** Ivan IV / Vercingetorix (2,802 reports; interpret cautiously).
 **Distinct-snapshot changes:** Ivan IV / William Marshal -0.17 pp; William Marshal / Ivan IV -0.04 pp; Ivan IV / Achilles -0.34 pp; Arthur Pendragon / Ivan IV -0.02 pp; William Marshal / Achilles +0.00 pp; Achilles / William Marshal +0.00 pp; Attila / Achilles -0.15 pp; Achilles / Vercingetorix +0.00 pp; Achilles / Gang Gamchan +0.23 pp; Arthur Pendragon / Hector +0.03 pp; Arthur Pendragon / Achilles -0.08 pp; Arthur Pendragon / Gang Gamchan -0.11 pp; Arthur Pendragon / Vercingetorix +0.02 pp; Ivan IV / Vercingetorix +0.00 pp.
 
-**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-03T11:18:15Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-03T11:22:18Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.

@@ -1,6 +1,6 @@
 # RoK Combat Lab — Infantry Trade Report
 
-**Workflow checked UTC:** 2026-12-03T11:17:52Z  
+**Workflow checked UTC:** 2026-12-03T11:21:55Z  
 **API site-generated UTC:** 2026-12-03 08:36 UTC  
 **Successful monitor checks:** 14/14  
 **Source verification:** API checks: 14/14; distinct site snapshots: 0/14; revised at same timestamp: 0/14; unchanged: 14/14; fresh site timestamps (<=8h): 14/14; stale site timestamps: 0/14  
@@ -62,4 +62,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Sun Tzu / Bai Qi (669,956 reports). **Smallest dataset:** Yi Do / Ivar (696 reports; interpret cautiously).
 **Distinct-snapshot changes:** Sun Tzu / Yi Do -0.53 pp; Sun Tzu / Ivar -0.48 pp; Charles Martel / Yi Do +0.16 pp; Bai Qi / Yi Do -0.14 pp; Sun Tzu / Bai Qi +0.01 pp; Sun Tzu / Liu Che -0.09 pp; Yi Do / Bai Qi +0.34 pp; Yi Do / Liu Che -0.00 pp; Sun Tzu / William Wallace +0.01 pp; Sun Tzu / Vercingetorix +0.00 pp; Bai Qi / Liu Che -0.01 pp; Yi Do / Ivar +0.00 pp; Bai Qi / Ivar -0.18 pp; Bai Qi / Vercingetorix -0.00 pp.
 
-**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-03T11:17:52Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-03T11:21:55Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.

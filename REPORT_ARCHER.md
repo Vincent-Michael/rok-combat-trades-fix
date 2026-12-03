@@ -1,6 +1,6 @@
 # RoK Combat Lab — Archer Trade Report
 
-**Workflow checked UTC:** 2026-12-03T11:18:38Z  
+**Workflow checked UTC:** 2026-12-03T11:22:40Z  
 **API site-generated UTC:** 2026-12-03 08:36 UTC  
 **Successful monitor checks:** 10/10  
 **Source verification:** API checks: 10/10; distinct site snapshots: 0/10; revised at same timestamp: 0/10; unchanged: 10/10; fresh site timestamps (<=8h): 10/10; stale site timestamps: 0/10  
@@ -54,4 +54,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Qin Shi Huang / Zhuge Liang (1,193,329 reports). **Smallest dataset:** Hermann / Ashurbanipal (1,466 reports; interpret cautiously).
 **Distinct-snapshot changes:** Qin Shi Huang / Yi Seong-Gye -0.25 pp; Qin Shi Huang / Zhuge Liang -0.08 pp; Alp Arslan / Yi Seong-Gye -0.04 pp; Alp Arslan / Zhuge Liang +0.11 pp; Alp Arslan / Hermann +0.01 pp; Hermann / Alp Arslan +0.00 pp; Hermann / Zhuge Liang +0.01 pp; Zhuge Liang / Philip II +0.00 pp; Hermann / Ashurbanipal +0.00 pp; Zhuge Liang / Hermann +0.01 pp.
 
-**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-03T11:18:38Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 10/10 · Fresh site data: 10/10 · Stale source: 0/10 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-03T11:22:40Z · API generated: 2026-12-03 08:36 UTC · Retrievals: 10/10 · Fresh site data: 10/10 · Stale source: 0/10 · Historical data preserved; no 1-year baselines.
