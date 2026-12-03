@@ -97,48 +97,60 @@ def _objects(value):
 _BUILD_SCHEMA_LOGGED = False
 
 def _log_build_schema(scenario, records=None):
-    """Report only structural keys from the exact selected scenario, once per run.
-    Never emit raw source values, individual player records, or identifiers.
-    This is a diagnostic, not a build-quality decoder.
+    """Inspect only public aggregate loadout points in the selected scenario.
+    Keep the output bounded and never log raw HTML or individual reports.
     """
     global _BUILD_SCHEMA_LOGGED
     if _BUILD_SCHEMA_LOGGED:
         return
     try:
         records = records or {}
-        paths = []
-        allowed = {"summary", "equipment", "armament", "armaments", "build",
-                   "builds", "buildbreakdown", "equipmentstats", "armamentstats",
-                   "equipmentusage", "armamentusage", "iconic", "iconiclevels",
-                   "specialtalent", "inscriptions", "buffrolls", "weapon",
-                   "weapons", "helmet", "helms", "chest", "gloves", "legs",
-                   "boots", "accessories", "scroll", "flag", "instrument", "emblem"}
+        loadouts = _resolve(scenario.get("loadouts"), records)
+        if not isinstance(loadouts, dict):
+            return  # Do not let a summary-only test fixture consume diagnostics.
         import re
-        def walk(value, prefix, depth):
-            if depth > 4 or len(paths) >= 70:
-                return
+        def preview(value, depth=0):
             value = _resolve(value, records)
+            if depth >= 9:
+                return "<depth-limit>"
             if isinstance(value, dict):
-                for key, child in list(value.items())[:40]:
-                    if not isinstance(key, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,40}", key):
-                        continue
-                    if depth == 0 or key.lower().replace("_", "") in allowed or prefix != "scenario":
-                        child = _resolve(child, records)
-                        path = prefix + "." + key
-                        shape = "object" if isinstance(child, dict) else "array" if isinstance(child, list) else type(child).__name__
-                        paths.append(path + ":" + shape)
-                        if key.lower() != "summary":
-                            walk(child, path, depth + 1)
-            elif isinstance(value, list) and value:
-                first = _resolve(value[0], records)
-                if isinstance(first, (dict, list)):
-                    walk(first, prefix + "[]", depth + 1)
-        walk(scenario, "scenario", 0)
-        if paths:
-            print("BUILD_SCHEMA 7d/openField " + " | ".join(paths[:70]), flush=True)
-            _BUILD_SCHEMA_LOGGED = True
+                return {k: preview(v, depth + 1) for k, v in list(value.items())[:35]
+                        if isinstance(k, str) and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,60}", k)
+                        and not any(t in k.lower() for t in ("governor", "player", "token", "account", "email", "reportid"))}
+            if isinstance(value, list):
+                return {"length": len(value), "first": [preview(v, depth + 1) for v in value[:8]]}
+            if isinstance(value, (int, float, bool)) or value is None:
+                return value
+            if isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_. -]{1,60}", value):
+                return value
+            return "<omitted>"
+        any_slots = False
+        for kind in ("equipment", "armaments"):
+            group = _resolve(loadouts.get(kind), records)
+            if not isinstance(group, dict):
+                continue
+            slots = _resolve(group.get("slots"), records)
+            if not isinstance(slots, list):
+                continue
+            examples = []
+            for slot in slots[:12]:
+                slot = _resolve(slot, records)
+                if not isinstance(slot, dict):
+                    continue
+                points = _resolve(slot.get("points"), records)
+                if not isinstance(points, list):
+                    continue
+                point = next((p for p in reversed(points) if isinstance(_resolve(p, records), dict)), None)
+                examples.append({"slot": slot.get("slot"), "pointCount": len(points),
+                                 "slotKeys": list(slot.keys()), "point": preview(point)})
+            if examples:
+                any_slots = True
+                # One example per slot is sufficient to map IDs and aggregate fields.
+                for example in examples:
+                    print("BUILD_POINT " + kind + " " + json.dumps(example, ensure_ascii=True)[:11000], flush=True)
+        _BUILD_SCHEMA_LOGGED = any_slots
     except Exception:
-        # Diagnostics must not cause any trade retrieval failure.
+        # Diagnostic failure must not change the existing trade results.
         pass
 
 
