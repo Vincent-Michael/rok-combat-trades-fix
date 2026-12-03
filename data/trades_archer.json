@@ -14,7 +14,710 @@
       "sps": 77.034,
       "tps": 54.133,
       "hps": 1.988,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 509,
+        "secondary": 6,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 9869,
+            "legendary": 8161,
+            "talentCount": 4627,
+            "talentTotal": 9869,
+            "iconicCounts": [
+              193,
+              4288,
+              1377,
+              546,
+              741,
+              1016
+            ]
+          },
+          "helmet": {
+            "total": 9881,
+            "legendary": 7792,
+            "talentCount": 4338,
+            "talentTotal": 9881,
+            "iconicCounts": [
+              316,
+              4472,
+              1090,
+              501,
+              597,
+              816
+            ]
+          },
+          "chest": {
+            "total": 9938,
+            "legendary": 8829,
+            "talentCount": 4293,
+            "talentTotal": 9938,
+            "iconicCounts": [
+              399,
+              5161,
+              1348,
+              978,
+              244,
+              699
+            ]
+          },
+          "gloves": {
+            "total": 9864,
+            "legendary": 8015,
+            "talentCount": 4253,
+            "talentTotal": 9864,
+            "iconicCounts": [
+              442,
+              4895,
+              1360,
+              434,
+              526,
+              358
+            ]
+          },
+          "legs": {
+            "total": 9892,
+            "legendary": 8669,
+            "talentCount": 4470,
+            "talentTotal": 9892,
+            "iconicCounts": [
+              334,
+              4561,
+              1291,
+              712,
+              932,
+              839
+            ]
+          },
+          "boots": {
+            "total": 9886,
+            "legendary": 8707,
+            "talentCount": 4372,
+            "talentTotal": 9886,
+            "iconicCounts": [
+              355,
+              4171,
+              1023,
+              475,
+              724,
+              1959
+            ]
+          },
+          "accessories": {
+            "total": 17471,
+            "legendary": 11377,
+            "talentCount": 5143,
+            "talentTotal": 17471,
+            "iconicCounts": [
+              239,
+              8011,
+              1032,
+              1052,
+              215,
+              828
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 9985,
+            "specialCount": 5149,
+            "inscriptionCounts": {
+              "special": 5129,
+              "rare": 1167,
+              "common": 2178,
+              "specialCommon": 20,
+              "rareCommon": 42,
+              "commonCommon": 679
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 177,
+                "averageRoll": 0.0645819209039548,
+                "maximumRoll": 0.075,
+                "maxRollCount": 14
+              },
+              {
+                "id": 3001,
+                "observations": 108,
+                "averageRoll": 0.02033333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 91,
+                "averageRoll": 0.020681318681318686,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 3003,
+                "observations": 9516,
+                "averageRoll": 0.025965741908364853,
+                "maximumRoll": 0.035,
+                "maxRollCount": 642
+              },
+              {
+                "id": 3004,
+                "observations": 93,
+                "averageRoll": 0.021301075268817207,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4001,
+                "observations": 108,
+                "averageRoll": 0.019120370370370378,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 99,
+                "averageRoll": 0.02084848484848485,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4003,
+                "observations": 9488,
+                "averageRoll": 0.02569614249578411,
+                "maximumRoll": 0.035,
+                "maxRollCount": 620
+              },
+              {
+                "id": 4004,
+                "observations": 86,
+                "averageRoll": 0.022069767441860472,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 5001,
+                "observations": 67,
+                "averageRoll": 0.02156716417910448,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5002,
+                "observations": 68,
+                "averageRoll": 0.019705882352941174,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5003,
+                "observations": 7187,
+                "averageRoll": 0.026140670655349904,
+                "maximumRoll": 0.035,
+                "maxRollCount": 610
+              },
+              {
+                "id": 5004,
+                "observations": 59,
+                "averageRoll": 0.020203389830508477,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 204,
+                "averageRoll": 0.05414705882352942,
+                "maximumRoll": 0.07,
+                "maxRollCount": 12
+              },
+              {
+                "id": 10002,
+                "observations": 2477,
+                "averageRoll": 0.01698829228905931,
+                "maximumRoll": 0.02,
+                "maxRollCount": 684
+              },
+              {
+                "id": 10016,
+                "observations": 67,
+                "averageRoll": 0.05200000000000001,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10101,
+                "observations": 60,
+                "averageRoll": 0.05550000000000001,
+                "maximumRoll": 0.07,
+                "maxRollCount": 9
+              }
+            ]
+          },
+          "flag": {
+            "total": 9986,
+            "specialCount": 734,
+            "inscriptionCounts": {
+              "special": 686,
+              "rare": 3375,
+              "common": 3196,
+              "specialCommon": 48,
+              "rareCommon": 320,
+              "commonCommon": 1154
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 157,
+                "averageRoll": 0.062484076433121025,
+                "maximumRoll": 0.075,
+                "maxRollCount": 3
+              },
+              {
+                "id": 3001,
+                "observations": 116,
+                "averageRoll": 0.02006896551724139,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3002,
+                "observations": 108,
+                "averageRoll": 0.019648148148148154,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 3003,
+                "observations": 9510,
+                "averageRoll": 0.024753312302839132,
+                "maximumRoll": 0.035,
+                "maxRollCount": 513
+              },
+              {
+                "id": 3004,
+                "observations": 95,
+                "averageRoll": 0.019010526315789478,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 134,
+                "averageRoll": 0.019604477611940306,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4002,
+                "observations": 152,
+                "averageRoll": 0.02125657894736843,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 4003,
+                "observations": 9409,
+                "averageRoll": 0.024547667127218634,
+                "maximumRoll": 0.035,
+                "maxRollCount": 449
+              },
+              {
+                "id": 4004,
+                "observations": 76,
+                "averageRoll": 0.02152631578947369,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 76,
+                "averageRoll": 0.02030263157894737,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 85,
+                "averageRoll": 0.019600000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 7678,
+                "averageRoll": 0.025207606147434215,
+                "maximumRoll": 0.035,
+                "maxRollCount": 407
+              },
+              {
+                "id": 5004,
+                "observations": 69,
+                "averageRoll": 0.02055072463768116,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 2,
+                "averageRoll": 0.034,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 213,
+                "averageRoll": 0.054892018779342744,
+                "maximumRoll": 0.07,
+                "maxRollCount": 13
+              },
+              {
+                "id": 10002,
+                "observations": 1904,
+                "averageRoll": 0.015786239495798285,
+                "maximumRoll": 0.02,
+                "maxRollCount": 330
+              },
+              {
+                "id": 10016,
+                "observations": 93,
+                "averageRoll": 0.0560430107526882,
+                "maximumRoll": 0.07,
+                "maxRollCount": 7
+              },
+              {
+                "id": 10101,
+                "observations": 81,
+                "averageRoll": 0.05400000000000002,
+                "maximumRoll": 0.07,
+                "maxRollCount": 9
+              }
+            ]
+          },
+          "instrument": {
+            "total": 9984,
+            "specialCount": 2049,
+            "inscriptionCounts": {
+              "special": 2036,
+              "rare": 1738,
+              "common": 4110,
+              "specialCommon": 13,
+              "rareCommon": 52,
+              "commonCommon": 711
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 129,
+                "averageRoll": 0.06327906976744188,
+                "maximumRoll": 0.075,
+                "maxRollCount": 6
+              },
+              {
+                "id": 3001,
+                "observations": 112,
+                "averageRoll": 0.02071428571428572,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3002,
+                "observations": 131,
+                "averageRoll": 0.020992366412213748,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3003,
+                "observations": 9214,
+                "averageRoll": 0.02468450184501845,
+                "maximumRoll": 0.035,
+                "maxRollCount": 479
+              },
+              {
+                "id": 3004,
+                "observations": 116,
+                "averageRoll": 0.02054310344827587,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 4001,
+                "observations": 86,
+                "averageRoll": 0.020383720930232562,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 4002,
+                "observations": 96,
+                "averageRoll": 0.019447916666666672,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4003,
+                "observations": 7117,
+                "averageRoll": 0.02539820148939156,
+                "maximumRoll": 0.035,
+                "maxRollCount": 424
+              },
+              {
+                "id": 4004,
+                "observations": 71,
+                "averageRoll": 0.02066197183098592,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 100,
+                "averageRoll": 0.019740000000000004,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 5002,
+                "observations": 105,
+                "averageRoll": 0.01990476190476191,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 7206,
+                "averageRoll": 0.02508479045240075,
+                "maximumRoll": 0.035,
+                "maxRollCount": 421
+              },
+              {
+                "id": 5004,
+                "observations": 88,
+                "averageRoll": 0.01985227272727273,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6001,
+                "observations": 137,
+                "averageRoll": 0.022649635036496363,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6002,
+                "observations": 145,
+                "averageRoll": 0.0238344827586207,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 6003,
+                "observations": 2443,
+                "averageRoll": 0.026191158411788762,
+                "maximumRoll": 0.035,
+                "maxRollCount": 178
+              },
+              {
+                "id": 6004,
+                "observations": 90,
+                "averageRoll": 0.023455555555555563,
+                "maximumRoll": 0.035,
+                "maxRollCount": 8
+              },
+              {
+                "id": 8000,
+                "observations": 81,
+                "averageRoll": 0.05167901234567903,
+                "maximumRoll": 0.07,
+                "maxRollCount": 2
+              },
+              {
+                "id": 10002,
+                "observations": 2101,
+                "averageRoll": 0.016345073774393103,
+                "maximumRoll": 0.02,
+                "maxRollCount": 510
+              },
+              {
+                "id": 10016,
+                "observations": 208,
+                "averageRoll": 0.054875000000000014,
+                "maximumRoll": 0.07,
+                "maxRollCount": 11
+              },
+              {
+                "id": 10101,
+                "observations": 176,
+                "averageRoll": 0.052954545454545456,
+                "maximumRoll": 0.07,
+                "maxRollCount": 7
+              }
+            ]
+          },
+          "emblem": {
+            "total": 9985,
+            "specialCount": 1840,
+            "inscriptionCounts": {
+              "special": 1751,
+              "rare": 2793,
+              "common": 3729,
+              "specialCommon": 89,
+              "rareCommon": 78,
+              "commonCommon": 525
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 124,
+                "averageRoll": 0.0627741935483871,
+                "maximumRoll": 0.075,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3001,
+                "observations": 156,
+                "averageRoll": 0.021519230769230777,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 3002,
+                "observations": 121,
+                "averageRoll": 0.019983471074380175,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 9186,
+                "averageRoll": 0.024245373394295677,
+                "maximumRoll": 0.035,
+                "maxRollCount": 404
+              },
+              {
+                "id": 3004,
+                "observations": 79,
+                "averageRoll": 0.021886075949367093,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 4001,
+                "observations": 74,
+                "averageRoll": 0.018972972972972978,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 4002,
+                "observations": 80,
+                "averageRoll": 0.020775000000000005,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4003,
+                "observations": 7030,
+                "averageRoll": 0.024661308677098138,
+                "maximumRoll": 0.035,
+                "maxRollCount": 323
+              },
+              {
+                "id": 4004,
+                "observations": 51,
+                "averageRoll": 0.02133333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5001,
+                "observations": 132,
+                "averageRoll": 0.020356060606060614,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 5002,
+                "observations": 90,
+                "averageRoll": 0.021911111111111117,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 5003,
+                "observations": 7407,
+                "averageRoll": 0.02456743620899148,
+                "maximumRoll": 0.035,
+                "maxRollCount": 375
+              },
+              {
+                "id": 5004,
+                "observations": 91,
+                "averageRoll": 0.019153846153846164,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 6001,
+                "observations": 149,
+                "averageRoll": 0.023932885906040275,
+                "maximumRoll": 0.035,
+                "maxRollCount": 10
+              },
+              {
+                "id": 6002,
+                "observations": 170,
+                "averageRoll": 0.02391764705882354,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 6003,
+                "observations": 2566,
+                "averageRoll": 0.02641426344505064,
+                "maximumRoll": 0.035,
+                "maxRollCount": 229
+              },
+              {
+                "id": 6004,
+                "observations": 68,
+                "averageRoll": 0.02247058823529412,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 8000,
+                "observations": 116,
+                "averageRoll": 0.05403448275862071,
+                "maximumRoll": 0.07,
+                "maxRollCount": 6
+              },
+              {
+                "id": 10002,
+                "observations": 1877,
+                "averageRoll": 0.01542514651038889,
+                "maximumRoll": 0.02,
+                "maxRollCount": 284
+              },
+              {
+                "id": 10016,
+                "observations": 187,
+                "averageRoll": 0.054844919786096256,
+                "maximumRoll": 0.07,
+                "maxRollCount": 11
+              },
+              {
+                "id": 10101,
+                "observations": 201,
+                "averageRoll": 0.053681592039801,
+                "maximumRoll": 0.07,
+                "maxRollCount": 9
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "509-179": {
       "generatedAtMs": 1796286970697,
@@ -30,7 +733,703 @@
       "sps": 70.479,
       "tps": 56.835,
       "hps": 2.268,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 509,
+        "secondary": 179,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 16497,
+            "legendary": 15172,
+            "talentCount": 6665,
+            "talentTotal": 16497,
+            "iconicCounts": [
+              143,
+              8179,
+              2899,
+              1007,
+              1421,
+              1523
+            ]
+          },
+          "helmet": {
+            "total": 16477,
+            "legendary": 14785,
+            "talentCount": 6420,
+            "talentTotal": 16477,
+            "iconicCounts": [
+              137,
+              9162,
+              2281,
+              1035,
+              1016,
+              1154
+            ]
+          },
+          "chest": {
+            "total": 16563,
+            "legendary": 15550,
+            "talentCount": 6930,
+            "talentTotal": 16563,
+            "iconicCounts": [
+              205,
+              8947,
+              2914,
+              2061,
+              445,
+              978
+            ]
+          },
+          "gloves": {
+            "total": 16468,
+            "legendary": 15070,
+            "talentCount": 6375,
+            "talentTotal": 16468,
+            "iconicCounts": [
+              265,
+              9445,
+              2793,
+              999,
+              1016,
+              552
+            ]
+          },
+          "legs": {
+            "total": 16528,
+            "legendary": 15502,
+            "talentCount": 7000,
+            "talentTotal": 16528,
+            "iconicCounts": [
+              245,
+              8142,
+              2522,
+              1547,
+              1673,
+              1373
+            ]
+          },
+          "boots": {
+            "total": 16489,
+            "legendary": 15424,
+            "talentCount": 6836,
+            "talentTotal": 16489,
+            "iconicCounts": [
+              282,
+              7651,
+              1889,
+              993,
+              1182,
+              3427
+            ]
+          },
+          "accessories": {
+            "total": 30760,
+            "legendary": 26122,
+            "talentCount": 7771,
+            "talentTotal": 30760,
+            "iconicCounts": [
+              272,
+              20226,
+              2345,
+              1837,
+              282,
+              1160
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 16654,
+            "specialCount": 10612,
+            "inscriptionCounts": {
+              "special": 10560,
+              "rare": 1486,
+              "common": 2544,
+              "specialCommon": 52,
+              "rareCommon": 202,
+              "commonCommon": 884
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 127,
+                "averageRoll": 0.06351181102362204,
+                "maximumRoll": 0.075,
+                "maxRollCount": 8
+              },
+              {
+                "id": 3001,
+                "observations": 89,
+                "averageRoll": 0.020640449438202254,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3002,
+                "observations": 86,
+                "averageRoll": 0.021197674418604654,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 16282,
+                "averageRoll": 0.02630463088072723,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1159
+              },
+              {
+                "id": 3004,
+                "observations": 70,
+                "averageRoll": 0.019242857142857145,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 4001,
+                "observations": 100,
+                "averageRoll": 0.020530000000000007,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 4002,
+                "observations": 93,
+                "averageRoll": 0.020021505376344093,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4003,
+                "observations": 16183,
+                "averageRoll": 0.025986158314280486,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1015
+              },
+              {
+                "id": 4004,
+                "observations": 75,
+                "averageRoll": 0.020746666666666674,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5001,
+                "observations": 92,
+                "averageRoll": 0.020847826086956525,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5002,
+                "observations": 69,
+                "averageRoll": 0.019797101449275368,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5003,
+                "observations": 12475,
+                "averageRoll": 0.026663326653306754,
+                "maximumRoll": 0.035,
+                "maxRollCount": 982
+              },
+              {
+                "id": 5004,
+                "observations": 50,
+                "averageRoll": 0.020139999999999998,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 8000,
+                "observations": 203,
+                "averageRoll": 0.055034482758620704,
+                "maximumRoll": 0.07,
+                "maxRollCount": 14
+              },
+              {
+                "id": 10002,
+                "observations": 3774,
+                "averageRoll": 0.017076576576576467,
+                "maximumRoll": 0.02,
+                "maxRollCount": 1034
+              },
+              {
+                "id": 10016,
+                "observations": 98,
+                "averageRoll": 0.05597959183673471,
+                "maximumRoll": 0.07,
+                "maxRollCount": 15
+              },
+              {
+                "id": 10101,
+                "observations": 96,
+                "averageRoll": 0.05704166666666669,
+                "maximumRoll": 0.07,
+                "maxRollCount": 11
+              }
+            ]
+          },
+          "flag": {
+            "total": 16653,
+            "specialCount": 1305,
+            "inscriptionCounts": {
+              "special": 1227,
+              "rare": 5810,
+              "common": 4837,
+              "specialCommon": 78,
+              "rareCommon": 832,
+              "commonCommon": 2121
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 149,
+                "averageRoll": 0.06383221476510068,
+                "maximumRoll": 0.075,
+                "maxRollCount": 12
+              },
+              {
+                "id": 3001,
+                "observations": 102,
+                "averageRoll": 0.020068627450980397,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 3002,
+                "observations": 127,
+                "averageRoll": 0.019811023622047255,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 16200,
+                "averageRoll": 0.024975987654321057,
+                "maximumRoll": 0.035,
+                "maxRollCount": 804
+              },
+              {
+                "id": 3004,
+                "observations": 75,
+                "averageRoll": 0.01905333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4001,
+                "observations": 131,
+                "averageRoll": 0.02182442748091604,
+                "maximumRoll": 0.035,
+                "maxRollCount": 7
+              },
+              {
+                "id": 4002,
+                "observations": 97,
+                "averageRoll": 0.02114432989690723,
+                "maximumRoll": 0.035,
+                "maxRollCount": 8
+              },
+              {
+                "id": 4003,
+                "observations": 16054,
+                "averageRoll": 0.02477899588887516,
+                "maximumRoll": 0.035,
+                "maxRollCount": 856
+              },
+              {
+                "id": 4004,
+                "observations": 95,
+                "averageRoll": 0.020768421052631582,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 5001,
+                "observations": 82,
+                "averageRoll": 0.022853658536585372,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 5002,
+                "observations": 89,
+                "averageRoll": 0.019269662921348324,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5003,
+                "observations": 13193,
+                "averageRoll": 0.02526354885166393,
+                "maximumRoll": 0.035,
+                "maxRollCount": 756
+              },
+              {
+                "id": 5004,
+                "observations": 76,
+                "averageRoll": 0.020710526315789485,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 8000,
+                "observations": 276,
+                "averageRoll": 0.056231884057971,
+                "maximumRoll": 0.07,
+                "maxRollCount": 16
+              },
+              {
+                "id": 10002,
+                "observations": 3013,
+                "averageRoll": 0.01588516428808492,
+                "maximumRoll": 0.02,
+                "maxRollCount": 546
+              },
+              {
+                "id": 10016,
+                "observations": 108,
+                "averageRoll": 0.05483333333333335,
+                "maximumRoll": 0.07,
+                "maxRollCount": 7
+              },
+              {
+                "id": 10101,
+                "observations": 92,
+                "averageRoll": 0.05850000000000004,
+                "maximumRoll": 0.07,
+                "maxRollCount": 8
+              }
+            ]
+          },
+          "instrument": {
+            "total": 16652,
+            "specialCount": 4425,
+            "inscriptionCounts": {
+              "special": 4401,
+              "rare": 2775,
+              "common": 6366,
+              "specialCommon": 24,
+              "rareCommon": 156,
+              "commonCommon": 1172
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 125,
+                "averageRoll": 0.06374399999999998,
+                "maximumRoll": 0.075,
+                "maxRollCount": 12
+              },
+              {
+                "id": 3001,
+                "observations": 106,
+                "averageRoll": 0.02084905660377359,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 107,
+                "averageRoll": 0.019551401869158883,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3003,
+                "observations": 15934,
+                "averageRoll": 0.024794213631228936,
+                "maximumRoll": 0.035,
+                "maxRollCount": 801
+              },
+              {
+                "id": 3004,
+                "observations": 92,
+                "averageRoll": 0.01953260869565218,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4001,
+                "observations": 79,
+                "averageRoll": 0.021189873417721525,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 4002,
+                "observations": 75,
+                "averageRoll": 0.021040000000000007,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 12311,
+                "averageRoll": 0.025510519048006094,
+                "maximumRoll": 0.035,
+                "maxRollCount": 727
+              },
+              {
+                "id": 4004,
+                "observations": 64,
+                "averageRoll": 0.019125000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 113,
+                "averageRoll": 0.019681415929203545,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5002,
+                "observations": 85,
+                "averageRoll": 0.01932941176470589,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5003,
+                "observations": 12613,
+                "averageRoll": 0.025259573455958376,
+                "maximumRoll": 0.035,
+                "maxRollCount": 829
+              },
+              {
+                "id": 5004,
+                "observations": 64,
+                "averageRoll": 0.019921875000000006,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 150,
+                "averageRoll": 0.023926666666666672,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6002,
+                "observations": 138,
+                "averageRoll": 0.02268840579710146,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6003,
+                "observations": 3933,
+                "averageRoll": 0.026783879989829607,
+                "maximumRoll": 0.035,
+                "maxRollCount": 335
+              },
+              {
+                "id": 6004,
+                "observations": 65,
+                "averageRoll": 0.02398461538461539,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 8000,
+                "observations": 125,
+                "averageRoll": 0.054016000000000015,
+                "maximumRoll": 0.07,
+                "maxRollCount": 11
+              },
+              {
+                "id": 10002,
+                "observations": 3369,
+                "averageRoll": 0.016468981893736925,
+                "maximumRoll": 0.02,
+                "maxRollCount": 840
+              },
+              {
+                "id": 10016,
+                "observations": 193,
+                "averageRoll": 0.054331606217616575,
+                "maximumRoll": 0.07,
+                "maxRollCount": 12
+              },
+              {
+                "id": 10101,
+                "observations": 215,
+                "averageRoll": 0.05432558139534884,
+                "maximumRoll": 0.07,
+                "maxRollCount": 15
+              }
+            ]
+          },
+          "emblem": {
+            "total": 16649,
+            "specialCount": 3249,
+            "inscriptionCounts": {
+              "special": 3125,
+              "rare": 4920,
+              "common": 5650,
+              "specialCommon": 124,
+              "rareCommon": 176,
+              "commonCommon": 1115
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 121,
+                "averageRoll": 0.06373553719008265,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 119,
+                "averageRoll": 0.020016806722689084,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3002,
+                "observations": 100,
+                "averageRoll": 0.021890000000000007,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 3003,
+                "observations": 15952,
+                "averageRoll": 0.02419690320962899,
+                "maximumRoll": 0.035,
+                "maxRollCount": 672
+              },
+              {
+                "id": 3004,
+                "observations": 87,
+                "averageRoll": 0.019310344827586208,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 109,
+                "averageRoll": 0.02027522935779818,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4002,
+                "observations": 79,
+                "averageRoll": 0.02211392405063292,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 4003,
+                "observations": 11845,
+                "averageRoll": 0.024947910510764264,
+                "maximumRoll": 0.035,
+                "maxRollCount": 603
+              },
+              {
+                "id": 4004,
+                "observations": 71,
+                "averageRoll": 0.020887323943661978,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 96,
+                "averageRoll": 0.020031250000000004,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5002,
+                "observations": 107,
+                "averageRoll": 0.02096261682242991,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 5003,
+                "observations": 13079,
+                "averageRoll": 0.02471351020720259,
+                "maximumRoll": 0.035,
+                "maxRollCount": 690
+              },
+              {
+                "id": 5004,
+                "observations": 97,
+                "averageRoll": 0.01984536082474228,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 6001,
+                "observations": 159,
+                "averageRoll": 0.025477987421383647,
+                "maximumRoll": 0.035,
+                "maxRollCount": 10
+              },
+              {
+                "id": 6002,
+                "observations": 111,
+                "averageRoll": 0.024495495495495505,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 6003,
+                "observations": 4344,
+                "averageRoll": 0.026690147329650072,
+                "maximumRoll": 0.035,
+                "maxRollCount": 337
+              },
+              {
+                "id": 6004,
+                "observations": 83,
+                "averageRoll": 0.024578313253012053,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 8000,
+                "observations": 118,
+                "averageRoll": 0.05577966101694917,
+                "maximumRoll": 0.07,
+                "maxRollCount": 6
+              },
+              {
+                "id": 10002,
+                "observations": 2830,
+                "averageRoll": 0.015562897526501729,
+                "maximumRoll": 0.02,
+                "maxRollCount": 436
+              },
+              {
+                "id": 10016,
+                "observations": 207,
+                "averageRoll": 0.05492753623188405,
+                "maximumRoll": 0.07,
+                "maxRollCount": 20
+              },
+              {
+                "id": 10101,
+                "observations": 233,
+                "averageRoll": 0.0537596566523605,
+                "maximumRoll": 0.07,
+                "maxRollCount": 17
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "611-179": {
       "generatedAtMs": 1796286970697,
@@ -46,7 +1445,570 @@
       "sps": 59.709,
       "tps": 96.082,
       "hps": 68.962,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 611,
+        "secondary": 179,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 413,
+            "legendary": 388,
+            "talentCount": 126,
+            "talentTotal": 413,
+            "iconicCounts": [
+              2,
+              228,
+              72,
+              23,
+              33,
+              30
+            ]
+          },
+          "helmet": {
+            "total": 411,
+            "legendary": 381,
+            "talentCount": 133,
+            "talentTotal": 411,
+            "iconicCounts": [
+              8,
+              234,
+              49,
+              31,
+              31,
+              28
+            ]
+          },
+          "chest": {
+            "total": 417,
+            "legendary": 402,
+            "talentCount": 143,
+            "talentTotal": 417,
+            "iconicCounts": [
+              9,
+              244,
+              57,
+              53,
+              19,
+              20
+            ]
+          },
+          "gloves": {
+            "total": 416,
+            "legendary": 386,
+            "talentCount": 128,
+            "talentTotal": 416,
+            "iconicCounts": [
+              11,
+              247,
+              62,
+              26,
+              24,
+              16
+            ]
+          },
+          "legs": {
+            "total": 416,
+            "legendary": 393,
+            "talentCount": 142,
+            "talentTotal": 416,
+            "iconicCounts": [
+              12,
+              209,
+              60,
+              41,
+              42,
+              29
+            ]
+          },
+          "boots": {
+            "total": 415,
+            "legendary": 399,
+            "talentCount": 154,
+            "talentTotal": 415,
+            "iconicCounts": [
+              14,
+              173,
+              43,
+              10,
+              44,
+              115
+            ]
+          },
+          "accessories": {
+            "total": 786,
+            "legendary": 675,
+            "talentCount": 209,
+            "talentTotal": 786,
+            "iconicCounts": [
+              9,
+              513,
+              56,
+              60,
+              6,
+              31
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 417,
+            "specialCount": 274,
+            "inscriptionCounts": {
+              "special": 274,
+              "rare": 48,
+              "common": 56,
+              "specialCommon": 0,
+              "rareCommon": 3,
+              "commonCommon": 23
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 4,
+                "averageRoll": 0.05975,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 409,
+                "averageRoll": 0.025674816625916863,
+                "maximumRoll": 0.035,
+                "maxRollCount": 24
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.023,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 3,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 404,
+                "averageRoll": 0.02674999999999998,
+                "maximumRoll": 0.035,
+                "maxRollCount": 20
+              },
+              {
+                "id": 5001,
+                "observations": 3,
+                "averageRoll": 0.015333333333333332,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 317,
+                "averageRoll": 0.02600630914826498,
+                "maximumRoll": 0.035,
+                "maxRollCount": 13
+              },
+              {
+                "id": 8000,
+                "observations": 9,
+                "averageRoll": 0.056,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10002,
+                "observations": 96,
+                "averageRoll": 0.017625000000000005,
+                "maximumRoll": 0.02,
+                "maxRollCount": 27
+              }
+            ]
+          },
+          "flag": {
+            "total": 417,
+            "specialCount": 25,
+            "inscriptionCounts": {
+              "special": 25,
+              "rare": 150,
+              "common": 150,
+              "specialCommon": 0,
+              "rareCommon": 19,
+              "commonCommon": 46
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 8,
+                "averageRoll": 0.064875,
+                "maximumRoll": 0.075,
+                "maxRollCount": 3
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.027,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 3,
+                "averageRoll": 0.018333333333333337,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 401,
+                "averageRoll": 0.025513715710723184,
+                "maximumRoll": 0.035,
+                "maxRollCount": 23
+              },
+              {
+                "id": 3004,
+                "observations": 2,
+                "averageRoll": 0.025,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 408,
+                "averageRoll": 0.025558823529411755,
+                "maximumRoll": 0.035,
+                "maxRollCount": 34
+              },
+              {
+                "id": 4004,
+                "observations": 2,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 334,
+                "averageRoll": 0.026089820359281427,
+                "maximumRoll": 0.035,
+                "maxRollCount": 16
+              },
+              {
+                "id": 8000,
+                "observations": 7,
+                "averageRoll": 0.05714285714285715,
+                "maximumRoll": 0.07,
+                "maxRollCount": 3
+              },
+              {
+                "id": 10002,
+                "observations": 75,
+                "averageRoll": 0.01629333333333334,
+                "maximumRoll": 0.02,
+                "maxRollCount": 10
+              },
+              {
+                "id": 10016,
+                "observations": 2,
+                "averageRoll": 0.043,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 4,
+                "averageRoll": 0.064,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "instrument": {
+            "total": 415,
+            "specialCount": 99,
+            "inscriptionCounts": {
+              "special": 98,
+              "rare": 101,
+              "common": 156,
+              "specialCommon": 1,
+              "rareCommon": 3,
+              "commonCommon": 32
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 5,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.0245,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 403,
+                "averageRoll": 0.024945409429280387,
+                "maximumRoll": 0.035,
+                "maxRollCount": 18
+              },
+              {
+                "id": 3004,
+                "observations": 4,
+                "averageRoll": 0.01575,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 4,
+                "averageRoll": 0.018250000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 292,
+                "averageRoll": 0.025815068493150677,
+                "maximumRoll": 0.035,
+                "maxRollCount": 12
+              },
+              {
+                "id": 4004,
+                "observations": 2,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 310,
+                "averageRoll": 0.025967741935483863,
+                "maximumRoll": 0.035,
+                "maxRollCount": 29
+              },
+              {
+                "id": 6002,
+                "observations": 1,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 116,
+                "averageRoll": 0.027948275862068973,
+                "maximumRoll": 0.035,
+                "maxRollCount": 20
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.046,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 99,
+                "averageRoll": 0.01752525252525253,
+                "maximumRoll": 0.02,
+                "maxRollCount": 26
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.06,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 2,
+                "averageRoll": 0.068,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 417,
+            "specialCount": 31,
+            "inscriptionCounts": {
+              "special": 30,
+              "rare": 159,
+              "common": 152,
+              "specialCommon": 1,
+              "rareCommon": 7,
+              "commonCommon": 44
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 1,
+                "averageRoll": 0.068,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 6,
+                "averageRoll": 0.022833333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 402,
+                "averageRoll": 0.025522388059701487,
+                "maximumRoll": 0.035,
+                "maxRollCount": 25
+              },
+              {
+                "id": 3004,
+                "observations": 2,
+                "averageRoll": 0.0175,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 296,
+                "averageRoll": 0.02513851351351351,
+                "maximumRoll": 0.035,
+                "maxRollCount": 16
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 339,
+                "averageRoll": 0.02532153392330383,
+                "maximumRoll": 0.035,
+                "maxRollCount": 28
+              },
+              {
+                "id": 6002,
+                "observations": 3,
+                "averageRoll": 0.02366666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 118,
+                "averageRoll": 0.026864406779661027,
+                "maximumRoll": 0.035,
+                "maxRollCount": 18
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.062,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 64,
+                "averageRoll": 0.016578125000000003,
+                "maximumRoll": 0.02,
+                "maxRollCount": 13
+              },
+              {
+                "id": 10016,
+                "observations": 8,
+                "averageRoll": 0.05575,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10101,
+                "observations": 5,
+                "averageRoll": 0.0536,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "611-6": {
       "generatedAtMs": 1796286970697,
@@ -62,7 +2024,493 @@
       "sps": 76.115,
       "tps": 77.54,
       "hps": 99.14,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 611,
+        "secondary": 6,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 135,
+            "legendary": 130,
+            "talentCount": 35,
+            "talentTotal": 135,
+            "iconicCounts": [
+              2,
+              92,
+              21,
+              3,
+              7,
+              5
+            ]
+          },
+          "helmet": {
+            "total": 134,
+            "legendary": 120,
+            "talentCount": 49,
+            "talentTotal": 134,
+            "iconicCounts": [
+              0,
+              93,
+              14,
+              6,
+              4,
+              3
+            ]
+          },
+          "chest": {
+            "total": 136,
+            "legendary": 131,
+            "talentCount": 37,
+            "talentTotal": 136,
+            "iconicCounts": [
+              4,
+              96,
+              19,
+              6,
+              1,
+              5
+            ]
+          },
+          "gloves": {
+            "total": 135,
+            "legendary": 130,
+            "talentCount": 32,
+            "talentTotal": 135,
+            "iconicCounts": [
+              4,
+              103,
+              13,
+              2,
+              2,
+              6
+            ]
+          },
+          "legs": {
+            "total": 134,
+            "legendary": 126,
+            "talentCount": 46,
+            "talentTotal": 134,
+            "iconicCounts": [
+              6,
+              92,
+              10,
+              7,
+              10,
+              1
+            ]
+          },
+          "boots": {
+            "total": 136,
+            "legendary": 128,
+            "talentCount": 36,
+            "talentTotal": 136,
+            "iconicCounts": [
+              6,
+              81,
+              15,
+              5,
+              8,
+              13
+            ]
+          },
+          "accessories": {
+            "total": 248,
+            "legendary": 188,
+            "talentCount": 62,
+            "talentTotal": 248,
+            "iconicCounts": [
+              1,
+              168,
+              8,
+              8,
+              0,
+              3
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 134,
+            "specialCount": 83,
+            "inscriptionCounts": {
+              "special": 82,
+              "rare": 12,
+              "common": 19,
+              "specialCommon": 1,
+              "rareCommon": 2,
+              "commonCommon": 17
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 131,
+                "averageRoll": 0.024625954198473285,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 130,
+                "averageRoll": 0.025584615384615397,
+                "maximumRoll": 0.035,
+                "maxRollCount": 9
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.032,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 112,
+                "averageRoll": 0.02731250000000001,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.023,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.064,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 21,
+                "averageRoll": 0.016476190476190478,
+                "maximumRoll": 0.02,
+                "maxRollCount": 2
+              }
+            ]
+          },
+          "flag": {
+            "total": 136,
+            "specialCount": 0,
+            "inscriptionCounts": {
+              "special": 0,
+              "rare": 51,
+              "common": 51,
+              "specialCommon": 0,
+              "rareCommon": 4,
+              "commonCommon": 19
+            },
+            "buffs": [
+              {
+                "id": 3003,
+                "observations": 131,
+                "averageRoll": 0.02544274809160306,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 3004,
+                "observations": 5,
+                "averageRoll": 0.022399999999999996,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 131,
+                "averageRoll": 0.025061068702290086,
+                "maximumRoll": 0.035,
+                "maxRollCount": 10
+              },
+              {
+                "id": 5003,
+                "observations": 114,
+                "averageRoll": 0.02454385964912282,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 2,
+                "averageRoll": 0.069,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10002,
+                "observations": 21,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.02,
+                "maxRollCount": 1
+              }
+            ]
+          },
+          "instrument": {
+            "total": 135,
+            "specialCount": 25,
+            "inscriptionCounts": {
+              "special": 25,
+              "rare": 29,
+              "common": 46,
+              "specialCommon": 0,
+              "rareCommon": 0,
+              "commonCommon": 19
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.017666666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 126,
+                "averageRoll": 0.025960317460317465,
+                "maximumRoll": 0.035,
+                "maxRollCount": 7
+              },
+              {
+                "id": 3004,
+                "observations": 3,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 99,
+                "averageRoll": 0.02414141414141415,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 106,
+                "averageRoll": 0.02572641509433963,
+                "maximumRoll": 0.035,
+                "maxRollCount": 11
+              },
+              {
+                "id": 6001,
+                "observations": 3,
+                "averageRoll": 0.023999999999999997,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 35,
+                "averageRoll": 0.026000000000000006,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 10002,
+                "observations": 24,
+                "averageRoll": 0.016333333333333335,
+                "maximumRoll": 0.02,
+                "maxRollCount": 3
+              },
+              {
+                "id": 10016,
+                "observations": 4,
+                "averageRoll": 0.052000000000000005,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              }
+            ]
+          },
+          "emblem": {
+            "total": 136,
+            "specialCount": 2,
+            "inscriptionCounts": {
+              "special": 2,
+              "rare": 59,
+              "common": 50,
+              "specialCommon": 0,
+              "rareCommon": 0,
+              "commonCommon": 14
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.0195,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 131,
+                "averageRoll": 0.024587786259541992,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 96,
+                "averageRoll": 0.025843750000000013,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 5001,
+                "observations": 2,
+                "averageRoll": 0.02,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 104,
+                "averageRoll": 0.02520192307692309,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 39,
+                "averageRoll": 0.026871794871794873,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.06,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 24,
+                "averageRoll": 0.015375,
+                "maximumRoll": 0.02,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.054,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 4,
+                "averageRoll": 0.056999999999999995,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "611-187": {
       "generatedAtMs": 1796286970697,
@@ -78,7 +2526,675 @@
       "sps": 56.226,
       "tps": 91.518,
       "hps": 73.296,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 611,
+        "secondary": 187,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 1393,
+            "legendary": 1346,
+            "talentCount": 556,
+            "talentTotal": 1393,
+            "iconicCounts": [
+              10,
+              683,
+              230,
+              143,
+              129,
+              151
+            ]
+          },
+          "helmet": {
+            "total": 1392,
+            "legendary": 1328,
+            "talentCount": 559,
+            "talentTotal": 1392,
+            "iconicCounts": [
+              3,
+              779,
+              209,
+              124,
+              102,
+              111
+            ]
+          },
+          "chest": {
+            "total": 1397,
+            "legendary": 1354,
+            "talentCount": 548,
+            "talentTotal": 1397,
+            "iconicCounts": [
+              6,
+              771,
+              216,
+              234,
+              28,
+              99
+            ]
+          },
+          "gloves": {
+            "total": 1398,
+            "legendary": 1341,
+            "talentCount": 482,
+            "talentTotal": 1398,
+            "iconicCounts": [
+              7,
+              799,
+              236,
+              119,
+              114,
+              66
+            ]
+          },
+          "legs": {
+            "total": 1394,
+            "legendary": 1337,
+            "talentCount": 560,
+            "talentTotal": 1394,
+            "iconicCounts": [
+              6,
+              666,
+              234,
+              157,
+              142,
+              132
+            ]
+          },
+          "boots": {
+            "total": 1392,
+            "legendary": 1340,
+            "talentCount": 549,
+            "talentTotal": 1392,
+            "iconicCounts": [
+              12,
+              646,
+              163,
+              96,
+              113,
+              310
+            ]
+          },
+          "accessories": {
+            "total": 2651,
+            "legendary": 2369,
+            "talentCount": 613,
+            "talentTotal": 2651,
+            "iconicCounts": [
+              18,
+              1833,
+              199,
+              186,
+              21,
+              112
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 1405,
+            "specialCount": 1004,
+            "inscriptionCounts": {
+              "special": 1002,
+              "rare": 141,
+              "common": 152,
+              "specialCommon": 2,
+              "rareCommon": 32,
+              "commonCommon": 50
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 2,
+                "averageRoll": 0.0645,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.02866666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 3,
+                "averageRoll": 0.015666666666666666,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 1396,
+                "averageRoll": 0.02585601719197707,
+                "maximumRoll": 0.035,
+                "maxRollCount": 52
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 7,
+                "averageRoll": 0.02142857142857143,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 7,
+                "averageRoll": 0.01842857142857143,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 1373,
+                "averageRoll": 0.026436270939548433,
+                "maximumRoll": 0.035,
+                "maxRollCount": 86
+              },
+              {
+                "id": 4004,
+                "observations": 5,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 6,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.021333333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 1075,
+                "averageRoll": 0.027088372093023245,
+                "maximumRoll": 0.035,
+                "maxRollCount": 98
+              },
+              {
+                "id": 5004,
+                "observations": 10,
+                "averageRoll": 0.020799999999999996,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 8000,
+                "observations": 13,
+                "averageRoll": 0.05984615384615385,
+                "maximumRoll": 0.07,
+                "maxRollCount": 3
+              },
+              {
+                "id": 10002,
+                "observations": 308,
+                "averageRoll": 0.01687987012987013,
+                "maximumRoll": 0.02,
+                "maxRollCount": 66
+              },
+              {
+                "id": 10016,
+                "observations": 3,
+                "averageRoll": 0.06066666666666667,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              }
+            ]
+          },
+          "flag": {
+            "total": 1402,
+            "specialCount": 38,
+            "inscriptionCounts": {
+              "special": 37,
+              "rare": 546,
+              "common": 411,
+              "specialCommon": 1,
+              "rareCommon": 87,
+              "commonCommon": 223
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 6,
+                "averageRoll": 0.068,
+                "maximumRoll": 0.075,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3001,
+                "observations": 4,
+                "averageRoll": 0.026,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 5,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 1382,
+                "averageRoll": 0.025227930535455852,
+                "maximumRoll": 0.035,
+                "maxRollCount": 89
+              },
+              {
+                "id": 3004,
+                "observations": 5,
+                "averageRoll": 0.0188,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 2,
+                "averageRoll": 0.0215,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 8,
+                "averageRoll": 0.018125000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 1379,
+                "averageRoll": 0.024984046410442325,
+                "maximumRoll": 0.035,
+                "maxRollCount": 79
+              },
+              {
+                "id": 4004,
+                "observations": 2,
+                "averageRoll": 0.0245,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 7,
+                "averageRoll": 0.021142857142857147,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.02,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 1104,
+                "averageRoll": 0.025416666666666664,
+                "maximumRoll": 0.035,
+                "maxRollCount": 68
+              },
+              {
+                "id": 5004,
+                "observations": 4,
+                "averageRoll": 0.02475,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 11,
+                "averageRoll": 0.061818181818181814,
+                "maximumRoll": 0.07,
+                "maxRollCount": 5
+              },
+              {
+                "id": 10002,
+                "observations": 276,
+                "averageRoll": 0.01598188405797102,
+                "maximumRoll": 0.02,
+                "maxRollCount": 50
+              },
+              {
+                "id": 10016,
+                "observations": 2,
+                "averageRoll": 0.05,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 6,
+                "averageRoll": 0.05200000000000001,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              }
+            ]
+          },
+          "instrument": {
+            "total": 1401,
+            "specialCount": 315,
+            "inscriptionCounts": {
+              "special": 313,
+              "rare": 317,
+              "common": 506,
+              "specialCommon": 2,
+              "rareCommon": 17,
+              "commonCommon": 133
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 2,
+                "averageRoll": 0.061,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 4,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.01,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 1380,
+                "averageRoll": 0.024768840579710127,
+                "maximumRoll": 0.035,
+                "maxRollCount": 72
+              },
+              {
+                "id": 3004,
+                "observations": 12,
+                "averageRoll": 0.019166666666666665,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4001,
+                "observations": 8,
+                "averageRoll": 0.023625,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 1066,
+                "averageRoll": 0.02581801125703564,
+                "maximumRoll": 0.035,
+                "maxRollCount": 54
+              },
+              {
+                "id": 4004,
+                "observations": 5,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 3,
+                "averageRoll": 0.019666666666666666,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 1066,
+                "averageRoll": 0.025504690431519688,
+                "maximumRoll": 0.035,
+                "maxRollCount": 73
+              },
+              {
+                "id": 5004,
+                "observations": 4,
+                "averageRoll": 0.018000000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 1,
+                "averageRoll": 0.027,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 1,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 311,
+                "averageRoll": 0.02647588424437299,
+                "maximumRoll": 0.035,
+                "maxRollCount": 26
+              },
+              {
+                "id": 6004,
+                "observations": 5,
+                "averageRoll": 0.0264,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 6,
+                "averageRoll": 0.057333333333333326,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 313,
+                "averageRoll": 0.01687220447284345,
+                "maximumRoll": 0.02,
+                "maxRollCount": 66
+              },
+              {
+                "id": 10016,
+                "observations": 6,
+                "averageRoll": 0.054,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 9,
+                "averageRoll": 0.05422222222222222,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 1405,
+            "specialCount": 84,
+            "inscriptionCounts": {
+              "special": 83,
+              "rare": 602,
+              "common": 511,
+              "specialCommon": 1,
+              "rareCommon": 29,
+              "commonCommon": 135
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 5,
+                "averageRoll": 0.0656,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 7,
+                "averageRoll": 0.01942857142857143,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 6,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 1362,
+                "averageRoll": 0.02493979441997062,
+                "maximumRoll": 0.035,
+                "maxRollCount": 71
+              },
+              {
+                "id": 3004,
+                "observations": 8,
+                "averageRoll": 0.021750000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 3,
+                "averageRoll": 0.023000000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 5,
+                "averageRoll": 0.029600000000000005,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 1055,
+                "averageRoll": 0.02505876777251182,
+                "maximumRoll": 0.035,
+                "maxRollCount": 41
+              },
+              {
+                "id": 5001,
+                "observations": 5,
+                "averageRoll": 0.020800000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 5,
+                "averageRoll": 0.022000000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5003,
+                "observations": 1120,
+                "averageRoll": 0.025392857142857127,
+                "maximumRoll": 0.035,
+                "maxRollCount": 78
+              },
+              {
+                "id": 5004,
+                "observations": 5,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 9,
+                "averageRoll": 0.03066666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6002,
+                "observations": 8,
+                "averageRoll": 0.025,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 336,
+                "averageRoll": 0.027434523809523798,
+                "maximumRoll": 0.035,
+                "maxRollCount": 36
+              },
+              {
+                "id": 6004,
+                "observations": 3,
+                "averageRoll": 0.028,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 3,
+                "averageRoll": 0.05000000000000001,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 257,
+                "averageRoll": 0.015560311284046693,
+                "maximumRoll": 0.02,
+                "maxRollCount": 47
+              },
+              {
+                "id": 10016,
+                "observations": 8,
+                "averageRoll": 0.05175,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 5,
+                "averageRoll": 0.06760000000000001,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "187-179": {
       "generatedAtMs": 1796286970697,
@@ -94,7 +3210,563 @@
       "sps": 53.147,
       "tps": 88.6,
       "hps": 3.672,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 187,
+        "secondary": 179,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 394,
+            "legendary": 389,
+            "talentCount": 104,
+            "talentTotal": 394,
+            "iconicCounts": [
+              0,
+              257,
+              66,
+              21,
+              27,
+              18
+            ]
+          },
+          "helmet": {
+            "total": 395,
+            "legendary": 385,
+            "talentCount": 103,
+            "talentTotal": 395,
+            "iconicCounts": [
+              0,
+              271,
+              64,
+              24,
+              17,
+              9
+            ]
+          },
+          "chest": {
+            "total": 393,
+            "legendary": 375,
+            "talentCount": 120,
+            "talentTotal": 393,
+            "iconicCounts": [
+              0,
+              262,
+              53,
+              50,
+              6,
+              4
+            ]
+          },
+          "gloves": {
+            "total": 392,
+            "legendary": 376,
+            "talentCount": 87,
+            "talentTotal": 392,
+            "iconicCounts": [
+              0,
+              288,
+              58,
+              9,
+              14,
+              7
+            ]
+          },
+          "legs": {
+            "total": 395,
+            "legendary": 382,
+            "talentCount": 127,
+            "talentTotal": 395,
+            "iconicCounts": [
+              0,
+              233,
+              67,
+              36,
+              34,
+              12
+            ]
+          },
+          "boots": {
+            "total": 396,
+            "legendary": 385,
+            "talentCount": 117,
+            "talentTotal": 396,
+            "iconicCounts": [
+              0,
+              191,
+              46,
+              21,
+              31,
+              96
+            ]
+          },
+          "accessories": {
+            "total": 745,
+            "legendary": 645,
+            "talentCount": 141,
+            "talentTotal": 745,
+            "iconicCounts": [
+              0,
+              568,
+              40,
+              26,
+              3,
+              8
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 397,
+            "specialCount": 261,
+            "inscriptionCounts": {
+              "special": 257,
+              "rare": 40,
+              "common": 48,
+              "specialCommon": 4,
+              "rareCommon": 7,
+              "commonCommon": 25
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 3,
+                "averageRoll": 0.06733333333333334,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 392,
+                "averageRoll": 0.025895408163265292,
+                "maximumRoll": 0.035,
+                "maxRollCount": 24
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.02,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 390,
+                "averageRoll": 0.0264179487179487,
+                "maximumRoll": 0.035,
+                "maxRollCount": 25
+              },
+              {
+                "id": 5001,
+                "observations": 2,
+                "averageRoll": 0.0295,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.034,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 306,
+                "averageRoll": 0.026601307189542473,
+                "maximumRoll": 0.035,
+                "maxRollCount": 20
+              },
+              {
+                "id": 8000,
+                "observations": 4,
+                "averageRoll": 0.048,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 88,
+                "averageRoll": 0.016909090909090915,
+                "maximumRoll": 0.02,
+                "maxRollCount": 16
+              }
+            ]
+          },
+          "flag": {
+            "total": 397,
+            "specialCount": 4,
+            "inscriptionCounts": {
+              "special": 4,
+              "rare": 121,
+              "common": 142,
+              "specialCommon": 0,
+              "rareCommon": 21,
+              "commonCommon": 62
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 2,
+                "averageRoll": 0.052000000000000005,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.025,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 393,
+                "averageRoll": 0.024798982188295158,
+                "maximumRoll": 0.035,
+                "maxRollCount": 19
+              },
+              {
+                "id": 4002,
+                "observations": 3,
+                "averageRoll": 0.018333333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 391,
+                "averageRoll": 0.02461636828644501,
+                "maximumRoll": 0.035,
+                "maxRollCount": 21
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 300,
+                "averageRoll": 0.026043333333333325,
+                "maximumRoll": 0.035,
+                "maxRollCount": 21
+              },
+              {
+                "id": 8000,
+                "observations": 2,
+                "averageRoll": 0.064,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 90,
+                "averageRoll": 0.01665555555555556,
+                "maximumRoll": 0.02,
+                "maxRollCount": 19
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.054,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 2,
+                "averageRoll": 0.058,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "instrument": {
+            "total": 393,
+            "specialCount": 70,
+            "inscriptionCounts": {
+              "special": 70,
+              "rare": 116,
+              "common": 145,
+              "specialCommon": 0,
+              "rareCommon": 4,
+              "commonCommon": 25
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 4,
+                "averageRoll": 0.0165,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 3,
+                "averageRoll": 0.007,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 372,
+                "averageRoll": 0.024303763440860212,
+                "maximumRoll": 0.035,
+                "maxRollCount": 28
+              },
+              {
+                "id": 4001,
+                "observations": 4,
+                "averageRoll": 0.01675,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 305,
+                "averageRoll": 0.025108196721311465,
+                "maximumRoll": 0.035,
+                "maxRollCount": 19
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 2,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 300,
+                "averageRoll": 0.024566666666666657,
+                "maximumRoll": 0.035,
+                "maxRollCount": 14
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 6,
+                "averageRoll": 0.0265,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 8,
+                "averageRoll": 0.021875,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 81,
+                "averageRoll": 0.025617283950617298,
+                "maximumRoll": 0.035,
+                "maxRollCount": 8
+              },
+              {
+                "id": 10002,
+                "observations": 84,
+                "averageRoll": 0.01604761904761905,
+                "maximumRoll": 0.02,
+                "maxRollCount": 15
+              },
+              {
+                "id": 10016,
+                "observations": 4,
+                "averageRoll": 0.061,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 2,
+                "averageRoll": 0.044,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 397,
+            "specialCount": 9,
+            "inscriptionCounts": {
+              "special": 9,
+              "rare": 164,
+              "common": 148,
+              "specialCommon": 0,
+              "rareCommon": 7,
+              "commonCommon": 48
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 2,
+                "averageRoll": 0.074,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 386,
+                "averageRoll": 0.02357772020725388,
+                "maximumRoll": 0.035,
+                "maxRollCount": 12
+              },
+              {
+                "id": 4003,
+                "observations": 300,
+                "averageRoll": 0.025209999999999996,
+                "maximumRoll": 0.035,
+                "maxRollCount": 18
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 314,
+                "averageRoll": 0.0249936305732484,
+                "maximumRoll": 0.035,
+                "maxRollCount": 13
+              },
+              {
+                "id": 6002,
+                "observations": 6,
+                "averageRoll": 0.022333333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 95,
+                "averageRoll": 0.02706315789473686,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.042,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 71,
+                "averageRoll": 0.01626760563380282,
+                "maximumRoll": 0.02,
+                "maxRollCount": 14
+              },
+              {
+                "id": 10016,
+                "observations": 3,
+                "averageRoll": 0.04533333333333334,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 5,
+                "averageRoll": 0.047599999999999996,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "187-611": {
       "generatedAtMs": 1796286970697,
@@ -110,7 +3782,549 @@
       "sps": 49.819,
       "tps": 80.661,
       "hps": 71.351,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 187,
+        "secondary": 611,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 512,
+            "legendary": 493,
+            "talentCount": 210,
+            "talentTotal": 512,
+            "iconicCounts": [
+              0,
+              212,
+              97,
+              52,
+              69,
+              63
+            ]
+          },
+          "helmet": {
+            "total": 512,
+            "legendary": 493,
+            "talentCount": 225,
+            "talentTotal": 512,
+            "iconicCounts": [
+              3,
+              261,
+              64,
+              46,
+              63,
+              56
+            ]
+          },
+          "chest": {
+            "total": 513,
+            "legendary": 501,
+            "talentCount": 219,
+            "talentTotal": 513,
+            "iconicCounts": [
+              3,
+              244,
+              93,
+              110,
+              12,
+              39
+            ]
+          },
+          "gloves": {
+            "total": 513,
+            "legendary": 496,
+            "talentCount": 188,
+            "talentTotal": 513,
+            "iconicCounts": [
+              2,
+              292,
+              77,
+              38,
+              53,
+              34
+            ]
+          },
+          "legs": {
+            "total": 512,
+            "legendary": 498,
+            "talentCount": 230,
+            "talentTotal": 512,
+            "iconicCounts": [
+              1,
+              232,
+              65,
+              67,
+              88,
+              45
+            ]
+          },
+          "boots": {
+            "total": 511,
+            "legendary": 501,
+            "talentCount": 218,
+            "talentTotal": 511,
+            "iconicCounts": [
+              1,
+              213,
+              58,
+              37,
+              34,
+              158
+            ]
+          },
+          "accessories": {
+            "total": 978,
+            "legendary": 898,
+            "talentCount": 238,
+            "talentTotal": 978,
+            "iconicCounts": [
+              1,
+              670,
+              87,
+              89,
+              6,
+              45
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 512,
+            "specialCount": 375,
+            "inscriptionCounts": {
+              "special": 373,
+              "rare": 45,
+              "common": 56,
+              "specialCommon": 2,
+              "rareCommon": 7,
+              "commonCommon": 19
+            },
+            "buffs": [
+              {
+                "id": 3003,
+                "observations": 512,
+                "averageRoll": 0.026183593749999987,
+                "maximumRoll": 0.035,
+                "maxRollCount": 31
+              },
+              {
+                "id": 4001,
+                "observations": 2,
+                "averageRoll": 0.018500000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 502,
+                "averageRoll": 0.026350597609561734,
+                "maximumRoll": 0.035,
+                "maxRollCount": 34
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 391,
+                "averageRoll": 0.02787979539641943,
+                "maximumRoll": 0.035,
+                "maxRollCount": 50
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.028,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 6,
+                "averageRoll": 0.06266666666666666,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 118,
+                "averageRoll": 0.017533898305084752,
+                "maximumRoll": 0.02,
+                "maxRollCount": 40
+              }
+            ]
+          },
+          "flag": {
+            "total": 513,
+            "specialCount": 25,
+            "inscriptionCounts": {
+              "special": 25,
+              "rare": 221,
+              "common": 114,
+              "specialCommon": 0,
+              "rareCommon": 34,
+              "commonCommon": 75
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 7,
+                "averageRoll": 0.060714285714285714,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 504,
+                "averageRoll": 0.02542460317460317,
+                "maximumRoll": 0.035,
+                "maxRollCount": 25
+              },
+              {
+                "id": 4001,
+                "observations": 2,
+                "averageRoll": 0.026,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 505,
+                "averageRoll": 0.0257089108910891,
+                "maximumRoll": 0.035,
+                "maxRollCount": 35
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 402,
+                "averageRoll": 0.0256592039800995,
+                "maximumRoll": 0.035,
+                "maxRollCount": 15
+              },
+              {
+                "id": 8000,
+                "observations": 5,
+                "averageRoll": 0.0548,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 109,
+                "averageRoll": 0.016201834862385325,
+                "maximumRoll": 0.02,
+                "maxRollCount": 13
+              },
+              {
+                "id": 10101,
+                "observations": 1,
+                "averageRoll": 0.07,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              }
+            ]
+          },
+          "instrument": {
+            "total": 514,
+            "specialCount": 181,
+            "inscriptionCounts": {
+              "special": 181,
+              "rare": 106,
+              "common": 174,
+              "specialCommon": 0,
+              "rareCommon": 7,
+              "commonCommon": 25
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 1,
+                "averageRoll": 0.056,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.022333333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 502,
+                "averageRoll": 0.02553386454183266,
+                "maximumRoll": 0.035,
+                "maxRollCount": 32
+              },
+              {
+                "id": 4003,
+                "observations": 410,
+                "averageRoll": 0.026026829268292667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 33
+              },
+              {
+                "id": 5002,
+                "observations": 2,
+                "averageRoll": 0.018000000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 376,
+                "averageRoll": 0.026276595744680845,
+                "maximumRoll": 0.035,
+                "maxRollCount": 33
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 5,
+                "averageRoll": 0.0196,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 1,
+                "averageRoll": 0.035,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 6003,
+                "observations": 104,
+                "averageRoll": 0.02714423076923078,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 10002,
+                "observations": 130,
+                "averageRoll": 0.016384615384615393,
+                "maximumRoll": 0.02,
+                "maxRollCount": 29
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.04,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 4,
+                "averageRoll": 0.06,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 513,
+            "specialCount": 48,
+            "inscriptionCounts": {
+              "special": 43,
+              "rare": 229,
+              "common": 173,
+              "specialCommon": 5,
+              "rareCommon": 11,
+              "commonCommon": 30
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 1,
+                "averageRoll": 0.066,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 503,
+                "averageRoll": 0.025214711729622263,
+                "maximumRoll": 0.035,
+                "maxRollCount": 31
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 420,
+                "averageRoll": 0.025866666666666652,
+                "maximumRoll": 0.035,
+                "maxRollCount": 23
+              },
+              {
+                "id": 4004,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 5,
+                "averageRoll": 0.016800000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 404,
+                "averageRoll": 0.024549504950495033,
+                "maximumRoll": 0.035,
+                "maxRollCount": 21
+              },
+              {
+                "id": 6001,
+                "observations": 6,
+                "averageRoll": 0.027833333333333335,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 1,
+                "averageRoll": 0.028,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 88,
+                "averageRoll": 0.02686363636363637,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 6004,
+                "observations": 1,
+                "averageRoll": 0.024,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 99,
+                "averageRoll": 0.01586868686868687,
+                "maximumRoll": 0.02,
+                "maxRollCount": 11
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.07,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10101,
+                "observations": 3,
+                "averageRoll": 0.046000000000000006,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "179-187": {
       "generatedAtMs": 1796286970697,
@@ -126,7 +4340,696 @@
       "sps": 53.228,
       "tps": 119.957,
       "hps": 3.376,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 179,
+        "secondary": 187,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 950,
+            "legendary": 838,
+            "talentCount": 318,
+            "talentTotal": 950,
+            "iconicCounts": [
+              7,
+              542,
+              179,
+              57,
+              25,
+              28
+            ]
+          },
+          "helmet": {
+            "total": 943,
+            "legendary": 823,
+            "talentCount": 288,
+            "talentTotal": 943,
+            "iconicCounts": [
+              5,
+              615,
+              120,
+              45,
+              14,
+              24
+            ]
+          },
+          "chest": {
+            "total": 947,
+            "legendary": 858,
+            "talentCount": 256,
+            "talentTotal": 947,
+            "iconicCounts": [
+              4,
+              672,
+              98,
+              60,
+              8,
+              16
+            ]
+          },
+          "gloves": {
+            "total": 950,
+            "legendary": 834,
+            "talentCount": 249,
+            "talentTotal": 950,
+            "iconicCounts": [
+              10,
+              687,
+              75,
+              33,
+              19,
+              10
+            ]
+          },
+          "legs": {
+            "total": 947,
+            "legendary": 862,
+            "talentCount": 269,
+            "talentTotal": 947,
+            "iconicCounts": [
+              5,
+              634,
+              111,
+              57,
+              33,
+              22
+            ]
+          },
+          "boots": {
+            "total": 948,
+            "legendary": 853,
+            "talentCount": 283,
+            "talentTotal": 948,
+            "iconicCounts": [
+              13,
+              579,
+              92,
+              35,
+              40,
+              94
+            ]
+          },
+          "accessories": {
+            "total": 1682,
+            "legendary": 1355,
+            "talentCount": 317,
+            "talentTotal": 1682,
+            "iconicCounts": [
+              15,
+              1192,
+              80,
+              48,
+              1,
+              19
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 956,
+            "specialCount": 464,
+            "inscriptionCounts": {
+              "special": 464,
+              "rare": 114,
+              "common": 208,
+              "specialCommon": 0,
+              "rareCommon": 24,
+              "commonCommon": 79
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 13,
+                "averageRoll": 0.0663846153846154,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 8,
+                "averageRoll": 0.021124999999999998,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 9,
+                "averageRoll": 0.022111111111111113,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 925,
+                "averageRoll": 0.025549189189189178,
+                "maximumRoll": 0.035,
+                "maxRollCount": 52
+              },
+              {
+                "id": 3004,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 5,
+                "averageRoll": 0.0194,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 5,
+                "averageRoll": 0.0268,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 926,
+                "averageRoll": 0.025371490280777533,
+                "maximumRoll": 0.035,
+                "maxRollCount": 57
+              },
+              {
+                "id": 4004,
+                "observations": 5,
+                "averageRoll": 0.017400000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 4,
+                "averageRoll": 0.028749999999999998,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5002,
+                "observations": 4,
+                "averageRoll": 0.021500000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 772,
+                "averageRoll": 0.02615025906735749,
+                "maximumRoll": 0.035,
+                "maxRollCount": 35
+              },
+              {
+                "id": 5004,
+                "observations": 5,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 15,
+                "averageRoll": 0.05386666666666667,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 163,
+                "averageRoll": 0.01625766871165645,
+                "maximumRoll": 0.02,
+                "maxRollCount": 34
+              },
+              {
+                "id": 10016,
+                "observations": 3,
+                "averageRoll": 0.057999999999999996,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 5,
+                "averageRoll": 0.0548,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "flag": {
+            "total": 955,
+            "specialCount": 14,
+            "inscriptionCounts": {
+              "special": 13,
+              "rare": 231,
+              "common": 399,
+              "specialCommon": 1,
+              "rareCommon": 30,
+              "commonCommon": 138
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 24,
+                "averageRoll": 0.060208333333333336,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 6,
+                "averageRoll": 0.0165,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 12,
+                "averageRoll": 0.016333333333333335,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 904,
+                "averageRoll": 0.024516592920353963,
+                "maximumRoll": 0.035,
+                "maxRollCount": 39
+              },
+              {
+                "id": 3004,
+                "observations": 9,
+                "averageRoll": 0.021555555555555553,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 7,
+                "averageRoll": 0.019142857142857145,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 4,
+                "averageRoll": 0.02,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 922,
+                "averageRoll": 0.024740780911062896,
+                "maximumRoll": 0.035,
+                "maxRollCount": 47
+              },
+              {
+                "id": 4004,
+                "observations": 4,
+                "averageRoll": 0.01875,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 10,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 8,
+                "averageRoll": 0.022875,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 774,
+                "averageRoll": 0.025306201550387597,
+                "maximumRoll": 0.035,
+                "maxRollCount": 59
+              },
+              {
+                "id": 5004,
+                "observations": 2,
+                "averageRoll": 0.034,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 18,
+                "averageRoll": 0.05333333333333333,
+                "maximumRoll": 0.07,
+                "maxRollCount": 3
+              },
+              {
+                "id": 10002,
+                "observations": 147,
+                "averageRoll": 0.015448979591836743,
+                "maximumRoll": 0.02,
+                "maxRollCount": 22
+              },
+              {
+                "id": 10016,
+                "observations": 3,
+                "averageRoll": 0.052,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 11,
+                "averageRoll": 0.05363636363636364,
+                "maximumRoll": 0.07,
+                "maxRollCount": 2
+              }
+            ]
+          },
+          "instrument": {
+            "total": 955,
+            "specialCount": 82,
+            "inscriptionCounts": {
+              "special": 82,
+              "rare": 173,
+              "common": 462,
+              "specialCommon": 0,
+              "rareCommon": 16,
+              "commonCommon": 69
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 9,
+                "averageRoll": 0.06755555555555556,
+                "maximumRoll": 0.075,
+                "maxRollCount": 2
+              },
+              {
+                "id": 3001,
+                "observations": 6,
+                "averageRoll": 0.017166666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 11,
+                "averageRoll": 0.019545454545454546,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 901,
+                "averageRoll": 0.023857935627081005,
+                "maximumRoll": 0.035,
+                "maxRollCount": 41
+              },
+              {
+                "id": 3004,
+                "observations": 7,
+                "averageRoll": 0.015714285714285715,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 5,
+                "averageRoll": 0.0186,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 5,
+                "averageRoll": 0.0204,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 4003,
+                "observations": 683,
+                "averageRoll": 0.024582723279648604,
+                "maximumRoll": 0.035,
+                "maxRollCount": 37
+              },
+              {
+                "id": 5001,
+                "observations": 7,
+                "averageRoll": 0.01685714285714286,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 6,
+                "averageRoll": 0.01916666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 762,
+                "averageRoll": 0.02466929133858266,
+                "maximumRoll": 0.035,
+                "maxRollCount": 38
+              },
+              {
+                "id": 5004,
+                "observations": 7,
+                "averageRoll": 0.020428571428571428,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 8,
+                "averageRoll": 0.02675,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 13,
+                "averageRoll": 0.02276923076923077,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 6003,
+                "observations": 248,
+                "averageRoll": 0.0265524193548387,
+                "maximumRoll": 0.035,
+                "maxRollCount": 17
+              },
+              {
+                "id": 6004,
+                "observations": 8,
+                "averageRoll": 0.0225,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 6,
+                "averageRoll": 0.056999999999999995,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 142,
+                "averageRoll": 0.015274647887323951,
+                "maximumRoll": 0.02,
+                "maxRollCount": 28
+              },
+              {
+                "id": 10016,
+                "observations": 17,
+                "averageRoll": 0.05176470588235295,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 14,
+                "averageRoll": 0.054000000000000006,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 955,
+            "specialCount": 31,
+            "inscriptionCounts": {
+              "special": 31,
+              "rare": 269,
+              "common": 411,
+              "specialCommon": 0,
+              "rareCommon": 18,
+              "commonCommon": 92
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 9,
+                "averageRoll": 0.06766666666666667,
+                "maximumRoll": 0.075,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3001,
+                "observations": 9,
+                "averageRoll": 0.01722222222222222,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 4,
+                "averageRoll": 0.02375,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 904,
+                "averageRoll": 0.024038716814159273,
+                "maximumRoll": 0.035,
+                "maxRollCount": 32
+              },
+              {
+                "id": 3004,
+                "observations": 9,
+                "averageRoll": 0.018666666666666668,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 7,
+                "averageRoll": 0.016571428571428574,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.020499999999999997,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 678,
+                "averageRoll": 0.02483038348082595,
+                "maximumRoll": 0.035,
+                "maxRollCount": 32
+              },
+              {
+                "id": 4004,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 10,
+                "averageRoll": 0.0174,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 8,
+                "averageRoll": 0.0205,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 724,
+                "averageRoll": 0.024404696132596656,
+                "maximumRoll": 0.035,
+                "maxRollCount": 31
+              },
+              {
+                "id": 5004,
+                "observations": 6,
+                "averageRoll": 0.019833333333333335,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 10,
+                "averageRoll": 0.027000000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 10,
+                "averageRoll": 0.0211,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 250,
+                "averageRoll": 0.027095999999999995,
+                "maximumRoll": 0.035,
+                "maxRollCount": 28
+              },
+              {
+                "id": 6004,
+                "observations": 9,
+                "averageRoll": 0.020444444444444446,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 6,
+                "averageRoll": 0.06133333333333333,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 173,
+                "averageRoll": 0.01613294797687862,
+                "maximumRoll": 0.02,
+                "maxRollCount": 29
+              },
+              {
+                "id": 10016,
+                "observations": 25,
+                "averageRoll": 0.053360000000000005,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 9,
+                "averageRoll": 0.049555555555555554,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "179-459": {
       "generatedAtMs": 1796286970697,
@@ -142,7 +5045,633 @@
       "sps": 41.985,
       "tps": 82.68,
       "hps": 2.391,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 179,
+        "secondary": 459,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 330,
+            "legendary": 288,
+            "talentCount": 83,
+            "talentTotal": 330,
+            "iconicCounts": [
+              2,
+              194,
+              51,
+              23,
+              9,
+              9
+            ]
+          },
+          "helmet": {
+            "total": 334,
+            "legendary": 293,
+            "talentCount": 92,
+            "talentTotal": 334,
+            "iconicCounts": [
+              1,
+              208,
+              42,
+              28,
+              8,
+              6
+            ]
+          },
+          "chest": {
+            "total": 329,
+            "legendary": 297,
+            "talentCount": 97,
+            "talentTotal": 329,
+            "iconicCounts": [
+              0,
+              209,
+              43,
+              33,
+              8,
+              4
+            ]
+          },
+          "gloves": {
+            "total": 332,
+            "legendary": 301,
+            "talentCount": 87,
+            "talentTotal": 332,
+            "iconicCounts": [
+              1,
+              223,
+              50,
+              16,
+              6,
+              5
+            ]
+          },
+          "legs": {
+            "total": 333,
+            "legendary": 310,
+            "talentCount": 100,
+            "talentTotal": 333,
+            "iconicCounts": [
+              2,
+              207,
+              39,
+              28,
+              28,
+              6
+            ]
+          },
+          "boots": {
+            "total": 334,
+            "legendary": 309,
+            "talentCount": 98,
+            "talentTotal": 334,
+            "iconicCounts": [
+              3,
+              180,
+              27,
+              17,
+              26,
+              56
+            ]
+          },
+          "accessories": {
+            "total": 605,
+            "legendary": 517,
+            "talentCount": 90,
+            "talentTotal": 605,
+            "iconicCounts": [
+              0,
+              450,
+              34,
+              23,
+              2,
+              8
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 335,
+            "specialCount": 192,
+            "inscriptionCounts": {
+              "special": 192,
+              "rare": 32,
+              "common": 49,
+              "specialCommon": 0,
+              "rareCommon": 16,
+              "commonCommon": 31
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 2,
+                "averageRoll": 0.06,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 3,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 328,
+                "averageRoll": 0.02575914634146341,
+                "maximumRoll": 0.035,
+                "maxRollCount": 17
+              },
+              {
+                "id": 3004,
+                "observations": 2,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.026,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.023,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 324,
+                "averageRoll": 0.025694444444444436,
+                "maximumRoll": 0.035,
+                "maxRollCount": 23
+              },
+              {
+                "id": 4004,
+                "observations": 3,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.033,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.02766666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 264,
+                "averageRoll": 0.02657196969696969,
+                "maximumRoll": 0.035,
+                "maxRollCount": 20
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.026,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 5,
+                "averageRoll": 0.0468,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 66,
+                "averageRoll": 0.016666666666666666,
+                "maximumRoll": 0.02,
+                "maxRollCount": 13
+              }
+            ]
+          },
+          "flag": {
+            "total": 335,
+            "specialCount": 2,
+            "inscriptionCounts": {
+              "special": 2,
+              "rare": 115,
+              "common": 107,
+              "specialCommon": 0,
+              "rareCommon": 14,
+              "commonCommon": 59
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 4,
+                "averageRoll": 0.066,
+                "maximumRoll": 0.075,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 324,
+                "averageRoll": 0.024645061728395052,
+                "maximumRoll": 0.035,
+                "maxRollCount": 17
+              },
+              {
+                "id": 3004,
+                "observations": 4,
+                "averageRoll": 0.0215,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 6,
+                "averageRoll": 0.03216666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4002,
+                "observations": 1,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 319,
+                "averageRoll": 0.02476175548589341,
+                "maximumRoll": 0.035,
+                "maxRollCount": 13
+              },
+              {
+                "id": 5001,
+                "observations": 2,
+                "averageRoll": 0.033,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 5002,
+                "observations": 1,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 284,
+                "averageRoll": 0.02561619718309858,
+                "maximumRoll": 0.035,
+                "maxRollCount": 22
+              },
+              {
+                "id": 8000,
+                "observations": 9,
+                "averageRoll": 0.05311111111111111,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 44,
+                "averageRoll": 0.016795454545454544,
+                "maximumRoll": 0.02,
+                "maxRollCount": 12
+              },
+              {
+                "id": 10016,
+                "observations": 4,
+                "averageRoll": 0.045000000000000005,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "instrument": {
+            "total": 335,
+            "specialCount": 48,
+            "inscriptionCounts": {
+              "special": 48,
+              "rare": 92,
+              "common": 128,
+              "specialCommon": 0,
+              "rareCommon": 6,
+              "commonCommon": 27
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 3,
+                "averageRoll": 0.06333333333333334,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 3,
+                "averageRoll": 0.017333333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 320,
+                "averageRoll": 0.023568749999999992,
+                "maximumRoll": 0.035,
+                "maxRollCount": 17
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.027,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.026,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 244,
+                "averageRoll": 0.02474999999999999,
+                "maximumRoll": 0.035,
+                "maxRollCount": 19
+              },
+              {
+                "id": 4004,
+                "observations": 2,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.025333333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 261,
+                "averageRoll": 0.025885057471264364,
+                "maximumRoll": 0.035,
+                "maxRollCount": 17
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6001,
+                "observations": 3,
+                "averageRoll": 0.026333333333333334,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 5,
+                "averageRoll": 0.028600000000000004,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 6003,
+                "observations": 83,
+                "averageRoll": 0.026903614457831338,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 8000,
+                "observations": 3,
+                "averageRoll": 0.051333333333333335,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 56,
+                "averageRoll": 0.016017857142857143,
+                "maximumRoll": 0.02,
+                "maxRollCount": 11
+              },
+              {
+                "id": 10016,
+                "observations": 10,
+                "averageRoll": 0.058399999999999994,
+                "maximumRoll": 0.07,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10101,
+                "observations": 3,
+                "averageRoll": 0.06733333333333334,
+                "maximumRoll": 0.07,
+                "maxRollCount": 2
+              }
+            ]
+          },
+          "emblem": {
+            "total": 335,
+            "specialCount": 5,
+            "inscriptionCounts": {
+              "special": 5,
+              "rare": 128,
+              "common": 134,
+              "specialCommon": 0,
+              "rareCommon": 3,
+              "commonCommon": 38
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 5,
+                "averageRoll": 0.0656,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3001,
+                "observations": 4,
+                "averageRoll": 0.018750000000000003,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 3,
+                "averageRoll": 0.015666666666666666,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 316,
+                "averageRoll": 0.02426582278481012,
+                "maximumRoll": 0.035,
+                "maxRollCount": 15
+              },
+              {
+                "id": 4001,
+                "observations": 2,
+                "averageRoll": 0.021,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 222,
+                "averageRoll": 0.02495945945945946,
+                "maximumRoll": 0.035,
+                "maxRollCount": 9
+              },
+              {
+                "id": 4004,
+                "observations": 2,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 4,
+                "averageRoll": 0.01825,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5002,
+                "observations": 3,
+                "averageRoll": 0.022000000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 268,
+                "averageRoll": 0.025671641791044777,
+                "maximumRoll": 0.035,
+                "maxRollCount": 19
+              },
+              {
+                "id": 6001,
+                "observations": 4,
+                "averageRoll": 0.0245,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6002,
+                "observations": 3,
+                "averageRoll": 0.021333333333333333,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 104,
+                "averageRoll": 0.027980769230769247,
+                "maximumRoll": 0.035,
+                "maxRollCount": 18
+              },
+              {
+                "id": 6004,
+                "observations": 1,
+                "averageRoll": 0.028,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 2,
+                "averageRoll": 0.046,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 43,
+                "averageRoll": 0.01618604651162791,
+                "maximumRoll": 0.02,
+                "maxRollCount": 9
+              },
+              {
+                "id": 10016,
+                "observations": 3,
+                "averageRoll": 0.052,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 14,
+                "averageRoll": 0.05642857142857143,
+                "maximumRoll": 0.07,
+                "maxRollCount": 3
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     },
     "187-186": {
       "generatedAtMs": 1796286970697,
@@ -158,7 +5687,437 @@
       "sps": 41.935,
       "tps": 83.991,
       "hps": 15.481,
-      "checkedAtUTC": "2026-12-03T11:22:40Z"
+      "buildQuality": {
+        "primary": 187,
+        "secondary": 186,
+        "generatedAtMs": 1796286970697,
+        "scenario": "7d/openField",
+        "equipment": {
+          "weapon": {
+            "total": 50,
+            "legendary": 50,
+            "talentCount": 14,
+            "talentTotal": 50,
+            "iconicCounts": [
+              0,
+              33,
+              8,
+              0,
+              6,
+              3
+            ]
+          },
+          "helmet": {
+            "total": 51,
+            "legendary": 50,
+            "talentCount": 10,
+            "talentTotal": 51,
+            "iconicCounts": [
+              0,
+              33,
+              13,
+              1,
+              1,
+              2
+            ]
+          },
+          "chest": {
+            "total": 52,
+            "legendary": 51,
+            "talentCount": 18,
+            "talentTotal": 52,
+            "iconicCounts": [
+              0,
+              32,
+              13,
+              5,
+              0,
+              1
+            ]
+          },
+          "gloves": {
+            "total": 52,
+            "legendary": 51,
+            "talentCount": 12,
+            "talentTotal": 52,
+            "iconicCounts": [
+              0,
+              38,
+              10,
+              1,
+              1,
+              1
+            ]
+          },
+          "legs": {
+            "total": 52,
+            "legendary": 52,
+            "talentCount": 17,
+            "talentTotal": 52,
+            "iconicCounts": [
+              0,
+              31,
+              10,
+              8,
+              2,
+              1
+            ]
+          },
+          "boots": {
+            "total": 52,
+            "legendary": 51,
+            "talentCount": 16,
+            "talentTotal": 52,
+            "iconicCounts": [
+              0,
+              34,
+              5,
+              1,
+              6,
+              5
+            ]
+          },
+          "accessories": {
+            "total": 94,
+            "legendary": 90,
+            "talentCount": 20,
+            "talentTotal": 94,
+            "iconicCounts": [
+              0,
+              62,
+              18,
+              7,
+              2,
+              1
+            ]
+          }
+        },
+        "armaments": {
+          "scroll": {
+            "total": 54,
+            "specialCount": 38,
+            "inscriptionCounts": {
+              "special": 38,
+              "rare": 3,
+              "common": 10,
+              "specialCommon": 0,
+              "rareCommon": 0,
+              "commonCommon": 1
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 1,
+                "averageRoll": 0.064,
+                "maximumRoll": 0.075,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 2,
+                "averageRoll": 0.025500000000000002,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 51,
+                "averageRoll": 0.02525490196078432,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.034,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 52,
+                "averageRoll": 0.0266923076923077,
+                "maximumRoll": 0.035,
+                "maxRollCount": 9
+              },
+              {
+                "id": 5003,
+                "observations": 33,
+                "averageRoll": 0.026212121212121214,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 8000,
+                "observations": 1,
+                "averageRoll": 0.044,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 20,
+                "averageRoll": 0.016550000000000002,
+                "maximumRoll": 0.02,
+                "maxRollCount": 6
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.058,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "flag": {
+            "total": 54,
+            "specialCount": 1,
+            "inscriptionCounts": {
+              "special": 1,
+              "rare": 23,
+              "common": 14,
+              "specialCommon": 0,
+              "rareCommon": 2,
+              "commonCommon": 8
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 2,
+                "averageRoll": 0.017,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 52,
+                "averageRoll": 0.025173076923076933,
+                "maximumRoll": 0.035,
+                "maxRollCount": 5
+              },
+              {
+                "id": 4002,
+                "observations": 2,
+                "averageRoll": 0.015,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 51,
+                "averageRoll": 0.026372549019607852,
+                "maximumRoll": 0.035,
+                "maxRollCount": 8
+              },
+              {
+                "id": 4004,
+                "observations": 1,
+                "averageRoll": 0.018,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.022,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 42,
+                "averageRoll": 0.025047619047619055,
+                "maximumRoll": 0.035,
+                "maxRollCount": 2
+              },
+              {
+                "id": 5004,
+                "observations": 1,
+                "averageRoll": 0.032,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 9,
+                "averageRoll": 0.01777777777777778,
+                "maximumRoll": 0.02,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10101,
+                "observations": 1,
+                "averageRoll": 0.048,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "instrument": {
+            "total": 54,
+            "specialCount": 13,
+            "inscriptionCounts": {
+              "special": 13,
+              "rare": 15,
+              "common": 18,
+              "specialCommon": 0,
+              "rareCommon": 1,
+              "commonCommon": 1
+            },
+            "buffs": [
+              {
+                "id": 2004,
+                "observations": 1,
+                "averageRoll": 0.075,
+                "maximumRoll": 0.075,
+                "maxRollCount": 1
+              },
+              {
+                "id": 3003,
+                "observations": 53,
+                "averageRoll": 0.023754716981132077,
+                "maximumRoll": 0.035,
+                "maxRollCount": 3
+              },
+              {
+                "id": 4003,
+                "observations": 35,
+                "averageRoll": 0.024028571428571437,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 44,
+                "averageRoll": 0.02461363636363637,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6003,
+                "observations": 18,
+                "averageRoll": 0.026888888888888893,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 6004,
+                "observations": 1,
+                "averageRoll": 0.016,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10002,
+                "observations": 7,
+                "averageRoll": 0.018571428571428572,
+                "maximumRoll": 0.02,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10101,
+                "observations": 3,
+                "averageRoll": 0.052,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          },
+          "emblem": {
+            "total": 54,
+            "specialCount": 4,
+            "inscriptionCounts": {
+              "special": 4,
+              "rare": 22,
+              "common": 14,
+              "specialCommon": 0,
+              "rareCommon": 2,
+              "commonCommon": 6
+            },
+            "buffs": [
+              {
+                "id": 3001,
+                "observations": 1,
+                "averageRoll": 0.029,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3002,
+                "observations": 1,
+                "averageRoll": 0.019,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 3003,
+                "observations": 49,
+                "averageRoll": 0.022857142857142864,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4001,
+                "observations": 1,
+                "averageRoll": 0.02,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 4003,
+                "observations": 39,
+                "averageRoll": 0.024820512820512824,
+                "maximumRoll": 0.035,
+                "maxRollCount": 6
+              },
+              {
+                "id": 5001,
+                "observations": 1,
+                "averageRoll": 0.023,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 5003,
+                "observations": 48,
+                "averageRoll": 0.026708333333333344,
+                "maximumRoll": 0.035,
+                "maxRollCount": 4
+              },
+              {
+                "id": 6002,
+                "observations": 3,
+                "averageRoll": 0.02366666666666667,
+                "maximumRoll": 0.035,
+                "maxRollCount": 0
+              },
+              {
+                "id": 6003,
+                "observations": 14,
+                "averageRoll": 0.0295,
+                "maximumRoll": 0.035,
+                "maxRollCount": 1
+              },
+              {
+                "id": 10002,
+                "observations": 4,
+                "averageRoll": 0.0125,
+                "maximumRoll": 0.02,
+                "maxRollCount": 0
+              },
+              {
+                "id": 10016,
+                "observations": 1,
+                "averageRoll": 0.054,
+                "maximumRoll": 0.07,
+                "maxRollCount": 0
+              }
+            ]
+          }
+        }
+      },
+      "checkedAtUTC": "2026-12-03T11:30:38Z"
     }
   },
   "history": [
@@ -6165,37 +12124,37 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-12-03T11:22:40Z",
+  "lastCheckedAtUTC": "2026-12-03T11:30:38Z",
   "lastRunSuccessCount": 10,
   "lastErrors": {},
   "lastRunNewCount": 0,
-  "lastRunUnchangedCount": 10,
+  "lastRunUnchangedCount": 0,
   "lastRunFailureCount": 0,
   "lastRunFreshCount": 10,
   "lastRunStaleCount": 0,
   "lastWarnings": {
-    "509-6": "Site-generated snapshot UNCHANGED; within 8h",
-    "509-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-6": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-187": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-186": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-611": "Site-generated snapshot UNCHANGED; within 8h",
-    "179-187": "Site-generated snapshot UNCHANGED; within 8h",
-    "179-459": "Site-generated snapshot UNCHANGED; within 8h"
+    "509-6": "Source values REVISED at same generation timestamp; within 8h",
+    "509-179": "Source values REVISED at same generation timestamp; within 8h",
+    "611-179": "Source values REVISED at same generation timestamp; within 8h",
+    "611-6": "Source values REVISED at same generation timestamp; within 8h",
+    "611-187": "Source values REVISED at same generation timestamp; within 8h",
+    "187-179": "Source values REVISED at same generation timestamp; within 8h",
+    "187-186": "Source values REVISED at same generation timestamp; within 8h",
+    "187-611": "Source values REVISED at same generation timestamp; within 8h",
+    "179-187": "Source values REVISED at same generation timestamp; within 8h",
+    "179-459": "Source values REVISED at same generation timestamp; within 8h"
   },
   "lastRunStatuses": {
-    "509-6": "unchanged",
-    "509-179": "unchanged",
-    "611-179": "unchanged",
-    "611-6": "unchanged",
-    "611-187": "unchanged",
-    "187-179": "unchanged",
-    "187-186": "unchanged",
-    "187-611": "unchanged",
-    "179-187": "unchanged",
-    "179-459": "unchanged"
+    "509-6": "revised",
+    "509-179": "revised",
+    "611-179": "revised",
+    "611-6": "revised",
+    "611-187": "revised",
+    "187-179": "revised",
+    "187-186": "revised",
+    "187-611": "revised",
+    "179-187": "revised",
+    "179-459": "revised"
   },
-  "lastRunRevisedCount": 0
+  "lastRunRevisedCount": 10
 }
