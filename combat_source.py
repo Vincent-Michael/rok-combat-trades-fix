@@ -94,64 +94,157 @@ def _objects(value):
             stack.extend(v for v in item if isinstance(v, (dict, list)))
 
 
-_BUILD_SCHEMA_LOGGED = False
+# Source slot order matches the public build breakdown. Buff stat IDs are
+# retained as IDs until their names and troop-type semantics can be verified.
+EQUIPMENT_SLOTS = {1: "weapon", 2: "helmet", 3: "chest", 4: "gloves",
+                   5: "legs", 6: "boots", 7: "accessories"}
+ARMAMENT_SLOTS = {1: "scroll", 2: "flag", 3: "instrument", 4: "emblem"}
 
-def _log_build_schema(scenario, records=None):
-    """Inspect only public aggregate loadout points in the selected scenario.
-    Keep the output bounded and never log raw HTML or individual reports.
-    """
-    global _BUILD_SCHEMA_LOGGED
-    if _BUILD_SCHEMA_LOGGED:
-        return
+
+def _count(value):
+    if type(value) is not int or value < 0:
+        raise ValueError("Invalid aggregate count")
+    return value
+
+
+def _unique_points(slot, records):
+    points = _resolve(slot["points"], records)
+    if not isinstance(points, list):
+        raise ValueError("Invalid points")
+    seen = set()
+    for point in points:
+        point = _resolve(point, records)
+        stamp = _count(point["bucketStartMs"])
+        if stamp in seen:
+            raise ValueError("Duplicate daily bucket")
+        seen.add(stamp)
+        yield point
+
+
+def _equipment_quality(slot, records):
+    total = legendary = talents = talent_total = 0
+    levels = [0] * 6
+    iconic_valid = True
+    for p in _unique_points(slot, records):
+        n = _count(p["sampleSize"])
+        l = _count(p["legendaryCount"])
+        other = _count(p["nonLegendaryCount"])
+        t = _count(p["specialTalentCount"])
+        no_t = _count(p["noSpecialTalentCount"])
+        if l + other != n or t + no_t != n:
+            raise ValueError("Equipment sample count mismatch")
+        total += n
+        legendary += l
+        talents += t
+        talent_total += n
+        try:
+            bucket = [0] * 6
+            entries = _resolve(p["iconicLevels"], records)
+            if not isinstance(entries, list):
+                raise ValueError("Missing iconic levels")
+            seen = set()
+            for item in entries:
+                item = _resolve(item, records)
+                level = _count(item["level"])
+                if level > 5 or level in seen:
+                    raise ValueError("Invalid iconic level")
+                seen.add(level)
+                bucket[level] = _count(item["count"])
+            if sum(bucket) != l:
+                raise ValueError("Iconic denominator mismatch")
+            levels = [a + b for a, b in zip(levels, bucket)]
+        except (KeyError, TypeError, ValueError):
+            iconic_valid = False
+    result = {"total": total, "legendary": legendary,
+              "talentCount": talents, "talentTotal": talent_total}
+    if iconic_valid:
+        result["iconicCounts"] = levels
+    return result
+
+
+def _armament_quality(slot, records):
+    total = special = 0
+    categories = {}
+    buffs = {}
+    for p in _unique_points(slot, records):
+        n = _count(p["sampleSize"])
+        ins = _resolve(p["inscriptions"], records)
+        if not isinstance(ins, dict):
+            raise ValueError("Invalid inscriptions")
+        counts = {key: _count(_resolve(ins[key], records)["count"])
+                  for key in ("special", "rare", "common", "specialCommon",
+                              "rareCommon", "commonCommon")}
+        # Empty inscription slots are possible; do not silently change the denominator.
+        if sum(counts.values()) > n:
+            raise ValueError("Inscription sample count mismatch")
+        total += n
+        special += counts["special"] + counts["specialCommon"]
+        for key, value in counts.items():
+            categories[key] = categories.get(key, 0) + value
+        entries = _resolve(p.get("buffs", []), records)
+        if not isinstance(entries, list):
+            continue
+        for item in entries:
+            try:
+                item = _resolve(item, records)
+                ident = _count(item["id"])
+                observations = _count(item["observations"])
+                avg = float(item["averageRoll"])
+                maximum = float(item["maximumRoll"])
+                max_count = _count(item["maxRollCount"])
+                if (not math.isfinite(avg) or not math.isfinite(maximum)
+                        or not 0 <= avg <= maximum or max_count > observations):
+                    continue
+                q = buffs.setdefault(ident, [0, 0.0, 0.0, 0])
+                q[0] += observations
+                q[1] += avg * observations
+                q[2] = max(q[2], maximum)
+                q[3] += max_count
+            except (KeyError, TypeError, ValueError, OverflowError):
+                continue
+    return {"total": total, "specialCount": special, "inscriptionCounts": categories,
+            "buffs": [{"id": ident, "observations": q[0],
+                       "averageRoll": q[1] / q[0], "maximumRoll": q[2], "maxRollCount": q[3]}
+                      for ident, q in sorted(buffs.items()) if q[0]]}
+
+
+def _attach_build_quality(snapshot, scenario, records=None):
+    """Attach aggregates only from the already matched 7d/openField scenario."""
+    records = records or {}
     try:
-        records = records or {}
         loadouts = _resolve(scenario.get("loadouts"), records)
         if not isinstance(loadouts, dict):
-            return  # Do not let a summary-only test fixture consume diagnostics.
-        import re
-        def preview(value, depth=0):
-            value = _resolve(value, records)
-            if depth >= 9:
-                return "<depth-limit>"
-            if isinstance(value, dict):
-                return {k: preview(v, depth + 1) for k, v in list(value.items())[:35]
-                        if isinstance(k, str) and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,60}", k)
-                        and not any(t in k.lower() for t in ("governor", "player", "token", "account", "email", "reportid"))}
-            if isinstance(value, list):
-                return {"length": len(value), "first": [preview(v, depth + 1) for v in value[:8]]}
-            if isinstance(value, (int, float, bool)) or value is None:
-                return value
-            if isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_. -]{1,60}", value):
-                return value
-            return "<omitted>"
-        any_slots = False
-        for kind in ("equipment", "armaments"):
+            return
+        result = {key: snapshot[key] for key in ("primary", "secondary", "generatedAtMs")}
+        result.update(scenario="7d/openField", equipment={}, armaments={})
+        for kind, mapping, decoder in (
+            ("equipment", EQUIPMENT_SLOTS, _equipment_quality),
+            ("armaments", ARMAMENT_SLOTS, _armament_quality),
+        ):
             group = _resolve(loadouts.get(kind), records)
             if not isinstance(group, dict):
                 continue
             slots = _resolve(group.get("slots"), records)
             if not isinstance(slots, list):
                 continue
-            examples = []
-            for slot in slots[:12]:
-                slot = _resolve(slot, records)
-                if not isinstance(slot, dict):
+            seen = set()
+            for slot in slots:
+                try:
+                    slot = _resolve(slot, records)
+                    name = mapping.get(slot["slot"])
+                    if not name:
+                        continue
+                    if name in seen:
+                        result[kind].pop(name, None)
+                        continue
+                    seen.add(name)
+                    result[kind][name] = decoder(slot, records)
+                except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
                     continue
-                points = _resolve(slot.get("points"), records)
-                if not isinstance(points, list):
-                    continue
-                point = next((p for p in reversed(points) if isinstance(_resolve(p, records), dict)), None)
-                examples.append({"slot": slot.get("slot"), "pointCount": len(points),
-                                 "slotKeys": list(slot.keys()), "point": preview(point)})
-            if examples:
-                any_slots = True
-                # One example per slot is sufficient to map IDs and aggregate fields.
-                for example in examples:
-                    print("BUILD_POINT " + kind + " " + json.dumps(example, ensure_ascii=True)[:11000], flush=True)
-        _BUILD_SCHEMA_LOGGED = any_slots
-    except Exception:
-        # Diagnostic failure must not change the existing trade results.
-        pass
+        if result["equipment"] or result["armaments"]:
+            snapshot["buildQuality"] = result
+    except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
+        pass  # Never discard valid combat data for missing loadout statistics.
 
 
 def _build_snapshot(data, summary, primary, secondary):
@@ -206,7 +299,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 if not all(math.isfinite(snapshot[k]) and snapshot[k] >= 0
                            for k in ("dps", "sps", "tps", "hps")):
                     continue
-                _log_build_schema(scenario, records)
+                _attach_build_quality(snapshot, scenario, records)
                 matches.append(snapshot)
             except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
                 continue
@@ -293,7 +386,7 @@ def _parse_legacy_page_snapshot(html, primary, secondary):
         scenario = data["ranges"]["7d"]["scenarios"]["openField"]
         summary = scenario["summary"]
         snapshot = _build_snapshot(data, summary, primary, secondary)
-        _log_build_schema(scenario)
+        _attach_build_quality(snapshot, scenario)
         return snapshot
     raise ValueError("No matching 7d/Open field Next.js data found")
 
@@ -342,6 +435,9 @@ def fetch_snapshot(primary, secondary, previous_generated_ms, parser, previous_s
         try:
             page_snapshot = fetch_page_snapshot(primary, secondary)
             if previous_generated_ms is None or page_snapshot['generatedAtMs'] >= previous_generated_ms:
+                if (isinstance(previous_snapshot, dict) and page_snapshot['generatedAtMs'] == previous_generated_ms
+                        and 'buildQuality' not in page_snapshot and 'buildQuality' in previous_snapshot):
+                    page_snapshot['buildQuality'] = previous_snapshot['buildQuality']
                 if previous_generated_ms is None or page_snapshot['generatedAtMs'] > previous_generated_ms:
                     status = 'new'
                 elif isinstance(previous_snapshot, dict) and any(
