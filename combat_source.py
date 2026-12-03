@@ -94,6 +94,54 @@ def _objects(value):
             stack.extend(v for v in item if isinstance(v, (dict, list)))
 
 
+_BUILD_SCHEMA_LOGGED = False
+
+def _log_build_schema(scenario, records=None):
+    """Report only structural keys from the exact selected scenario, once per run.
+    Never emit raw source values, individual player records, or identifiers.
+    This is a diagnostic, not a build-quality decoder.
+    """
+    global _BUILD_SCHEMA_LOGGED
+    if _BUILD_SCHEMA_LOGGED:
+        return
+    try:
+        records = records or {}
+        paths = []
+        allowed = {"summary", "equipment", "armament", "armaments", "build",
+                   "builds", "buildbreakdown", "equipmentstats", "armamentstats",
+                   "equipmentusage", "armamentusage", "iconic", "iconiclevels",
+                   "specialtalent", "inscriptions", "buffrolls", "weapon",
+                   "weapons", "helmet", "helms", "chest", "gloves", "legs",
+                   "boots", "accessories", "scroll", "flag", "instrument", "emblem"}
+        import re
+        def walk(value, prefix, depth):
+            if depth > 4 or len(paths) >= 70:
+                return
+            value = _resolve(value, records)
+            if isinstance(value, dict):
+                for key, child in list(value.items())[:40]:
+                    if not isinstance(key, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,40}", key):
+                        continue
+                    if depth == 0 or key.lower().replace("_", "") in allowed or prefix != "scenario":
+                        child = _resolve(child, records)
+                        path = prefix + "." + key
+                        shape = "object" if isinstance(child, dict) else "array" if isinstance(child, list) else type(child).__name__
+                        paths.append(path + ":" + shape)
+                        if key.lower() != "summary":
+                            walk(child, path, depth + 1)
+            elif isinstance(value, list) and value:
+                first = _resolve(value[0], records)
+                if isinstance(first, (dict, list)):
+                    walk(first, prefix + "[]", depth + 1)
+        walk(scenario, "scenario", 0)
+        if paths:
+            print("BUILD_SCHEMA 7d/openField " + " | ".join(paths[:70]), flush=True)
+            _BUILD_SCHEMA_LOGGED = True
+    except Exception:
+        # Diagnostics must not cause any trade retrieval failure.
+        pass
+
+
 def _build_snapshot(data, summary, primary, secondary):
     """Normalize source metrics for the shared 7d/Open Field snapshot schema."""
     stamp = int(data["generatedAtMs"])
@@ -146,6 +194,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 if not all(math.isfinite(snapshot[k]) and snapshot[k] >= 0
                            for k in ("dps", "sps", "tps", "hps")):
                     continue
+                _log_build_schema(scenario, records)
                 matches.append(snapshot)
             except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
                 continue
@@ -229,8 +278,11 @@ def _parse_legacy_page_snapshot(html, primary, secondary):
         pairing = data.get("pairing", {})
         if (pairing.get("primaryCommanderId"), pairing.get("secondaryCommanderId")) != (primary, secondary):
             continue
-        summary = data["ranges"]["7d"]["scenarios"]["openField"]["summary"]
-        return _build_snapshot(data, summary, primary, secondary)
+        scenario = data["ranges"]["7d"]["scenarios"]["openField"]
+        summary = scenario["summary"]
+        snapshot = _build_snapshot(data, summary, primary, secondary)
+        _log_build_schema(scenario)
+        return snapshot
     raise ValueError("No matching 7d/Open field Next.js data found")
 
 
