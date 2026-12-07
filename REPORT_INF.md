@@ -1,9 +1,9 @@
 # RoK Combat Lab — Infantry Trade Report
 
-**Workflow checked UTC:** 2026-12-07T17:15:35Z  
+**Workflow checked UTC:** 2026-12-07T21:42:00Z  
 **API site-generated UTC:** 2026-12-07 16:37 UTC  
 **Successful monitor checks:** 14/14  
-**Source verification:** API checks: 14/14; distinct site snapshots: 14/14; revised at same timestamp: 0/14; unchanged: 0/14; fresh site timestamps (<=8h): 14/14; stale site timestamps: 0/14  
+**Source verification:** API checks: 14/14; distinct site snapshots: 0/14; revised at same timestamp: 0/14; unchanged: 14/14; fresh site timestamps (<=8h): 14/14; stale site timestamps: 0/14  
 **Fresh site snapshots (age <= 8h):** 14/14  
 **Stale site snapshots:** 0/14  
 **Scenario:** 7 Days / Open Field ([3,1]); rolling seven days, independent of eight-hour monitoring.
@@ -18,20 +18,20 @@
 
 | Rank | Commander Pairing | Trade % | Δ pp | Reports | Site-generated UTC | Source status |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Yi Do / Ivar](https://rokbattles.com/combat-lab?primary=621&secondary=596) | 155.30% | +0.00 | 125 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 2 | [Sun Tzu / Yi Do](https://rokbattles.com/combat-lab?primary=595&secondary=621) | 127.65% | +1.84 | 140,841 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 3 | [Charles Martel / Yi Do](https://rokbattles.com/combat-lab?primary=10&secondary=621) | 126.44% | +0.00 | 3,910 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 4 | [Yi Do / Bai Qi](https://rokbattles.com/combat-lab?primary=621&secondary=545) | 111.70% | -0.03 | 2,267 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 5 | [Sun Tzu / Ivar](https://rokbattles.com/combat-lab?primary=595&secondary=596) | 108.44% | +0.37 | 30,246 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 6 | [Yi Do / Liu Che](https://rokbattles.com/combat-lab?primary=621&secondary=185) | 103.71% | +0.34 | 15,332 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 7 | [Sun Tzu / Bai Qi](https://rokbattles.com/combat-lab?primary=595&secondary=545) | 98.97% | -0.53 | 109,534 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 8 | [Sun Tzu / William Wallace](https://rokbattles.com/combat-lab?primary=595&secondary=194) | 95.54% | -1.39 | 7,094 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 9 | [Sun Tzu / Vercingetorix](https://rokbattles.com/combat-lab?primary=595&secondary=616) | 89.47% | -0.76 | 550 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 10 | [Bai Qi / Yi Do](https://rokbattles.com/combat-lab?primary=545&secondary=621) | 88.60% | +0.00 | 5,754 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 11 | [Sun Tzu / Liu Che](https://rokbattles.com/combat-lab?primary=595&secondary=185) | 86.69% | -0.80 | 27,147 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 12 | [Bai Qi / Vercingetorix](https://rokbattles.com/combat-lab?primary=545&secondary=616) | 86.13% | -2.10 | 772 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 13 | [Bai Qi / Liu Che](https://rokbattles.com/combat-lab?primary=545&secondary=185) | 69.53% | -0.30 | 30,059 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
-| 14 | [Bai Qi / Ivar](https://rokbattles.com/combat-lab?primary=545&secondary=596) | 54.31% | -0.01 | 1,216 | 2026-12-07 16:37 UTC | Distinct site-generated snapshot; within 8h |
+| 1 | [Yi Do / Ivar](https://rokbattles.com/combat-lab?primary=621&secondary=596) | 155.30% | +0.00 | 125 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 2 | [Sun Tzu / Yi Do](https://rokbattles.com/combat-lab?primary=595&secondary=621) | 127.65% | +1.84 | 140,841 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 3 | [Charles Martel / Yi Do](https://rokbattles.com/combat-lab?primary=10&secondary=621) | 126.44% | +0.00 | 3,910 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 4 | [Yi Do / Bai Qi](https://rokbattles.com/combat-lab?primary=621&secondary=545) | 111.70% | -0.03 | 2,267 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 5 | [Sun Tzu / Ivar](https://rokbattles.com/combat-lab?primary=595&secondary=596) | 108.44% | +0.37 | 30,246 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 6 | [Yi Do / Liu Che](https://rokbattles.com/combat-lab?primary=621&secondary=185) | 103.71% | +0.34 | 15,332 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 7 | [Sun Tzu / Bai Qi](https://rokbattles.com/combat-lab?primary=595&secondary=545) | 98.97% | -0.53 | 109,534 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 8 | [Sun Tzu / William Wallace](https://rokbattles.com/combat-lab?primary=595&secondary=194) | 95.54% | -1.39 | 7,094 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 9 | [Sun Tzu / Vercingetorix](https://rokbattles.com/combat-lab?primary=595&secondary=616) | 89.47% | -0.76 | 550 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 10 | [Bai Qi / Yi Do](https://rokbattles.com/combat-lab?primary=545&secondary=621) | 88.60% | +0.00 | 5,754 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 11 | [Sun Tzu / Liu Che](https://rokbattles.com/combat-lab?primary=595&secondary=185) | 86.69% | -0.80 | 27,147 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 12 | [Bai Qi / Vercingetorix](https://rokbattles.com/combat-lab?primary=545&secondary=616) | 86.13% | -2.10 | 772 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 13 | [Bai Qi / Liu Che](https://rokbattles.com/combat-lab?primary=545&secondary=185) | 69.53% | -0.30 | 30,059 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 14 | [Bai Qi / Ivar](https://rokbattles.com/combat-lab?primary=545&secondary=596) | 54.31% | -0.01 | 1,216 | 2026-12-07 16:37 UTC | Site-generated snapshot UNCHANGED; within 8h |
 
 Site-generated: 2026-12-07 16:37 UTC · Retrieved: 14/14 · Fresh site snapshots: 14/14 · Stale site snapshots: 0/14 · Retained after errors: 0 · Unavailable: 0.
 
@@ -62,4 +62,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Sun Tzu / Yi Do (140,841 reports). **Smallest dataset:** Yi Do / Ivar (125 reports; interpret cautiously).
 **Distinct-snapshot changes:** Yi Do / Ivar +0.00 pp; Sun Tzu / Yi Do +1.84 pp; Charles Martel / Yi Do +0.00 pp; Yi Do / Bai Qi -0.03 pp; Sun Tzu / Ivar +0.37 pp; Yi Do / Liu Che +0.34 pp; Sun Tzu / Bai Qi -0.53 pp; Sun Tzu / William Wallace -1.39 pp; Sun Tzu / Vercingetorix -0.76 pp; Bai Qi / Yi Do +0.00 pp; Sun Tzu / Liu Che -0.80 pp; Bai Qi / Vercingetorix -2.10 pp; Bai Qi / Liu Che -0.30 pp; Bai Qi / Ivar -0.01 pp.
 
-**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-07T17:15:35Z · API generated: 2026-12-07 16:37 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-07T21:42:00Z · API generated: 2026-12-07 16:37 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.

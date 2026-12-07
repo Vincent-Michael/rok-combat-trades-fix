@@ -717,7 +717,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "509-179": {
       "generatedAtMs": 1796661422978,
@@ -1429,7 +1429,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "611-179": {
       "generatedAtMs": 1796661422978,
@@ -1826,7 +1826,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "611-6": {
       "generatedAtMs": 1796661422978,
@@ -2167,7 +2167,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "611-187": {
       "generatedAtMs": 1796661422978,
@@ -2585,7 +2585,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "187-179": {
       "generatedAtMs": 1796661422978,
@@ -2982,7 +2982,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "187-611": {
       "generatedAtMs": 1796661422978,
@@ -3309,7 +3309,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "179-187": {
       "generatedAtMs": 1796661422978,
@@ -3818,7 +3818,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "179-459": {
       "generatedAtMs": 1796661422978,
@@ -4145,7 +4145,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     },
     "187-186": {
       "generatedAtMs": 1796661422978,
@@ -4409,7 +4409,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-07T17:16:15Z"
+      "checkedAtUTC": "2026-12-07T21:42:38Z"
     }
   },
   "history": [
@@ -78361,26 +78361,37 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-12-07T17:16:15Z",
+  "lastCheckedAtUTC": "2026-12-07T21:42:38Z",
   "lastRunSuccessCount": 10,
   "lastErrors": {},
-  "lastRunNewCount": 10,
-  "lastRunUnchangedCount": 0,
+  "lastRunNewCount": 0,
+  "lastRunUnchangedCount": 10,
   "lastRunFailureCount": 0,
   "lastRunFreshCount": 10,
   "lastRunStaleCount": 0,
-  "lastWarnings": {},
+  "lastWarnings": {
+    "509-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "509-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-186": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-611": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-459": "Site-generated snapshot UNCHANGED; within 8h"
+  },
   "lastRunStatuses": {
-    "509-6": "new",
-    "509-179": "new",
-    "611-179": "new",
-    "611-6": "new",
-    "611-187": "new",
-    "187-179": "new",
-    "187-186": "new",
-    "187-611": "new",
-    "179-187": "new",
-    "179-459": "new"
+    "509-6": "unchanged",
+    "509-179": "unchanged",
+    "611-179": "unchanged",
+    "611-6": "unchanged",
+    "611-187": "unchanged",
+    "187-179": "unchanged",
+    "187-186": "unchanged",
+    "187-611": "unchanged",
+    "179-187": "unchanged",
+    "179-459": "unchanged"
   },
   "lastRunRevisedCount": 0
 }
