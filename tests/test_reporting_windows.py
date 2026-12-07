@@ -11,14 +11,17 @@ class ReportingWindowTests(unittest.TestCase):
                         dps=1, sps=2, tps=3, hps=4)
         ranges = {"7d": {"scenarios": {"openField": {"summary": summary(110)}}}}
         if include_30:
-            ranges["30d"] = {"scenarios": {"openField": {"summary": summary(130)}}}
+            ranges["1m"] = {"scenarios": {"openField": {"summary": summary(130)}}}
         data = dict(generatedAtMs=1800000000000, pairing=dict(primaryCommanderId=10, secondaryCommanderId=621), ranges=ranges)
         flight = [1, "a:" + json.dumps(data) + "\n"]
         return "<script>self.__next_f.push(" + json.dumps(flight) + ")</script>"
 
     def test_exact_windows(self):
         self.assertEqual(parse_page_snapshot(self.html(), 10, 621)["tradePercent"], 110)
-        self.assertEqual(parse_page_snapshot(self.html(), 10, 621, "30d")["tradePercent"], 130)
+        snapshot = parse_page_snapshot(self.html(), 10, 621, "30d")
+        self.assertEqual(snapshot["tradePercent"], 130)
+        self.assertEqual(snapshot["sourceRange"], "1m")
+        self.assertEqual(parse_page_snapshot(self.html(), 10, 621, "1m")["tradePercent"], 130)
 
     def test_never_fallback_to_7d(self):
         with self.assertRaises(ValueError):

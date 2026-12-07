@@ -216,7 +216,7 @@ def _attach_build_quality(snapshot, scenario, records=None, window_key='7d'):
         if not isinstance(loadouts, dict):
             return
         result = {key: snapshot[key] for key in ("primary", "secondary", "generatedAtMs")}
-        result.update(scenario=f"{window_key}/openField", equipment={}, armaments={})
+        result.update(scenario=f"{'30d' if window_key == '1m' else window_key}/openField", equipment={}, armaments={})
         for kind, mapping, decoder in (
             ("equipment", EQUIPMENT_SLOTS, _equipment_quality),
             ("armaments", ARMAMENT_SLOTS, _armament_quality),
@@ -393,11 +393,13 @@ def _parse_legacy_page_snapshot(html, primary, secondary, window_key='7d'):
 
 def parse_page_snapshot(html, primary, secondary, window_key='7d'):
     """Preserve the previously proven per-script parser before trying fragments."""
-    if window_key not in ("7d", "30d"):
+    if window_key not in ("7d", "30d", "1m"):
         raise ValueError("Unsupported reporting window")
-    if window_key == "30d":
-        # Require the named 30d/openField range and the strict metric validation.
-        return _parse_fragmented_page_snapshot(html, primary, secondary, window_key)
+    if window_key in ("30d", "1m"):
+        # RoK Battles exposes the monthly range under the named key 1m.
+        snapshot = _parse_fragmented_page_snapshot(html, primary, secondary, "1m")
+        snapshot["sourceRange"] = "1m"
+        return snapshot
     try:
         return _parse_legacy_page_snapshot(html, primary, secondary)
     except (ValueError, KeyError, TypeError, AttributeError, IndexError, OverflowError):

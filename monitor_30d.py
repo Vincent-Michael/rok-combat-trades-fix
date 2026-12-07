@@ -12,6 +12,7 @@ from monitor_archer import PAIRS as ARCH
 
 ROOT = Path(__file__).resolve().parent
 SCENARIO = "30d/openField"
+SOURCE_RANGE = "1m"
 GROUPS = {"inf": INF, "cav": CAV, "archer": ARCH}
 
 
@@ -23,6 +24,7 @@ def collect():
         store = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         if store.get("scenario") != SCENARIO:
             store = {"scenario": SCENARIO, "snapshots": {}, "history": []}
+        store["sourceRange"] = SOURCE_RANGE
         now = utc_now()
         results = {}
         for name, p, s, *_ in pairs:
@@ -35,7 +37,7 @@ def collect():
                 error = denied
             else:
                 try:
-                    snapshot = fetch_page_snapshot(p, s, window_key="30d")
+                    snapshot = fetch_page_snapshot(p, s, window_key=SOURCE_RANGE)
                     if prior and snapshot["generatedAtMs"] < prior["generatedAtMs"]:
                         raise ValueError("Source older than stored snapshot")
                     if prior and snapshot["generatedAtMs"] == prior["generatedAtMs"]:
@@ -65,7 +67,7 @@ def collect():
         store["history"] = store["history"][-2000:]
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(store, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        lines = ["# RoK Combat Lab — 30 Days / Open Field", "", f"Checked: {now}", "",
+        lines = ["# RoK Combat Lab — 30 Days / Open Field", "", f"Checked: {now}", "Source range: 1m / Open Field", "",
                  f"Successful retrievals: {store['lastRunSuccessCount']}/{len(pairs)}", "",
                  "| Pairing | Trade | Battles | Status |", "|---|---:|---:|---|"]
         for name, p, s, *_ in pairs:
