@@ -208,7 +208,7 @@ def _armament_quality(slot, records):
                       for ident, q in sorted(buffs.items()) if q[0]]}
 
 
-def _attach_build_quality(snapshot, scenario, records=None):
+def _attach_build_quality(snapshot, scenario, records=None, window_key='7d'):
     """Attach aggregates only from the already matched 7d/openField scenario."""
     records = records or {}
     try:
@@ -216,7 +216,7 @@ def _attach_build_quality(snapshot, scenario, records=None):
         if not isinstance(loadouts, dict):
             return
         result = {key: snapshot[key] for key in ("primary", "secondary", "generatedAtMs")}
-        result.update(scenario="7d/openField", equipment={}, armaments={})
+        result.update(scenario=f"{window_key}/openField", equipment={}, armaments={})
         for kind, mapping, decoder in (
             ("equipment", EQUIPMENT_SLOTS, _equipment_quality),
             ("armaments", ARMAMENT_SLOTS, _armament_quality),
@@ -269,7 +269,7 @@ def _build_snapshot(data, summary, primary, secondary):
     }
 
 
-def _parse_fragmented_page_snapshot(html, primary, secondary):
+def _parse_fragmented_page_snapshot(html, primary, secondary, window_key='7d'):
     """Find exact pairing + 7d/Open Field summary in any JSON Flight row."""
     finder = _FlightScripts()
     finder.feed(html)
@@ -284,7 +284,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 if (int(pairing["primaryCommanderId"]), int(pairing["secondaryCommanderId"])) != (primary, secondary):
                     continue
                 ranges = _resolve(data["ranges"], records)
-                window = _resolve(ranges["7d"], records)
+                window = _resolve(ranges[window_key], records)
                 scenarios = _resolve(window["scenarios"], records)
                 scenario = _resolve(scenarios["openField"], records)
                 summary = _resolve(scenario["summary"], records)
@@ -299,7 +299,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
                 if not all(math.isfinite(snapshot[k]) and snapshot[k] >= 0
                            for k in ("dps", "sps", "tps", "hps")):
                     continue
-                _attach_build_quality(snapshot, scenario, records)
+                _attach_build_quality(snapshot, scenario, records, window_key)
                 matches.append(snapshot)
             except (KeyError, TypeError, ValueError, OverflowError, AttributeError):
                 continue
@@ -328,7 +328,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
             if not isinstance(ranges, dict):
                 continue
             windows.update(str(k) for k in ranges if k in ("7d", "30d", "180d", "365d", "1y", "6m", "1m"))
-            window = _resolve(ranges.get("7d", {}), records)
+            window = _resolve(ranges.get(window_key, {}), records)
             if not isinstance(window, dict):
                 continue
             scenarios = _resolve(window.get("scenarios", {}), records)
@@ -339,7 +339,7 @@ def _parse_fragmented_page_snapshot(html, primary, secondary):
             if isinstance(scenario, dict) and isinstance(_resolve(scenario.get("summary"), records), dict):
                 summaries_found += 1
     raise ValueError(
-        f"No matching 7d/Open field data: {len(finder.chunks)} chunks, {len(records)} JSON rows; "
+        f"No matching {window_key}/Open field data: {len(finder.chunks)} chunks, {len(records)} JSON rows; "
         f"pairs={','.join(sorted(pairs)[:8]) or 'none'}; target={matched_pairs}; "
         f"windows={','.join(sorted(windows)) or 'none'}; "
         f"scenarios={','.join(sorted(scenarios_found)) or 'none'}; summaries={summaries_found}"
@@ -361,7 +361,7 @@ class _LegacyFlightScripts(HTMLParser):
             self.scripts.append(data)
 
 
-def _parse_legacy_page_snapshot(html, primary, secondary):
+def _parse_legacy_page_snapshot(html, primary, secondary, window_key='7d'):
     """Read the exact 7d/Open field summary embedded in Next.js Flight HTML."""
     finder = _LegacyFlightScripts()
     finder.feed(html)
@@ -383,23 +383,28 @@ def _parse_legacy_page_snapshot(html, primary, secondary):
         pairing = data.get("pairing", {})
         if (pairing.get("primaryCommanderId"), pairing.get("secondaryCommanderId")) != (primary, secondary):
             continue
-        scenario = data["ranges"]["7d"]["scenarios"]["openField"]
+        scenario = data["ranges"][window_key]["scenarios"]["openField"]
         summary = scenario["summary"]
         snapshot = _build_snapshot(data, summary, primary, secondary)
-        _attach_build_quality(snapshot, scenario)
+        _attach_build_quality(snapshot, scenario, window_key=window_key)
         return snapshot
-    raise ValueError("No matching 7d/Open field Next.js data found")
+    raise ValueError(f"No matching {window_key}/Open field Next.js data found")
 
 
-def parse_page_snapshot(html, primary, secondary):
+def parse_page_snapshot(html, primary, secondary, window_key='7d'):
     """Preserve the previously proven per-script parser before trying fragments."""
+    if window_key not in ("7d", "30d"):
+        raise ValueError("Unsupported reporting window")
+    if window_key == "30d":
+        # Require the named 30d/openField range and the strict metric validation.
+        return _parse_fragmented_page_snapshot(html, primary, secondary, window_key)
     try:
         return _parse_legacy_page_snapshot(html, primary, secondary)
     except (ValueError, KeyError, TypeError, AttributeError, IndexError, OverflowError):
         return _parse_fragmented_page_snapshot(html, primary, secondary)
 
 
-def fetch_page_snapshot(primary, secondary):
+def fetch_page_snapshot(primary, secondary, window_key='7d'):
     url = "https://rokbattles.com/combat-lab?" + urlencode({"primary": primary, "secondary": secondary})
     request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RoKCombatTradesMonitor/4.0)", "Accept": "text/html", "Cache-Control": "no-cache"})
     with urlopen(request, timeout=35) as response:
@@ -411,7 +416,8 @@ def fetch_page_snapshot(primary, secondary):
         if len(raw) > MAX_HTML_BYTES:
             raise ValueError(f"HTML response exceeds {MAX_HTML_BYTES} bytes; refusing truncated JSON")
         html = raw.decode("utf-8")
-    return parse_page_snapshot(html, primary, secondary)
+    return (parse_page_snapshot(html, primary, secondary) if window_key == '7d'
+            else parse_page_snapshot(html, primary, secondary, window_key))
 
 
 def site_age_hours(generated_ms):

@@ -31,7 +31,7 @@ concurrency:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
 
@@ -64,5 +64,18 @@ jobs:
           git add REPORT_INF.md data/trades_inf.json REPORT_CAV.md data/trades_cav.json REPORT_ARCHER.md data/trades_archer.json charts/infantry.svg charts/cavalry.svg charts/archer.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Update Combat Lab infantry, cavalry and archer trade reports'
+            git push
+          fi
+
+      - name: Fetch separate 30-day Open Field snapshots
+        if: steps.gate.outputs.collect == 'true'
+        run: python monitor_30d.py
+
+      - name: Commit separate 30-day Open Field datasets
+        if: steps.gate.outputs.collect == 'true'
+        run: |
+          git add data/trades_*_30d.json REPORT_*_30D.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update separate 30-day Open Field snapshots'
             git push
           fi
