@@ -1,0 +1,38 @@
+{
+  "scenario": "30d/openField",
+  "snapshots": {},
+  "history": [],
+  "lastCheckedAtUTC": "2026-12-07T21:43:36Z",
+  "lastRunSuccessCount": 0,
+  "lastRunNewCount": 0,
+  "lastRunRevisedCount": 0,
+  "lastRunUnchangedCount": 0,
+  "lastRunFailureCount": 10,
+  "lastRunFreshCount": 0,
+  "lastRunStaleCount": 0,
+  "lastErrors": {
+    "509-6": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=509-6; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "509-179": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=509-179; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "611-179": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=611-179; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "611-6": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=611-6; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "611-187": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=611-187; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "187-179": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=187-179; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "187-186": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=187-186; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "187-611": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=187-611; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "179-187": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=179-187; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0",
+    "179-459": "ValueError: No matching 30d/Open field data: 15 chunks, 47 JSON rows; pairs=179-459; target=1; windows=1m,1y,6m,7d; scenarios=none; summaries=0"
+  },
+  "lastWarnings": {},
+  "lastRunStatuses": {
+    "509-6": "error",
+    "509-179": "error",
+    "611-179": "error",
+    "611-6": "error",
+    "611-187": "error",
+    "187-179": "error",
+    "187-186": "error",
+    "187-611": "error",
+    "179-187": "error",
+    "179-459": "error"
+  }
+}
