@@ -1,7 +1,7 @@
 # RoK Combat Lab — Archer Trade Report
 
-**Workflow checked UTC:** 2026-12-09T17:16:38Z  
-**API site-generated UTC:** 2026-12-09 16:38 UTC  
+**Workflow checked UTC:** 2026-12-10T01:16:18Z  
+**API site-generated UTC:** 2026-12-10 00:39 UTC  
 **Successful monitor checks:** 10/10  
 **Source verification:** API checks: 10/10; distinct site snapshots: 10/10; revised at same timestamp: 0/10; unchanged: 0/10; fresh site timestamps (<=8h): 10/10; stale site timestamps: 0/10  
 **Fresh site snapshots (age <= 8h):** 10/10  
@@ -18,18 +18,18 @@
 
 | Rank | Commander Pairing | Trade % | Δ pp | Reports | Site-generated UTC | Source status |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Qin Shi Huang / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=509&secondary=6) | 130.85% | -1.15 | 630,492 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 2 | [Qin Shi Huang / Zhuge Liang](https://rokbattles.com/combat-lab?primary=509&secondary=179) | 116.56% | -1.41 | 634,763 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 3 | [Alp Arslan / Zhuge Liang](https://rokbattles.com/combat-lab?primary=611&secondary=179) | 65.95% | -1.00 | 9,604 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 4 | [Hermann / Zhuge Liang](https://rokbattles.com/combat-lab?primary=187&secondary=179) | 62.68% | -0.13 | 25,315 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 5 | [Hermann / Alp Arslan](https://rokbattles.com/combat-lab?primary=187&secondary=611) | 60.97% | -2.33 | 21,163 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 6 | [Zhuge Liang / Philip II](https://rokbattles.com/combat-lab?primary=179&secondary=459) | 57.82% | +3.51 | 9,426 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 7 | [Alp Arslan / Hermann](https://rokbattles.com/combat-lab?primary=611&secondary=187) | 57.74% | -1.04 | 68,222 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 8 | [Zhuge Liang / Hermann](https://rokbattles.com/combat-lab?primary=179&secondary=187) | 54.56% | -3.20 | 14,636 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 9 | [Alp Arslan / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=611&secondary=6) | 53.34% | +0.12 | 2,957 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
-| 10 | [Hermann / Ashurbanipal](https://rokbattles.com/combat-lab?primary=187&secondary=186) | 51.72% | -0.92 | 489 | 2026-12-09 16:38 UTC | Distinct site-generated snapshot; within 8h |
+| 1 | [Qin Shi Huang / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=509&secondary=6) | 133.23% | +2.39 | 787,663 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 2 | [Qin Shi Huang / Zhuge Liang](https://rokbattles.com/combat-lab?primary=509&secondary=179) | 113.30% | -3.26 | 820,302 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 3 | [Zhuge Liang / Philip II](https://rokbattles.com/combat-lab?primary=179&secondary=459) | 77.31% | +19.49 | 15,731 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 4 | [Alp Arslan / Zhuge Liang](https://rokbattles.com/combat-lab?primary=611&secondary=179) | 60.82% | -5.13 | 11,581 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 5 | [Hermann / Zhuge Liang](https://rokbattles.com/combat-lab?primary=187&secondary=179) | 60.71% | -1.96 | 32,269 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 6 | [Hermann / Alp Arslan](https://rokbattles.com/combat-lab?primary=187&secondary=611) | 60.70% | -0.28 | 25,504 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 7 | [Hermann / Ashurbanipal](https://rokbattles.com/combat-lab?primary=187&secondary=186) | 58.58% | +6.87 | 759 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 8 | [Alp Arslan / Hermann](https://rokbattles.com/combat-lab?primary=611&secondary=187) | 58.03% | +0.30 | 86,537 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 9 | [Alp Arslan / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=611&secondary=6) | 51.98% | -1.36 | 3,440 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 10 | [Zhuge Liang / Hermann](https://rokbattles.com/combat-lab?primary=179&secondary=187) | 51.40% | -3.16 | 20,690 | 2026-12-10 00:39 UTC | Distinct site-generated snapshot; within 8h |
 
-Site-generated: 2026-12-09 16:38 UTC · Retrieved: 10/10 · Fresh site snapshots: 10/10 · Stale site snapshots: 0/10 · Retained after errors: 0 · Unavailable: 0.
+Site-generated: 2026-12-10 00:39 UTC · Retrieved: 10/10 · Fresh site snapshots: 10/10 · Stale site snapshots: 0/10 · Retained after errors: 0 · Unavailable: 0.
 
 ## Detailed Combat Statistics
 
@@ -37,21 +37,21 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 
 | Commander Pairing | KP Gained | KP Lost | DPS | SPS | TPS |
 |---|---:|---:|---:|---:|---:|
-| Qin Shi Huang / Yi Seong-Gye | 11,025.101M | 8,425.890M | 430.735 | 66.586 | 51.193 |
-| Qin Shi Huang / Zhuge Liang | 9,313.713M | 7,990.705M | 356.702 | 51.092 | 43.902 |
-| Alp Arslan / Zhuge Liang | 120.229M | 182.297M | 344.071 | 51.718 | 75.527 |
-| Hermann / Zhuge Liang | 218.923M | 349.294M | 240.574 | 35.998 | 56.899 |
-| Hermann / Alp Arslan | 197.451M | 323.824M | 248.552 | 38.971 | 65.569 |
-| Zhuge Liang / Philip II | 78.848M | 136.372M | 260.391 | 38.700 | 65.712 |
-| Alp Arslan / Hermann | 694.627M | 1,203.112M | 295.345 | 45.095 | 77.376 |
-| Zhuge Liang / Hermann | 151.428M | 277.531M | 300.013 | 44.819 | 84.116 |
-| Alp Arslan / Yi Seong-Gye | 34.801M | 65.242M | 349.304 | 53.339 | 107.440 |
-| Hermann / Ashurbanipal | 3.336M | 6.451M | 193.927 | 28.821 | 60.486 |
+| Qin Shi Huang / Yi Seong-Gye | 12,755.937M | 9,574.103M | 396.296 | 61.131 | 45.725 |
+| Qin Shi Huang / Zhuge Liang | 11,963.488M | 10,559.418M | 357.505 | 51.202 | 45.320 |
+| Zhuge Liang / Philip II | 171.407M | 221.724M | 328.339 | 52.855 | 61.476 |
+| Alp Arslan / Zhuge Liang | 120.173M | 197.580M | 296.906 | 45.583 | 72.207 |
+| Hermann / Zhuge Liang | 267.838M | 441.155M | 233.690 | 34.801 | 56.982 |
+| Hermann / Alp Arslan | 235.250M | 387.578M | 249.110 | 38.605 | 65.343 |
+| Hermann / Ashurbanipal | 5.269M | 8.994M | 201.822 | 29.635 | 54.112 |
+| Alp Arslan / Hermann | 871.509M | 1,501.782M | 296.143 | 45.139 | 77.272 |
+| Alp Arslan / Yi Seong-Gye | 36.963M | 71.109M | 332.564 | 51.037 | 105.984 |
+| Zhuge Liang / Hermann | 199.815M | 388.721M | 282.998 | 42.249 | 83.549 |
 
 ## Key Findings
 
-**Best trade:** Qin Shi Huang / Yi Seong-Gye at 130.85%. **Worst trade:** Hermann / Ashurbanipal at 51.72%.
-**Largest dataset:** Qin Shi Huang / Zhuge Liang (634,763 reports). **Smallest dataset:** Hermann / Ashurbanipal (489 reports; interpret cautiously).
-**Distinct-snapshot changes:** Qin Shi Huang / Yi Seong-Gye -1.15 pp; Qin Shi Huang / Zhuge Liang -1.41 pp; Alp Arslan / Zhuge Liang -1.00 pp; Hermann / Zhuge Liang -0.13 pp; Hermann / Alp Arslan -2.33 pp; Zhuge Liang / Philip II +3.51 pp; Alp Arslan / Hermann -1.04 pp; Zhuge Liang / Hermann -3.20 pp; Alp Arslan / Yi Seong-Gye +0.12 pp; Hermann / Ashurbanipal -0.92 pp.
+**Best trade:** Qin Shi Huang / Yi Seong-Gye at 133.23%. **Worst trade:** Zhuge Liang / Hermann at 51.40%.
+**Largest dataset:** Qin Shi Huang / Zhuge Liang (820,302 reports). **Smallest dataset:** Hermann / Ashurbanipal (759 reports; interpret cautiously).
+**Distinct-snapshot changes:** Qin Shi Huang / Yi Seong-Gye +2.39 pp; Qin Shi Huang / Zhuge Liang -3.26 pp; Zhuge Liang / Philip II +19.49 pp; Alp Arslan / Zhuge Liang -5.13 pp; Hermann / Zhuge Liang -1.96 pp; Hermann / Alp Arslan -0.28 pp; Hermann / Ashurbanipal +6.87 pp; Alp Arslan / Hermann +0.30 pp; Alp Arslan / Yi Seong-Gye -1.36 pp; Zhuge Liang / Hermann -3.16 pp.
 
-**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-09T17:16:38Z · API generated: 2026-12-09 16:38 UTC · Retrievals: 10/10 · Fresh site data: 10/10 · Stale source: 0/10 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-10T01:16:18Z · API generated: 2026-12-10 00:39 UTC · Retrievals: 10/10 · Fresh site data: 10/10 · Stale source: 0/10 · Historical data preserved; no 1-year baselines.
