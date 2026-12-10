@@ -1,23 +1,23 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-10T09:16:49Z
+Checked: 2026-12-10T17:17:08Z
 Source range: 1m / Open Field
 
 Successful retrievals: 14/14
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Ivan IV / William Marshal | 143.924% | 667975 | new |
-| Ivan IV / Achilles | 125.6079% | 2211772 | new |
-| Attila / Achilles | 88.7095% | 297223 | new |
-| Ivan IV / Vercingetorix | 110.7561% | 29867 | new |
-| Arthur Pendragon / Ivan IV | 120.5393% | 4541989 | new |
-| Arthur Pendragon / Achilles | 75.7158% | 792118 | new |
-| Arthur Pendragon / Gang Gamchan | 55.7457% | 120216 | new |
-| Arthur Pendragon / Hector | 76.7336% | 384447 | new |
-| Arthur Pendragon / Vercingetorix | 61.9107% | 166970 | new |
-| Achilles / Gang Gamchan | 80.4721% | 2812321 | new |
-| Achilles / Vercingetorix | 89.3374% | 150520 | new |
-| Achilles / William Marshal | 90.1322% | 351182 | new |
-| William Marshal / Achilles | 110.1193% | 172352 | new |
-| William Marshal / Ivan IV | 163.4298% | 290559 | new |
+| Ivan IV / William Marshal | 143.8369% | 677893 | new |
+| Ivan IV / Achilles | 125.4934% | 2240438 | new |
+| Attila / Achilles | 88.7672% | 298897 | new |
+| Ivan IV / Vercingetorix | 110.508% | 29947 | new |
+| Arthur Pendragon / Ivan IV | 120.3521% | 4575742 | new |
+| Arthur Pendragon / Achilles | 75.8695% | 805526 | new |
+| Arthur Pendragon / Gang Gamchan | 55.5285% | 120666 | new |
+| Arthur Pendragon / Hector | 76.5969% | 388835 | new |
+| Arthur Pendragon / Vercingetorix | 61.9218% | 169745 | new |
+| Achilles / Gang Gamchan | 80.3931% | 2832302 | new |
+| Achilles / Vercingetorix | 89.4356% | 151362 | new |
+| Achilles / William Marshal | 90.1106% | 352217 | new |
+| William Marshal / Achilles | 109.5895% | 174570 | new |
+| William Marshal / Ivan IV | 163.3416% | 292060 | new |
