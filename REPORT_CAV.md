@@ -1,7 +1,7 @@
 # RoK Combat Lab — Cavalry Trade Report
 
-**Workflow checked UTC:** 2026-12-11T01:15:54Z  
-**API site-generated UTC:** 2026-12-11 00:39 UTC  
+**Workflow checked UTC:** 2026-12-11T09:16:08Z  
+**API site-generated UTC:** 2026-12-11 08:39 UTC  
 **Successful monitor checks:** 14/14  
 **Source verification:** API checks: 14/14; distinct site snapshots: 14/14; revised at same timestamp: 0/14; unchanged: 0/14; fresh site timestamps (<=8h): 14/14; stale site timestamps: 0/14  
 **Fresh site snapshots (age <= 8h):** 14/14  
@@ -18,22 +18,22 @@
 
 | Rank | Commander Pairing | Trade % | Δ pp | Reports | Site-generated UTC | Source status |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [William Marshal / Ivan IV](https://rokbattles.com/combat-lab?primary=620&secondary=619) | 157.36% | -6.02 | 49,262 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 2 | [Ivan IV / William Marshal](https://rokbattles.com/combat-lab?primary=619&secondary=620) | 144.19% | +4.70 | 163,783 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 3 | [Attila / Achilles](https://rokbattles.com/combat-lab?primary=103&secondary=575) | 116.70% | +3.48 | 35,390 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 4 | [Ivan IV / Achilles](https://rokbattles.com/combat-lab?primary=619&secondary=575) | 112.09% | +0.08 | 302,258 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 5 | [William Marshal / Achilles](https://rokbattles.com/combat-lab?primary=620&secondary=575) | 109.19% | +0.20 | 55,499 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 6 | [Arthur Pendragon / Ivan IV](https://rokbattles.com/combat-lab?primary=540&secondary=619) | 106.97% | -0.94 | 529,212 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 7 | [Achilles / William Marshal](https://rokbattles.com/combat-lab?primary=575&secondary=620) | 91.53% | -0.75 | 29,013 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 8 | [Arthur Pendragon / Achilles](https://rokbattles.com/combat-lab?primary=540&secondary=575) | 91.12% | +1.80 | 170,992 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 9 | [Achilles / Vercingetorix](https://rokbattles.com/combat-lab?primary=575&secondary=616) | 80.05% | +0.22 | 14,867 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 10 | [Achilles / Gang Gamchan](https://rokbattles.com/combat-lab?primary=575&secondary=579) | 74.43% | -0.59 | 301,955 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 11 | [Arthur Pendragon / Hector](https://rokbattles.com/combat-lab?primary=540&secondary=576) | 73.70% | -1.11 | 43,348 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 12 | [Ivan IV / Vercingetorix](https://rokbattles.com/combat-lab?primary=619&secondary=616) | 70.33% | -2.42 | 2,486 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 13 | [Arthur Pendragon / Vercingetorix](https://rokbattles.com/combat-lab?primary=540&secondary=616) | 61.90% | -0.46 | 53,964 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
-| 14 | [Arthur Pendragon / Gang Gamchan](https://rokbattles.com/combat-lab?primary=540&secondary=579) | 51.73% | -0.45 | 8,123 | 2026-12-11 00:39 UTC | Distinct site-generated snapshot; within 8h |
+| 1 | [William Marshal / Ivan IV](https://rokbattles.com/combat-lab?primary=620&secondary=619) | 157.36% | +0.00 | 49,342 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 2 | [Ivan IV / William Marshal](https://rokbattles.com/combat-lab?primary=619&secondary=620) | 144.84% | +0.65 | 165,626 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 3 | [Attila / Achilles](https://rokbattles.com/combat-lab?primary=103&secondary=575) | 115.17% | -1.52 | 35,964 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 4 | [Ivan IV / Achilles](https://rokbattles.com/combat-lab?primary=619&secondary=575) | 112.14% | +0.06 | 304,424 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 5 | [William Marshal / Achilles](https://rokbattles.com/combat-lab?primary=620&secondary=575) | 109.63% | +0.44 | 55,916 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 6 | [Arthur Pendragon / Ivan IV](https://rokbattles.com/combat-lab?primary=540&secondary=619) | 106.81% | -0.16 | 532,779 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 7 | [Achilles / William Marshal](https://rokbattles.com/combat-lab?primary=575&secondary=620) | 92.70% | +1.16 | 29,505 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 8 | [Arthur Pendragon / Achilles](https://rokbattles.com/combat-lab?primary=540&secondary=575) | 91.15% | +0.02 | 172,014 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 9 | [Achilles / Vercingetorix](https://rokbattles.com/combat-lab?primary=575&secondary=616) | 79.89% | -0.17 | 14,937 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 10 | [Achilles / Gang Gamchan](https://rokbattles.com/combat-lab?primary=575&secondary=579) | 74.41% | -0.02 | 304,406 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 11 | [Arthur Pendragon / Hector](https://rokbattles.com/combat-lab?primary=540&secondary=576) | 74.06% | +0.36 | 43,777 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 12 | [Ivan IV / Vercingetorix](https://rokbattles.com/combat-lab?primary=619&secondary=616) | 70.20% | -0.13 | 2,503 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 13 | [Arthur Pendragon / Vercingetorix](https://rokbattles.com/combat-lab?primary=540&secondary=616) | 61.71% | -0.20 | 55,048 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 14 | [Arthur Pendragon / Gang Gamchan](https://rokbattles.com/combat-lab?primary=540&secondary=579) | 51.62% | -0.11 | 8,172 | 2026-12-11 08:39 UTC | Distinct site-generated snapshot; within 8h |
 
-Site-generated: 2026-12-11 00:39 UTC · Retrieved: 14/14 · Fresh site snapshots: 14/14 · Stale site snapshots: 0/14 · Retained after errors: 0 · Unavailable: 0.
+Site-generated: 2026-12-11 08:39 UTC · Retrieved: 14/14 · Fresh site snapshots: 14/14 · Stale site snapshots: 0/14 · Retained after errors: 0 · Unavailable: 0.
 
 ## Detailed Combat Statistics
 
@@ -41,25 +41,25 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 
 | Commander Pairing | KP Gained | KP Lost | DPS | SPS | TPS |
 |---|---:|---:|---:|---:|---:|
-| William Marshal / Ivan IV | 963.075M | 612.015M | 482.750 | 80.199 | 49.521 |
-| Ivan IV / William Marshal | 2,846.370M | 1,974.048M | 429.219 | 71.168 | 47.453 |
-| Attila / Achilles | 878.254M | 752.603M | 511.105 | 111.525 | 91.611 |
-| Ivan IV / Achilles | 4,684.157M | 4,179.077M | 382.314 | 64.229 | 54.756 |
-| William Marshal / Achilles | 787.772M | 721.467M | 374.597 | 56.834 | 51.062 |
-| Arthur Pendragon / Ivan IV | 8,206.070M | 7,671.388M | 424.617 | 68.005 | 63.382 |
-| Achilles / William Marshal | 351.665M | 384.191M | 321.175 | 50.531 | 53.874 |
-| Arthur Pendragon / Achilles | 2,751.786M | 3,019.821M | 442.118 | 68.211 | 75.008 |
-| Achilles / Vercingetorix | 176.435M | 220.398M | 308.671 | 47.380 | 58.110 |
-| Achilles / Gang Gamchan | 3,145.721M | 4,226.296M | 285.300 | 46.017 | 61.509 |
-| Arthur Pendragon / Hector | 500.115M | 678.566M | 340.443 | 52.781 | 71.185 |
-| Ivan IV / Vercingetorix | 20.909M | 29.729M | 195.093 | 32.387 | 44.554 |
-| Arthur Pendragon / Vercingetorix | 663.402M | 1,071.697M | 343.855 | 52.130 | 82.163 |
-| Arthur Pendragon / Gang Gamchan | 104.312M | 201.642M | 349.996 | 55.804 | 117.513 |
+| William Marshal / Ivan IV | 965.215M | 613.366M | 482.880 | 80.233 | 49.545 |
+| Ivan IV / William Marshal | 2,906.948M | 2,006.947M | 432.178 | 71.686 | 47.619 |
+| Attila / Achilles | 897.696M | 779.434M | 517.319 | 112.577 | 93.648 |
+| Ivan IV / Achilles | 4,749.147M | 4,234.880M | 384.601 | 64.596 | 55.050 |
+| William Marshal / Achilles | 795.309M | 725.443M | 375.651 | 57.054 | 51.000 |
+| Arthur Pendragon / Ivan IV | 8,283.013M | 7,755.036M | 425.297 | 68.143 | 63.632 |
+| Achilles / William Marshal | 364.462M | 393.175M | 326.319 | 51.372 | 54.085 |
+| Arthur Pendragon / Achilles | 2,781.551M | 3,051.756M | 443.360 | 68.350 | 75.232 |
+| Achilles / Vercingetorix | 176.949M | 221.498M | 308.448 | 47.337 | 58.180 |
+| Achilles / Gang Gamchan | 3,175.504M | 4,267.690M | 285.675 | 46.072 | 61.585 |
+| Arthur Pendragon / Hector | 509.441M | 687.887M | 343.443 | 53.372 | 71.490 |
+| Ivan IV / Vercingetorix | 20.995M | 29.905M | 194.642 | 32.337 | 44.571 |
+| Arthur Pendragon / Vercingetorix | 675.954M | 1,095.442M | 342.716 | 51.988 | 82.194 |
+| Arthur Pendragon / Gang Gamchan | 104.785M | 203.004M | 349.858 | 55.795 | 118.191 |
 
 ## Key Findings
 
-**Best trade:** William Marshal / Ivan IV at 157.36%. **Worst trade:** Arthur Pendragon / Gang Gamchan at 51.73%.
-**Largest dataset:** Arthur Pendragon / Ivan IV (529,212 reports). **Smallest dataset:** Ivan IV / Vercingetorix (2,486 reports; interpret cautiously).
-**Distinct-snapshot changes:** William Marshal / Ivan IV -6.02 pp; Ivan IV / William Marshal +4.70 pp; Attila / Achilles +3.48 pp; Ivan IV / Achilles +0.08 pp; William Marshal / Achilles +0.20 pp; Arthur Pendragon / Ivan IV -0.94 pp; Achilles / William Marshal -0.75 pp; Arthur Pendragon / Achilles +1.80 pp; Achilles / Vercingetorix +0.22 pp; Achilles / Gang Gamchan -0.59 pp; Arthur Pendragon / Hector -1.11 pp; Ivan IV / Vercingetorix -2.42 pp; Arthur Pendragon / Vercingetorix -0.46 pp; Arthur Pendragon / Gang Gamchan -0.45 pp.
+**Best trade:** William Marshal / Ivan IV at 157.36%. **Worst trade:** Arthur Pendragon / Gang Gamchan at 51.62%.
+**Largest dataset:** Arthur Pendragon / Ivan IV (532,779 reports). **Smallest dataset:** Ivan IV / Vercingetorix (2,503 reports; interpret cautiously).
+**Distinct-snapshot changes:** William Marshal / Ivan IV +0.00 pp; Ivan IV / William Marshal +0.65 pp; Attila / Achilles -1.52 pp; Ivan IV / Achilles +0.06 pp; William Marshal / Achilles +0.44 pp; Arthur Pendragon / Ivan IV -0.16 pp; Achilles / William Marshal +1.16 pp; Arthur Pendragon / Achilles +0.02 pp; Achilles / Vercingetorix -0.17 pp; Achilles / Gang Gamchan -0.02 pp; Arthur Pendragon / Hector +0.36 pp; Ivan IV / Vercingetorix -0.13 pp; Arthur Pendragon / Vercingetorix -0.20 pp; Arthur Pendragon / Gang Gamchan -0.11 pp.
 
-**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-11T01:15:54Z · API generated: 2026-12-11 00:39 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-11T09:16:08Z · API generated: 2026-12-11 08:39 UTC · Retrievals: 14/14 · Fresh site data: 14/14 · Stale source: 0/14 · Historical data preserved; no 1-year baselines.
