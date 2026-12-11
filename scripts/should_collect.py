@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 BERLIN = ZoneInfo("Europe/Berlin")
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
-EXPECTED_COUNTS = {"inf": 16, "cav": 17, "archer": 15}
+EXPECTED_COUNTS = {"inf": 16, "cav": 17, "archer": 16}
 
 
 def reporting_window(moment: datetime) -> tuple[str, int]:
