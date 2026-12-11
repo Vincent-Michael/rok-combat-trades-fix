@@ -508,7 +508,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "621-596": {
       "generatedAtMs": 1797007211648,
@@ -807,7 +807,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "621-185": {
       "generatedAtMs": 1797007211648,
@@ -1519,7 +1519,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-621": {
       "generatedAtMs": 1797007211648,
@@ -2231,7 +2231,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-596": {
       "generatedAtMs": 1797007211648,
@@ -2817,7 +2817,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "545-185": {
       "generatedAtMs": 1797007211648,
@@ -3529,7 +3529,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-545": {
       "generatedAtMs": 1797007211648,
@@ -4241,7 +4241,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "545-621": {
       "generatedAtMs": 1797007211648,
@@ -4876,7 +4876,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-185": {
       "generatedAtMs": 1797007211648,
@@ -5588,7 +5588,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-616": {
       "generatedAtMs": 1797007211648,
@@ -6104,7 +6104,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "545-616": {
       "generatedAtMs": 1797007211648,
@@ -6578,7 +6578,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "545-596": {
       "generatedAtMs": 1797007211648,
@@ -7017,7 +7017,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-194": {
       "generatedAtMs": 1797007211648,
@@ -7722,7 +7722,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "10-621": {
       "generatedAtMs": 1797007211648,
@@ -8196,7 +8196,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "595-623": {
       "generatedAtMs": 1797007211648,
@@ -8495,7 +8495,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     },
     "621-623": {
       "generatedAtMs": 1797007211648,
@@ -8801,7 +8801,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-11T17:23:37Z"
+      "checkedAtUTC": "2026-12-11T18:36:33Z"
     }
   },
   "history": [
@@ -219997,14 +219997,14 @@
       "checkedAtUTC": "2026-12-11T17:23:37Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-11T17:23:37Z",
+  "lastCheckedAtUTC": "2026-12-11T18:36:33Z",
   "lastRunSuccessCount": 16,
   "lastErrors": {},
   "resetNote": "Manual reset requested; the next successful 7-day/Open field API run starts a new comparison baseline.",
   "lastRunFreshCount": 16,
   "lastRunStaleCount": 0,
-  "lastRunNewCount": 2,
-  "lastRunUnchangedCount": 14,
+  "lastRunNewCount": 0,
+  "lastRunUnchangedCount": 16,
   "lastRunFailureCount": 0,
   "lastWarnings": {
     "10-621": "Site-generated snapshot UNCHANGED; within 8h",
@@ -220020,7 +220020,9 @@
     "545-621": "Site-generated snapshot UNCHANGED; within 8h",
     "595-185": "Site-generated snapshot UNCHANGED; within 8h",
     "595-616": "Site-generated snapshot UNCHANGED; within 8h",
-    "545-616": "Site-generated snapshot UNCHANGED; within 8h"
+    "545-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "621-623": "Site-generated snapshot UNCHANGED; within 8h"
   },
   "lastRunStatuses": {
     "10-621": "unchanged",
@@ -220037,8 +220039,8 @@
     "595-185": "unchanged",
     "595-616": "unchanged",
     "545-616": "unchanged",
-    "595-623": "new",
-    "621-623": "new"
+    "595-623": "unchanged",
+    "621-623": "unchanged"
   },
   "lastRunRevisedCount": 0
 }

@@ -1,9 +1,9 @@
 # RoK Combat Lab — Infantry Trade Report
 
-**Workflow checked UTC:** 2026-12-11T17:23:37Z  
+**Workflow checked UTC:** 2026-12-11T18:36:33Z  
 **API site-generated UTC:** 2026-12-11 16:40 UTC  
 **Successful monitor checks:** 16/16  
-**Source verification:** API checks: 16/16; distinct site snapshots: 2/16; revised at same timestamp: 0/16; unchanged: 14/16; fresh site timestamps (<=8h): 16/16; stale site timestamps: 0/16  
+**Source verification:** API checks: 16/16; distinct site snapshots: 0/16; revised at same timestamp: 0/16; unchanged: 16/16; fresh site timestamps (<=8h): 16/16; stale site timestamps: 0/16  
 **Fresh site snapshots (age <= 8h):** 16/16  
 **Stale site snapshots:** 0/16  
 **Scenario:** 7 Days / Open Field ([3,1]); rolling seven days, independent of eight-hour monitoring.
@@ -28,11 +28,11 @@
 | 8 | [Sun Tzu / Liu Che](https://rokbattles.com/combat-lab?primary=595&secondary=185) | 92.87% | -0.10 | 167,148 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 9 | [Charles Martel / Yi Do](https://rokbattles.com/combat-lab?primary=10&secondary=621) | 89.09% | +4.02 | 5,552 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 10 | [Bai Qi / Liu Che](https://rokbattles.com/combat-lab?primary=545&secondary=185) | 79.80% | -0.51 | 263,490 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
-| 11 | [Sun Tzu / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=595&secondary=623) | 79.30% | N/A | 281 | 2026-12-11 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 11 | [Sun Tzu / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=595&secondary=623) | 79.30% | N/A | 281 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 12 | [Bai Qi / Vercingetorix](https://rokbattles.com/combat-lab?primary=545&secondary=616) | 76.69% | -0.03 | 31,410 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 13 | [Sun Tzu / William Wallace](https://rokbattles.com/combat-lab?primary=595&secondary=194) | 74.65% | +0.01 | 50,589 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 14 | [Bai Qi / Ivar](https://rokbattles.com/combat-lab?primary=545&secondary=596) | 63.87% | -0.31 | 7,569 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
-| 15 | [Yi Do / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=621&secondary=623) | 55.11% | N/A | 123 | 2026-12-11 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 15 | [Yi Do / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=621&secondary=623) | 55.11% | N/A | 123 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 | 16 | [Sun Tzu / Vercingetorix](https://rokbattles.com/combat-lab?primary=595&secondary=616) | 53.96% | -0.26 | 6,887 | 2026-12-11 16:40 UTC | Site-generated snapshot UNCHANGED; within 8h |
 
 Site-generated: 2026-12-11 16:40 UTC · Retrieved: 16/16 · Fresh site snapshots: 16/16 · Stale site snapshots: 0/16 · Retained after errors: 0 · Unavailable: 0.
@@ -66,4 +66,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Sun Tzu / Bai Qi (671,794 reports). **Smallest dataset:** Yi Do / Julius Caesar Prime (123 reports; interpret cautiously).
 **Distinct-snapshot changes:** Sun Tzu / Yi Do +0.04 pp; Sun Tzu / Ivar -1.04 pp; Yi Do / Ivar +0.00 pp; Bai Qi / Yi Do -0.20 pp; Yi Do / Bai Qi -0.23 pp; Sun Tzu / Bai Qi -0.46 pp; Yi Do / Liu Che -0.03 pp; Sun Tzu / Liu Che -0.10 pp; Charles Martel / Yi Do +4.02 pp; Bai Qi / Liu Che -0.51 pp; Bai Qi / Vercingetorix -0.03 pp; Sun Tzu / William Wallace +0.01 pp; Bai Qi / Ivar -0.31 pp; Sun Tzu / Vercingetorix -0.26 pp.
 
-**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-11T17:23:37Z · API generated: 2026-12-11 16:40 UTC · Retrievals: 16/16 · Fresh site data: 16/16 · Stale source: 0/16 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_inf.json](data/trades_inf.json) · [REPORT_INF.md](REPORT_INF.md) · Workflow checked: 2026-12-11T18:36:33Z · API generated: 2026-12-11 16:40 UTC · Retrievals: 16/16 · Fresh site data: 16/16 · Stale source: 0/16 · Historical data preserved; no 1-year baselines.
