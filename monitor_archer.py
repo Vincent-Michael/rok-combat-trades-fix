@@ -26,6 +26,11 @@ PAIRS = [
     ("Hermann / Alp Arslan", 187, 611),
     ("Zhuge Liang / Hermann", 179, 187),
     ("Zhuge Liang / Philip II", 179, 459),
+    ("Cleopatra VII Prime / Alp Arslan", 624, 611),
+    ("Alp Arslan / Cleopatra VII Prime", 611, 624),
+    ("Cleopatra VII Prime / Julius Caesar Prime", 624, 623),
+    ("Cleopatra VII Prime / Zhuge Liang", 624, 179),
+    ("Cleopatra VII Prime / Yi Seong-Gye", 624, 6),
 ]
 
 

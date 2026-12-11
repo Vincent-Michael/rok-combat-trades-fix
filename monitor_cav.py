@@ -30,6 +30,9 @@ PAIRS = [
     ("Achilles / William Marshal", 575, 620),
     ("William Marshal / Achilles", 620, 575),
     ("William Marshal / Ivan IV", 620, 619),
+    ("Achilles / Julius Caesar Prime", 575, 623),
+    ("Ivan IV / Julius Caesar Prime", 619, 623),
+    ("Arthur Pendragon / Julius Caesar Prime", 540, 623),
 ]
 
 

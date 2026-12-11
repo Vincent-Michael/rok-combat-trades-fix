@@ -30,6 +30,8 @@ PAIRS = [
     ("Sun Tzu / Liu Che", 595, 185),
     ("Sun Tzu / Vercingetorix", 595, 616),
     ("Bai Qi / Vercingetorix", 545, 616),
+    ("Sun Tzu / Julius Caesar Prime", 595, 623),
+    ("Yi Do / Julius Caesar Prime", 621, 623),
 ]
 
 
