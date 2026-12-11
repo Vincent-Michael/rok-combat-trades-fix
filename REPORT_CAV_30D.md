@@ -1,6 +1,6 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-11T17:25:28Z
+Checked: 2026-12-11T18:38:04Z
 Source range: 1m / Open Field
 
 Successful retrievals: 17/17
@@ -21,6 +21,6 @@ Successful retrievals: 17/17
 | Achilles / William Marshal | 90.1331% | 347507 | unchanged |
 | William Marshal / Achilles | 110.2255% | 176038 | unchanged |
 | William Marshal / Ivan IV | 161.0919% | 292283 | unchanged |
-| Achilles / Julius Caesar Prime | 94.6158% | 2826 | new |
-| Ivan IV / Julius Caesar Prime | 106.3599% | 1050 | new |
-| Arthur Pendragon / Julius Caesar Prime | 148.3001% | 479 | new |
+| Achilles / Julius Caesar Prime | 94.6158% | 2826 | unchanged |
+| Ivan IV / Julius Caesar Prime | 106.3599% | 1050 | unchanged |
+| Arthur Pendragon / Julius Caesar Prime | 148.3001% | 479 | unchanged |

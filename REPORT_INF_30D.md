@@ -1,6 +1,6 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-11T17:25:02Z
+Checked: 2026-12-11T18:37:42Z
 Source range: 1m / Open Field
 
 Successful retrievals: 16/16
@@ -21,5 +21,5 @@ Successful retrievals: 16/16
 | Sun Tzu / Liu Che | 97.2071% | 1152934 | unchanged |
 | Sun Tzu / Vercingetorix | 76.0409% | 56056 | unchanged |
 | Bai Qi / Vercingetorix | 68.4017% | 162019 | unchanged |
-| Sun Tzu / Julius Caesar Prime | 79.2987% | 281 | new |
-| Yi Do / Julius Caesar Prime | 55.1095% | 123 | new |
+| Sun Tzu / Julius Caesar Prime | 79.2987% | 281 | unchanged |
+| Yi Do / Julius Caesar Prime | 55.1095% | 123 | unchanged |
