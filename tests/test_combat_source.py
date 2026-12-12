@@ -11,6 +11,7 @@ from combat_source import (
     fetch_snapshot,
     is_fresh,
     parse_page_snapshot,
+    parse_drastc_score,
     save_run_status,
     status_label,
 )
@@ -135,6 +136,36 @@ class SourceFetchTests(unittest.TestCase):
         self.assertEqual(parse_page_snapshot(html, 509, 179)["tradePercent"], 123.0)
         with self.assertRaisesRegex(ValueError, "target=0"):
             parse_page_snapshot(html, 509, 6)
+
+    def test_drastc_optional_source_score(self):
+        html = "<h2>DRASTC</h2><p>Overall score</p><div>7.52<span>/ 10</span></div><p>Confidence</p>"
+        self.assertEqual(parse_drastc_score(html), 7.52)
+        self.assertEqual(parse_drastc_score(html.replace("7.52", "0")), 0)
+        self.assertEqual(parse_drastc_score(html.replace("7.52", "10")), 10)
+        self.assertIsNone(parse_drastc_score(html.replace("7.52", "10.1")))
+        self.assertIsNone(parse_drastc_score("<script>" + html + "</script>"))
+        self.assertIsNone(parse_drastc_score(html + html.replace("7.52", "8.00")))
+        self.assertIsNone(parse_drastc_score("<h2>DRASTC</h2><p>Score unavailable</p>"))
+        self.assertIsNone(parse_drastc_score("<h2>Other</h2><p>Overall score 7.52 / 10</p>"))
+
+    def test_drastc_same_source_for_both_windows(self):
+        summary = {"battles": 200, "uniqueGovernors": 20,
+                   "killPointsGained": 1230, "killPointsLost": 1000,
+                   "weightedTradePercent": 123.0, "dps": 400, "sps": 57,
+                   "tps": 46, "hps": 1}
+        window = {"scenarios": {"openField": {"summary": summary}}}
+        data = {"generatedAtMs": 1796000000000,
+                "pairing": {"primaryCommanderId": 509, "secondaryCommanderId": 179},
+                "ranges": {"7d": window, "1m": window}}
+        flight = "a:" + json.dumps(["$", "$L2d", None, {"data": data}])
+        html = "<script>self.__next_f.push(" + json.dumps([1, flight]) + ")</script>"
+        html += "<h2>DRASTC</h2><p>Overall score</p><div>7.52<span>/ 10</span></div>"
+        for mode in ("7d", "30d"):
+            result = parse_page_snapshot(html, 509, 179, mode)
+            self.assertEqual(result["drastcScore"], 7.52)
+            self.assertEqual(result["drastcWindow"], "1y/openField")
+        with self.assertRaises(ValueError):
+            parse_page_snapshot(html, 179, 509)
 
     def test_html_retry_recovers_without_api(self):
         now = int(time.time() * 1000)

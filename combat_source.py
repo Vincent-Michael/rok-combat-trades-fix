@@ -6,6 +6,7 @@ Never replace a verified snapshot with a response carrying an older generation t
 """
 import json
 import math
+import re
 import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -391,6 +392,56 @@ def _parse_legacy_page_snapshot(html, primary, secondary, window_key='7d'):
     raise ValueError(f"No matching {window_key}/Open field Next.js data found")
 
 
+class _VisibleScoreText(HTMLParser):
+    """Read rendered source text, never arbitrary numbers in Flight scripts."""
+    def __init__(self):
+        super().__init__()
+        self.skip = []
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "template", "noscript"):
+            self.skip.append(tag)
+
+    def handle_endtag(self, tag):
+        if self.skip and self.skip[-1] == tag:
+            self.skip.pop()
+
+    def handle_data(self, data):
+        if not self.skip and data.strip():
+            self.parts.append(data.strip())
+
+
+def parse_drastc_score(html):
+    """Return the public overall score /10, or None if absent or ambiguous.
+
+    RoK Battles defines DRASTC on its most recent year of Open Field reports,
+    independently of the selected trade window. Never infer it from trade KP.
+    """
+    reader = _VisibleScoreText()
+    reader.feed(html)
+    text = " ".join(reader.parts)
+    raw = re.findall(r"\bDRASTC\s+Overall\s+score\s+([0-9]+(?:\.[0-9]+)?)\s*/\s*10\b", text, flags=re.IGNORECASE)
+    scores = {float(v) for v in raw}
+    if len(scores) != 1:
+        return None
+    score = scores.pop()
+    return score if math.isfinite(score) and 0 <= score <= 10 else None
+
+
+def _attach_drastc(snapshot, html):
+    # The caller has already validated the exact primary and secondary IDs.
+    # Optional data must never block the combat snapshot.
+    try:
+        score = parse_drastc_score(html)
+        if score is not None:
+            snapshot["drastcScore"] = score
+            snapshot["drastcWindow"] = "1y/openField"
+    except (ValueError, TypeError, OverflowError):
+        pass
+    return snapshot
+
+
 def parse_page_snapshot(html, primary, secondary, window_key='7d'):
     """Preserve the previously proven per-script parser before trying fragments."""
     if window_key not in ("7d", "30d", "1m"):
@@ -399,11 +450,12 @@ def parse_page_snapshot(html, primary, secondary, window_key='7d'):
         # RoK Battles exposes the monthly range under the named key 1m.
         snapshot = _parse_fragmented_page_snapshot(html, primary, secondary, "1m")
         snapshot["sourceRange"] = "1m"
-        return snapshot
+        return _attach_drastc(snapshot, html)
     try:
-        return _parse_legacy_page_snapshot(html, primary, secondary)
+        snapshot = _parse_legacy_page_snapshot(html, primary, secondary)
     except (ValueError, KeyError, TypeError, AttributeError, IndexError, OverflowError):
-        return _parse_fragmented_page_snapshot(html, primary, secondary)
+        snapshot = _parse_fragmented_page_snapshot(html, primary, secondary)
+    return _attach_drastc(snapshot, html)
 
 
 def fetch_page_snapshot(primary, secondary, window_key='7d'):
