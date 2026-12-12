@@ -50,6 +50,8 @@ def main() -> None:
         troop: completed_in_window(troop, count, window)
         for troop, count in EXPECTED_COUNTS.items()
     }
+    # monitor.yml sets FORCE_REFRESH for tracked pushes or a manual force_refresh.
+    # Use it to recheck older site snapshots within an already completed window.
     force_refresh = os.environ.get('FORCE_REFRESH', 'false').strip().lower() in ('true', '1', 'yes')
     collect = force_refresh or not all(checks.values())
     print(f"Berlin reporting window: {window}; completed monitors: {checks}; force_refresh={force_refresh}; collect={collect}")
