@@ -719,7 +719,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "509-179": {
       "generatedAtMs": 1797093647114,
@@ -1439,7 +1439,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "611-179": {
       "generatedAtMs": 1797093647114,
@@ -2117,7 +2117,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "611-6": {
       "generatedAtMs": 1797093647114,
@@ -2760,7 +2760,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "611-187": {
       "generatedAtMs": 1797093647114,
@@ -3466,7 +3466,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "187-179": {
       "generatedAtMs": 1797093647114,
@@ -4165,7 +4165,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "187-186": {
       "generatedAtMs": 1797093647114,
@@ -4668,7 +4668,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "187-611": {
       "generatedAtMs": 1797093647114,
@@ -5311,7 +5311,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "179-187": {
       "generatedAtMs": 1797093647114,
@@ -6024,7 +6024,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "179-459": {
       "generatedAtMs": 1797093647114,
@@ -6716,7 +6716,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "624-611": {
       "generatedAtMs": 1797093647114,
@@ -7093,7 +7093,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "611-624": {
       "generatedAtMs": 1797093647114,
@@ -7421,7 +7421,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "624-623": {
       "generatedAtMs": 1797093647114,
@@ -7749,7 +7749,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "624-179": {
       "generatedAtMs": 1797093647114,
@@ -8154,7 +8154,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "624-6": {
       "generatedAtMs": 1797093647114,
@@ -8517,7 +8517,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     },
     "509-624": {
       "generatedAtMs": 1797093647114,
@@ -9048,7 +9048,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-12T17:17:50Z"
+      "checkedAtUTC": "2026-12-12T17:49:21Z"
     }
   },
   "history": [
@@ -126184,33 +126184,50 @@
       "checkedAtUTC": "2026-12-12T17:17:50Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-12T17:17:50Z",
+  "lastCheckedAtUTC": "2026-12-12T17:49:21Z",
   "lastRunSuccessCount": 16,
-  "lastRunNewCount": 16,
+  "lastRunNewCount": 0,
   "lastRunRevisedCount": 0,
-  "lastRunUnchangedCount": 0,
+  "lastRunUnchangedCount": 16,
   "lastRunFailureCount": 0,
   "lastRunFreshCount": 16,
   "lastRunStaleCount": 0,
   "lastErrors": {},
-  "lastWarnings": {},
+  "lastWarnings": {
+    "509-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "509-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-186": "Site-generated snapshot UNCHANGED; within 8h",
+    "187-611": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-187": "Site-generated snapshot UNCHANGED; within 8h",
+    "179-459": "Site-generated snapshot UNCHANGED; within 8h",
+    "624-611": "Site-generated snapshot UNCHANGED; within 8h",
+    "611-624": "Site-generated snapshot UNCHANGED; within 8h",
+    "624-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "624-179": "Site-generated snapshot UNCHANGED; within 8h",
+    "624-6": "Site-generated snapshot UNCHANGED; within 8h",
+    "509-624": "Site-generated snapshot UNCHANGED; within 8h"
+  },
   "lastRunStatuses": {
-    "509-6": "new",
-    "509-179": "new",
-    "611-179": "new",
-    "611-6": "new",
-    "611-187": "new",
-    "187-179": "new",
-    "187-186": "new",
-    "187-611": "new",
-    "179-187": "new",
-    "179-459": "new",
-    "624-611": "new",
-    "611-624": "new",
-    "624-623": "new",
-    "624-179": "new",
-    "624-6": "new",
-    "509-624": "new"
+    "509-6": "unchanged",
+    "509-179": "unchanged",
+    "611-179": "unchanged",
+    "611-6": "unchanged",
+    "611-187": "unchanged",
+    "187-179": "unchanged",
+    "187-186": "unchanged",
+    "187-611": "unchanged",
+    "179-187": "unchanged",
+    "179-459": "unchanged",
+    "624-611": "unchanged",
+    "611-624": "unchanged",
+    "624-623": "unchanged",
+    "624-179": "unchanged",
+    "624-6": "unchanged",
+    "509-624": "unchanged"
   },
   "sourceRange": "1m"
 }
