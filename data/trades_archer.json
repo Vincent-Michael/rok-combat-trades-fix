@@ -710,7 +710,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 8.85,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "509-179": {
       "generatedAtMs": 1797093647114,
@@ -1429,7 +1431,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 8.92,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "611-179": {
       "generatedAtMs": 1797093647114,
@@ -1952,7 +1956,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.41,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "611-6": {
       "generatedAtMs": 1797093647114,
@@ -2440,7 +2446,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.21,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "611-187": {
       "generatedAtMs": 1797093647114,
@@ -3033,7 +3041,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.39,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "187-179": {
       "generatedAtMs": 1797093647114,
@@ -3570,7 +3580,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.16,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "187-611": {
       "generatedAtMs": 1797093647114,
@@ -4009,7 +4021,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.4,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "179-187": {
       "generatedAtMs": 1797093647114,
@@ -4707,7 +4721,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 5.97,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "179-459": {
       "generatedAtMs": 1797093647114,
@@ -5230,7 +5246,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 6.28,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "187-186": {
       "generatedAtMs": 1797093647114,
@@ -5592,7 +5610,9 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "drastcScore": 5.91,
+      "drastcWindow": "1y/openField",
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "624-611": {
       "generatedAtMs": 1797093647114,
@@ -5968,7 +5988,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "611-624": {
       "generatedAtMs": 1797093647114,
@@ -6295,7 +6315,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "624-623": {
       "generatedAtMs": 1797093647114,
@@ -6622,7 +6642,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "624-179": {
       "generatedAtMs": 1797093647114,
@@ -7026,7 +7046,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "624-6": {
       "generatedAtMs": 1797093647114,
@@ -7388,7 +7408,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     },
     "509-624": {
       "generatedAtMs": 1797093647114,
@@ -7918,7 +7938,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-12T17:47:56Z"
+      "checkedAtUTC": "2026-12-12T23:37:24Z"
     }
   },
   "history": [
@@ -165358,25 +165378,25 @@
     }
   ],
   "scenario": "7d/openField",
-  "lastCheckedAtUTC": "2026-12-12T17:47:56Z",
+  "lastCheckedAtUTC": "2026-12-12T23:37:24Z",
   "lastRunSuccessCount": 16,
   "lastErrors": {},
   "lastRunNewCount": 0,
-  "lastRunUnchangedCount": 16,
+  "lastRunUnchangedCount": 6,
   "lastRunFailureCount": 0,
   "lastRunFreshCount": 16,
   "lastRunStaleCount": 0,
   "lastWarnings": {
-    "509-6": "Site-generated snapshot UNCHANGED; within 8h",
-    "509-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-6": "Site-generated snapshot UNCHANGED; within 8h",
-    "611-187": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-179": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-186": "Site-generated snapshot UNCHANGED; within 8h",
-    "187-611": "Site-generated snapshot UNCHANGED; within 8h",
-    "179-187": "Site-generated snapshot UNCHANGED; within 8h",
-    "179-459": "Site-generated snapshot UNCHANGED; within 8h",
+    "509-6": "Source values REVISED at same generation timestamp; within 8h",
+    "509-179": "Source values REVISED at same generation timestamp; within 8h",
+    "611-179": "Source values REVISED at same generation timestamp; within 8h",
+    "611-6": "Source values REVISED at same generation timestamp; within 8h",
+    "611-187": "Source values REVISED at same generation timestamp; within 8h",
+    "187-179": "Source values REVISED at same generation timestamp; within 8h",
+    "187-186": "Source values REVISED at same generation timestamp; within 8h",
+    "187-611": "Source values REVISED at same generation timestamp; within 8h",
+    "179-187": "Source values REVISED at same generation timestamp; within 8h",
+    "179-459": "Source values REVISED at same generation timestamp; within 8h",
     "624-611": "Site-generated snapshot UNCHANGED; within 8h",
     "611-624": "Site-generated snapshot UNCHANGED; within 8h",
     "624-623": "Site-generated snapshot UNCHANGED; within 8h",
@@ -165385,16 +165405,16 @@
     "509-624": "Site-generated snapshot UNCHANGED; within 8h"
   },
   "lastRunStatuses": {
-    "509-6": "unchanged",
-    "509-179": "unchanged",
-    "611-179": "unchanged",
-    "611-6": "unchanged",
-    "611-187": "unchanged",
-    "187-179": "unchanged",
-    "187-186": "unchanged",
-    "187-611": "unchanged",
-    "179-187": "unchanged",
-    "179-459": "unchanged",
+    "509-6": "revised",
+    "509-179": "revised",
+    "611-179": "revised",
+    "611-6": "revised",
+    "611-187": "revised",
+    "187-179": "revised",
+    "187-186": "revised",
+    "187-611": "revised",
+    "179-187": "revised",
+    "179-459": "revised",
     "624-611": "unchanged",
     "611-624": "unchanged",
     "624-623": "unchanged",
@@ -165402,5 +165422,5 @@
     "624-6": "unchanged",
     "509-624": "unchanged"
   },
-  "lastRunRevisedCount": 0
+  "lastRunRevisedCount": 10
 }
