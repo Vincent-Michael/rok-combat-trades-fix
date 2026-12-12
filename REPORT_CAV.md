@@ -1,7 +1,7 @@
 # RoK Combat Lab — Cavalry Trade Report
 
-**Workflow checked UTC:** 2026-12-12T09:16:04Z  
-**API site-generated UTC:** 2026-12-12 08:39 UTC  
+**Workflow checked UTC:** 2026-12-12T17:16:03Z  
+**API site-generated UTC:** 2026-12-12 16:40 UTC  
 **Successful monitor checks:** 17/17  
 **Source verification:** API checks: 17/17; distinct site snapshots: 17/17; revised at same timestamp: 0/17; unchanged: 0/17; fresh site timestamps (<=8h): 17/17; stale site timestamps: 0/17  
 **Fresh site snapshots (age <= 8h):** 17/17  
@@ -18,25 +18,25 @@
 
 | Rank | Commander Pairing | Trade % | Δ pp | Reports | Site-generated UTC | Source status |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Ivan IV / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=619&secondary=623) | 166.02% | +60.56 | 1,655 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 2 | [William Marshal / Ivan IV](https://rokbattles.com/combat-lab?primary=620&secondary=619) | 156.99% | -0.15 | 52,038 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 3 | [Ivan IV / William Marshal](https://rokbattles.com/combat-lab?primary=619&secondary=620) | 143.69% | +0.54 | 203,813 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 4 | [Arthur Pendragon / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=540&secondary=623) | 118.57% | -5.96 | 2,180 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 5 | [Ivan IV / Achilles](https://rokbattles.com/combat-lab?primary=619&secondary=575) | 114.05% | -0.08 | 360,218 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 6 | [William Marshal / Achilles](https://rokbattles.com/combat-lab?primary=620&secondary=575) | 108.50% | -0.06 | 58,564 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 7 | [Attila / Achilles](https://rokbattles.com/combat-lab?primary=103&secondary=575) | 106.72% | -1.14 | 44,014 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 8 | [Arthur Pendragon / Ivan IV](https://rokbattles.com/combat-lab?primary=540&secondary=619) | 106.56% | -0.70 | 612,343 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 9 | [Arthur Pendragon / Achilles](https://rokbattles.com/combat-lab?primary=540&secondary=575) | 92.73% | -0.04 | 210,952 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 10 | [Achilles / William Marshal](https://rokbattles.com/combat-lab?primary=575&secondary=620) | 92.62% | +1.38 | 36,879 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 11 | [Achilles / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=575&secondary=623) | 89.95% | +0.42 | 14,215 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 12 | [Achilles / Vercingetorix](https://rokbattles.com/combat-lab?primary=575&secondary=616) | 80.75% | -0.02 | 17,590 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 13 | [Arthur Pendragon / Hector](https://rokbattles.com/combat-lab?primary=540&secondary=576) | 73.79% | -0.30 | 51,798 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 14 | [Achilles / Gang Gamchan](https://rokbattles.com/combat-lab?primary=575&secondary=579) | 73.65% | -0.12 | 339,517 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 15 | [Ivan IV / Vercingetorix](https://rokbattles.com/combat-lab?primary=619&secondary=616) | 70.71% | +0.03 | 2,803 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 16 | [Arthur Pendragon / Vercingetorix](https://rokbattles.com/combat-lab?primary=540&secondary=616) | 60.41% | -0.08 | 62,622 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
-| 17 | [Arthur Pendragon / Gang Gamchan](https://rokbattles.com/combat-lab?primary=540&secondary=579) | 36.83% | -0.03 | 14,425 | 2026-12-12 08:39 UTC | Distinct site-generated snapshot; within 8h |
+| 1 | [Ivan IV / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=619&secondary=623) | 175.71% | +9.69 | 2,188 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 2 | [William Marshal / Ivan IV](https://rokbattles.com/combat-lab?primary=620&secondary=619) | 156.50% | -0.49 | 52,813 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 3 | [Ivan IV / William Marshal](https://rokbattles.com/combat-lab?primary=619&secondary=620) | 143.76% | +0.07 | 212,278 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 4 | [Arthur Pendragon / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=540&secondary=623) | 119.13% | +0.55 | 2,368 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 5 | [Ivan IV / Achilles](https://rokbattles.com/combat-lab?primary=619&secondary=575) | 114.95% | +0.89 | 379,352 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 6 | [William Marshal / Achilles](https://rokbattles.com/combat-lab?primary=620&secondary=575) | 108.13% | -0.37 | 59,494 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 7 | [Attila / Achilles](https://rokbattles.com/combat-lab?primary=103&secondary=575) | 106.68% | -0.04 | 47,552 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 8 | [Arthur Pendragon / Ivan IV](https://rokbattles.com/combat-lab?primary=540&secondary=619) | 106.44% | -0.11 | 632,086 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 9 | [Achilles / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=575&secondary=623) | 93.33% | +3.39 | 19,081 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 10 | [Achilles / William Marshal](https://rokbattles.com/combat-lab?primary=575&secondary=620) | 92.74% | +0.12 | 38,582 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 11 | [Arthur Pendragon / Achilles](https://rokbattles.com/combat-lab?primary=540&secondary=575) | 92.73% | +0.00 | 218,733 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 12 | [Achilles / Vercingetorix](https://rokbattles.com/combat-lab?primary=575&secondary=616) | 80.97% | +0.21 | 18,110 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 13 | [Achilles / Gang Gamchan](https://rokbattles.com/combat-lab?primary=575&secondary=579) | 73.92% | +0.27 | 348,751 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 14 | [Arthur Pendragon / Hector](https://rokbattles.com/combat-lab?primary=540&secondary=576) | 73.77% | -0.02 | 54,151 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 15 | [Ivan IV / Vercingetorix](https://rokbattles.com/combat-lab?primary=619&secondary=616) | 70.42% | -0.29 | 2,830 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 16 | [Arthur Pendragon / Vercingetorix](https://rokbattles.com/combat-lab?primary=540&secondary=616) | 60.74% | +0.33 | 63,927 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
+| 17 | [Arthur Pendragon / Gang Gamchan](https://rokbattles.com/combat-lab?primary=540&secondary=579) | 35.22% | -1.61 | 18,069 | 2026-12-12 16:40 UTC | Distinct site-generated snapshot; within 8h |
 
-Site-generated: 2026-12-12 08:39 UTC · Retrieved: 17/17 · Fresh site snapshots: 17/17 · Stale site snapshots: 0/17 · Retained after errors: 0 · Unavailable: 0.
+Site-generated: 2026-12-12 16:40 UTC · Retrieved: 17/17 · Fresh site snapshots: 17/17 · Stale site snapshots: 0/17 · Retained after errors: 0 · Unavailable: 0.
 
 ## Detailed Combat Statistics
 
@@ -44,28 +44,28 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 
 | Commander Pairing | KP Gained | KP Lost | DPS | SPS | TPS |
 |---|---:|---:|---:|---:|---:|
-| Ivan IV / Julius Caesar Prime | 32.839M | 19.780M | 588.582 | 90.202 | 54.377 |
-| William Marshal / Ivan IV | 1,013.361M | 645.493M | 484.460 | 80.281 | 49.751 |
-| Ivan IV / William Marshal | 3,735.638M | 2,599.845M | 454.098 | 74.976 | 50.172 |
-| Arthur Pendragon / Julius Caesar Prime | 33.002M | 27.832M | 457.897 | 69.466 | 59.143 |
-| Ivan IV / Achilles | 5,637.691M | 4,943.075M | 375.842 | 63.080 | 52.336 |
-| William Marshal / Achilles | 826.151M | 761.399M | 372.923 | 56.601 | 51.090 |
-| Attila / Achilles | 1,063.680M | 996.700M | 537.017 | 114.320 | 102.887 |
-| Arthur Pendragon / Ivan IV | 9,587.274M | 8,997.206M | 426.874 | 68.365 | 64.180 |
-| Arthur Pendragon / Achilles | 3,538.047M | 3,815.557M | 455.894 | 69.960 | 75.480 |
-| Achilles / William Marshal | 475.005M | 512.874M | 344.936 | 53.890 | 56.984 |
-| Achilles / Julius Caesar Prime | 240.729M | 267.637M | 541.576 | 82.321 | 89.752 |
-| Achilles / Vercingetorix | 202.238M | 250.435M | 304.014 | 46.510 | 56.521 |
-| Arthur Pendragon / Hector | 611.795M | 829.064M | 349.842 | 53.899 | 73.183 |
-| Achilles / Gang Gamchan | 3,531.068M | 4,794.166M | 286.188 | 46.044 | 62.269 |
-| Ivan IV / Vercingetorix | 24.018M | 33.967M | 201.449 | 33.107 | 45.290 |
-| Arthur Pendragon / Vercingetorix | 732.420M | 1,212.416M | 330.654 | 50.195 | 81.219 |
-| Arthur Pendragon / Gang Gamchan | 151.952M | 412.536M | 308.371 | 49.350 | 142.394 |
+| Ivan IV / Julius Caesar Prime | 43.162M | 24.564M | 557.955 | 87.102 | 49.225 |
+| William Marshal / Ivan IV | 1,032.152M | 659.536M | 486.152 | 80.584 | 50.056 |
+| Ivan IV / William Marshal | 3,948.167M | 2,746.345M | 460.568 | 75.975 | 50.920 |
+| Arthur Pendragon / Julius Caesar Prime | 36.745M | 30.845M | 467.398 | 70.107 | 60.123 |
+| Ivan IV / Achilles | 6,090.739M | 5,298.826M | 385.320 | 64.887 | 53.236 |
+| William Marshal / Achilles | 850.366M | 786.409M | 377.588 | 57.331 | 51.866 |
+| Attila / Achilles | 1,197.599M | 1,122.586M | 560.994 | 120.363 | 106.524 |
+| Arthur Pendragon / Ivan IV | 10,025.980M | 9,419.008M | 432.829 | 69.306 | 65.347 |
+| Achilles / Julius Caesar Prime | 342.987M | 367.488M | 573.872 | 88.955 | 93.623 |
+| Achilles / William Marshal | 499.252M | 538.332M | 348.923 | 54.564 | 57.633 |
+| Arthur Pendragon / Achilles | 3,708.645M | 3,999.373M | 460.400 | 70.599 | 76.418 |
+| Achilles / Vercingetorix | 209.999M | 259.359M | 305.442 | 46.662 | 56.605 |
+| Achilles / Gang Gamchan | 3,670.886M | 4,966.102M | 289.627 | 46.631 | 62.855 |
+| Arthur Pendragon / Hector | 650.535M | 881.816M | 356.582 | 54.862 | 74.564 |
+| Ivan IV / Vercingetorix | 24.209M | 34.381M | 200.877 | 33.115 | 45.365 |
+| Arthur Pendragon / Vercingetorix | 747.581M | 1,230.723M | 331.125 | 50.273 | 80.958 |
+| Arthur Pendragon / Gang Gamchan | 183.545M | 521.068M | 310.107 | 49.673 | 149.299 |
 
 ## Key Findings
 
-**Best trade:** Ivan IV / Julius Caesar Prime at 166.02%. **Worst trade:** Arthur Pendragon / Gang Gamchan at 36.83%.
-**Largest dataset:** Arthur Pendragon / Ivan IV (612,343 reports). **Smallest dataset:** Ivan IV / Julius Caesar Prime (1,655 reports; interpret cautiously).
-**Distinct-snapshot changes:** Ivan IV / Julius Caesar Prime +60.56 pp; William Marshal / Ivan IV -0.15 pp; Ivan IV / William Marshal +0.54 pp; Arthur Pendragon / Julius Caesar Prime -5.96 pp; Ivan IV / Achilles -0.08 pp; William Marshal / Achilles -0.06 pp; Attila / Achilles -1.14 pp; Arthur Pendragon / Ivan IV -0.70 pp; Arthur Pendragon / Achilles -0.04 pp; Achilles / William Marshal +1.38 pp; Achilles / Julius Caesar Prime +0.42 pp; Achilles / Vercingetorix -0.02 pp; Arthur Pendragon / Hector -0.30 pp; Achilles / Gang Gamchan -0.12 pp; Ivan IV / Vercingetorix +0.03 pp; Arthur Pendragon / Vercingetorix -0.08 pp; Arthur Pendragon / Gang Gamchan -0.03 pp.
+**Best trade:** Ivan IV / Julius Caesar Prime at 175.71%. **Worst trade:** Arthur Pendragon / Gang Gamchan at 35.22%.
+**Largest dataset:** Arthur Pendragon / Ivan IV (632,086 reports). **Smallest dataset:** Ivan IV / Julius Caesar Prime (2,188 reports; interpret cautiously).
+**Distinct-snapshot changes:** Ivan IV / Julius Caesar Prime +9.69 pp; William Marshal / Ivan IV -0.49 pp; Ivan IV / William Marshal +0.07 pp; Arthur Pendragon / Julius Caesar Prime +0.55 pp; Ivan IV / Achilles +0.89 pp; William Marshal / Achilles -0.37 pp; Attila / Achilles -0.04 pp; Arthur Pendragon / Ivan IV -0.11 pp; Achilles / Julius Caesar Prime +3.39 pp; Achilles / William Marshal +0.12 pp; Arthur Pendragon / Achilles +0.00 pp; Achilles / Vercingetorix +0.21 pp; Achilles / Gang Gamchan +0.27 pp; Arthur Pendragon / Hector -0.02 pp; Ivan IV / Vercingetorix -0.29 pp; Arthur Pendragon / Vercingetorix +0.33 pp; Arthur Pendragon / Gang Gamchan -1.61 pp.
 
-**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-12T09:16:04Z · API generated: 2026-12-12 08:39 UTC · Retrievals: 17/17 · Fresh site data: 17/17 · Stale source: 0/17 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_cav.json](data/trades_cav.json) · [REPORT_CAV.md](REPORT_CAV.md) · Workflow checked: 2026-12-12T17:16:03Z · API generated: 2026-12-12 16:40 UTC · Retrievals: 17/17 · Fresh site data: 17/17 · Stale source: 0/17 · Historical data preserved; no 1-year baselines.
