@@ -1,25 +1,25 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-13T08:49:16Z
+Checked: 2026-12-13T09:32:53Z
 Source range: 1m / Open Field
 
 Successful retrievals: 16/16
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Qin Shi Huang / Yi Seong-Gye | 141.8862% | 6170172 | unchanged |
-| Qin Shi Huang / Zhuge Liang | 121.5307% | 7319129 | unchanged |
-| Alp Arslan / Zhuge Liang | 59.3285% | 284601 | unchanged |
-| Alp Arslan / Yi Seong-Gye | 66.0359% | 82103 | unchanged |
-| Alp Arslan / Hermann | 58.4854% | 736628 | unchanged |
-| Hermann / Zhuge Liang | 60.9146% | 322582 | unchanged |
-| Hermann / Ashurbanipal | 55.5007% | 63969 | unchanged |
-| Hermann / Alp Arslan | 66.227% | 575284 | unchanged |
-| Zhuge Liang / Hermann | 51.0372% | 247326 | unchanged |
-| Zhuge Liang / Philip II | 54.8084% | 198661 | unchanged |
-| Cleopatra VII Prime / Alp Arslan | 117.8801% | 30668 | unchanged |
-| Alp Arslan / Cleopatra VII Prime | 69.737% | 8803 | unchanged |
-| Cleopatra VII Prime / Julius Caesar Prime | 248.0466% | 6003 | unchanged |
-| Cleopatra VII Prime / Zhuge Liang | 98.6677% | 4966 | unchanged |
-| Cleopatra VII Prime / Yi Seong-Gye | 91.6519% | 1893 | unchanged |
-| Qin Shi Huang / Cleopatra VII Prime | 192.5341% | 41182 | unchanged |
+| Qin Shi Huang / Yi Seong-Gye | 141.7558% | 6193075 | new |
+| Qin Shi Huang / Zhuge Liang | 121.437% | 7352043 | new |
+| Alp Arslan / Zhuge Liang | 59.3238% | 284649 | new |
+| Alp Arslan / Yi Seong-Gye | 65.8839% | 82163 | new |
+| Alp Arslan / Hermann | 58.4538% | 737597 | new |
+| Hermann / Zhuge Liang | 60.8346% | 323615 | new |
+| Hermann / Ashurbanipal | 55.5045% | 63977 | new |
+| Hermann / Alp Arslan | 66.2351% | 575701 | new |
+| Zhuge Liang / Hermann | 50.9064% | 249189 | new |
+| Zhuge Liang / Philip II | 54.8105% | 198668 | new |
+| Cleopatra VII Prime / Alp Arslan | 114.1414% | 33886 | new |
+| Alp Arslan / Cleopatra VII Prime | 77.0689% | 9923 | new |
+| Cleopatra VII Prime / Julius Caesar Prime | 248.0814% | 6026 | new |
+| Cleopatra VII Prime / Zhuge Liang | 100.8009% | 5429 | new |
+| Cleopatra VII Prime / Yi Seong-Gye | 94.4236% | 2200 | new |
+| Qin Shi Huang / Cleopatra VII Prime | 189.3415% | 46782 | new |
