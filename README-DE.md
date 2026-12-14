@@ -20,7 +20,7 @@ Wenn das Repository angebunden ist, kann die ChatGPT-Überwachung **GitHub `REPO
 
 ## Hinweise
 
-- Es werden **16 Infantry-, 19 Cavalry- und 16 Archer-Paarungen** mit getrennten JSON-Dateien und Berichten abgefragt. Die Primär-/Sekundär-Richtung wird beibehalten; frühere verifizierte 7d/Open-field-Snapshots bleiben für Δ pp erhalten.
+- Es werden **16 Infantry-, 18 Cavalry- und 16 Archer-Paarungen** mit getrennten JSON-Dateien und Berichten abgefragt. Die Primär-/Sekundär-Richtung wird beibehalten; frühere verifizierte 7d/Open-field-Snapshots bleiben für Δ pp erhalten.
 - API-JSON: `/proxy/v2/global/combat-lab?primary=...&secondary=...`
 - Verglichen wird ausschließlich **7 Tage / Open field** (`summaries`-Tupel [3,1], 3=7 Tage, 1=Open field). Damit der Browser dieselben Werte zeigt, dort den Zeitraum manuell auf **7 days** und das Szenario auf **Open field** stellen. Die reine URL speichert diese Filterauswahl nicht.
 - Echte neue Daten werden nur akzeptiert, wenn die IDs exakt stimmen und Datenformate valide sind.
