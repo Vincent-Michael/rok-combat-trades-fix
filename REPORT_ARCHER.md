@@ -1,9 +1,9 @@
 # RoK Combat Lab — Archer Trade Report
 
-**Workflow checked UTC:** 2026-12-14T17:23:30Z  
+**Workflow checked UTC:** 2026-12-14T17:29:47Z  
 **API site-generated UTC:** 2026-12-14 16:23 UTC  
 **Successful monitor checks:** 16/16  
-**Source verification:** API checks: 16/16; distinct site snapshots: 16/16; revised at same timestamp: 0/16; unchanged: 0/16; fresh site timestamps (<=8h): 16/16; stale site timestamps: 0/16  
+**Source verification:** API checks: 16/16; distinct site snapshots: 0/16; revised at same timestamp: 0/16; unchanged: 16/16; fresh site timestamps (<=8h): 16/16; stale site timestamps: 0/16  
 **Fresh site snapshots (age <= 8h):** 16/16  
 **Stale site snapshots:** 0/16  
 **Scenario:** 7 Days / Open Field ([3,1]); rolling seven days, independent of eight-hour monitoring.
@@ -18,22 +18,22 @@
 
 | Rank | Commander Pairing | Trade % | Δ pp | Reports | Site-generated UTC | Source status |
 |---:|---|---:|---:|---:|---|---|
-| 1 | [Cleopatra VII Prime / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=624&secondary=623) | 238.12% | -1.28 | 6,252 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 2 | [Qin Shi Huang / Cleopatra VII Prime](https://rokbattles.com/combat-lab?primary=509&secondary=624) | 187.31% | +0.50 | 51,827 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 3 | [Qin Shi Huang / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=509&secondary=6) | 131.63% | -0.18 | 1,228,838 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 4 | [Qin Shi Huang / Zhuge Liang](https://rokbattles.com/combat-lab?primary=509&secondary=179) | 112.94% | +0.26 | 1,242,499 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 5 | [Cleopatra VII Prime / Alp Arslan](https://rokbattles.com/combat-lab?primary=624&secondary=611) | 111.06% | -2.84 | 44,040 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 6 | [Cleopatra VII Prime / Zhuge Liang](https://rokbattles.com/combat-lab?primary=624&secondary=179) | 97.51% | -1.98 | 6,474 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 7 | [Cleopatra VII Prime / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=624&secondary=6) | 93.54% | +2.19 | 3,109 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 8 | [Alp Arslan / Cleopatra VII Prime](https://rokbattles.com/combat-lab?primary=611&secondary=624) | 76.97% | -0.65 | 10,741 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 9 | [Zhuge Liang / Philip II](https://rokbattles.com/combat-lab?primary=179&secondary=459) | 76.22% | -0.27 | 18,792 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 10 | [Hermann / Alp Arslan](https://rokbattles.com/combat-lab?primary=187&secondary=611) | 62.51% | +0.57 | 36,568 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 11 | [Hermann / Ashurbanipal](https://rokbattles.com/combat-lab?primary=187&secondary=186) | 57.91% | +0.00 | 1,541 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 12 | [Hermann / Zhuge Liang](https://rokbattles.com/combat-lab?primary=187&secondary=179) | 57.54% | +0.09 | 48,480 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 13 | [Alp Arslan / Hermann](https://rokbattles.com/combat-lab?primary=611&secondary=187) | 51.95% | -0.14 | 129,562 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 14 | [Alp Arslan / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=611&secondary=6) | 50.45% | +0.20 | 7,563 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 15 | [Alp Arslan / Zhuge Liang](https://rokbattles.com/combat-lab?primary=611&secondary=179) | 48.90% | +0.30 | 16,108 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
-| 16 | [Zhuge Liang / Hermann](https://rokbattles.com/combat-lab?primary=179&secondary=187) | 47.39% | -0.27 | 29,360 | 2026-12-14 16:23 UTC | Distinct site-generated snapshot; within 8h |
+| 1 | [Cleopatra VII Prime / Julius Caesar Prime](https://rokbattles.com/combat-lab?primary=624&secondary=623) | 238.12% | -1.28 | 6,252 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 2 | [Qin Shi Huang / Cleopatra VII Prime](https://rokbattles.com/combat-lab?primary=509&secondary=624) | 187.31% | +0.50 | 51,827 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 3 | [Qin Shi Huang / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=509&secondary=6) | 131.63% | -0.18 | 1,228,838 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 4 | [Qin Shi Huang / Zhuge Liang](https://rokbattles.com/combat-lab?primary=509&secondary=179) | 112.94% | +0.26 | 1,242,499 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 5 | [Cleopatra VII Prime / Alp Arslan](https://rokbattles.com/combat-lab?primary=624&secondary=611) | 111.06% | -2.84 | 44,040 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 6 | [Cleopatra VII Prime / Zhuge Liang](https://rokbattles.com/combat-lab?primary=624&secondary=179) | 97.51% | -1.98 | 6,474 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 7 | [Cleopatra VII Prime / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=624&secondary=6) | 93.54% | +2.19 | 3,109 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 8 | [Alp Arslan / Cleopatra VII Prime](https://rokbattles.com/combat-lab?primary=611&secondary=624) | 76.97% | -0.65 | 10,741 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 9 | [Zhuge Liang / Philip II](https://rokbattles.com/combat-lab?primary=179&secondary=459) | 76.22% | -0.27 | 18,792 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 10 | [Hermann / Alp Arslan](https://rokbattles.com/combat-lab?primary=187&secondary=611) | 62.51% | +0.57 | 36,568 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 11 | [Hermann / Ashurbanipal](https://rokbattles.com/combat-lab?primary=187&secondary=186) | 57.91% | +0.00 | 1,541 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 12 | [Hermann / Zhuge Liang](https://rokbattles.com/combat-lab?primary=187&secondary=179) | 57.54% | +0.09 | 48,480 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 13 | [Alp Arslan / Hermann](https://rokbattles.com/combat-lab?primary=611&secondary=187) | 51.95% | -0.14 | 129,562 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 14 | [Alp Arslan / Yi Seong-Gye](https://rokbattles.com/combat-lab?primary=611&secondary=6) | 50.45% | +0.20 | 7,563 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 15 | [Alp Arslan / Zhuge Liang](https://rokbattles.com/combat-lab?primary=611&secondary=179) | 48.90% | +0.30 | 16,108 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
+| 16 | [Zhuge Liang / Hermann](https://rokbattles.com/combat-lab?primary=179&secondary=187) | 47.39% | -0.27 | 29,360 | 2026-12-14 16:23 UTC | Site-generated snapshot UNCHANGED; within 8h |
 
 Site-generated: 2026-12-14 16:23 UTC · Retrieved: 16/16 · Fresh site snapshots: 16/16 · Stale site snapshots: 0/16 · Retained after errors: 0 · Unavailable: 0.
 
@@ -66,4 +66,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Qin Shi Huang / Zhuge Liang (1,242,499 reports). **Smallest dataset:** Hermann / Ashurbanipal (1,541 reports; interpret cautiously).
 **Distinct-snapshot changes:** Cleopatra VII Prime / Julius Caesar Prime -1.28 pp; Qin Shi Huang / Cleopatra VII Prime +0.50 pp; Qin Shi Huang / Yi Seong-Gye -0.18 pp; Qin Shi Huang / Zhuge Liang +0.26 pp; Cleopatra VII Prime / Alp Arslan -2.84 pp; Cleopatra VII Prime / Zhuge Liang -1.98 pp; Cleopatra VII Prime / Yi Seong-Gye +2.19 pp; Alp Arslan / Cleopatra VII Prime -0.65 pp; Zhuge Liang / Philip II -0.27 pp; Hermann / Alp Arslan +0.57 pp; Hermann / Ashurbanipal +0.00 pp; Hermann / Zhuge Liang +0.09 pp; Alp Arslan / Hermann -0.14 pp; Alp Arslan / Yi Seong-Gye +0.20 pp; Alp Arslan / Zhuge Liang +0.30 pp; Zhuge Liang / Hermann -0.27 pp.
 
-**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-14T17:23:30Z · API generated: 2026-12-14 16:23 UTC · Retrievals: 16/16 · Fresh site data: 16/16 · Stale source: 0/16 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-14T17:29:47Z · API generated: 2026-12-14 16:23 UTC · Retrievals: 16/16 · Fresh site data: 16/16 · Stale source: 0/16 · Historical data preserved; no 1-year baselines.

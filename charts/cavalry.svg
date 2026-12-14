@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1155" role="img" aria-label="Cavalry trade efficiency ranking">
-<rect x="1" y="1" width="1198" height="1153" rx="16" fill="#172234" stroke="#344258" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1103" role="img" aria-label="Cavalry trade efficiency ranking">
+<rect x="1" y="1" width="1198" height="1101" rx="16" fill="#172234" stroke="#344258" stroke-width="2"/>
 <circle cx="26" cy="31" r="7" fill="#22c55e"/><text x="43" y="37" fill="#22c55e" font-family="Arial,sans-serif" font-size="18" font-weight="600">Positive (&gt;100%)</text>
 <circle cx="280" cy="31" r="7" fill="#ef4444"/><text x="297" y="37" fill="#ef4444" font-family="Arial,sans-serif" font-size="18" font-weight="600">Negative (&lt;100%)</text>
 <rect x="328" y="65" width="660" height="32" rx="5" fill="#28374d"/>
@@ -92,14 +92,10 @@
 <text x="20" y="972" fill="#9baec9" font-family="Arial,sans-serif" font-size="18">18</text>
 <text x="53" y="972" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="19">William Marshal / Julius Caesar Prime</text>
 <text x="1172" y="972" text-anchor="end" fill="#ef4444" font-family="Arial,sans-serif" font-weight="bold" font-size="22">26.32%</text>
-<rect x="328" y="1001" width="660" height="32" rx="5" fill="#28374d"/>
-<text x="20" y="1024" fill="#9baec9" font-family="Arial,sans-serif" font-size="18">19</text>
-<text x="53" y="1024" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="19">Julius Caesar Prime / William Marshal</text>
-<text x="1172" y="1024" text-anchor="end" fill="#94a3b8" font-family="Arial,sans-serif" font-weight="bold" font-size="22">N/A</text>
-<line x1="658.00" y1="53" x2="658.00" y2="1049" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 7"/>
-<line x1="328" y1="1047" x2="988" y2="1047" stroke="#51617a"/>
-<text x="328" y="1071" text-anchor="middle" fill="#b4c3d8" font-family="Arial" font-size="18">0%</text>
-<text x="658.00" y="1071" text-anchor="middle" fill="#f1f5f9" font-family="Arial" font-size="18">100%</text>
-<text x="988" y="1071" text-anchor="middle" fill="#b4c3d8" font-family="Arial" font-size="18">200%</text>
-<text x="600" y="1115" text-anchor="middle" fill="#cbd5e1" font-family="Arial" font-size="16">Dashed line = 100% break-even · Latest verified site snapshot</text>
+<line x1="658.00" y1="53" x2="658.00" y2="997" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 7"/>
+<line x1="328" y1="995" x2="988" y2="995" stroke="#51617a"/>
+<text x="328" y="1019" text-anchor="middle" fill="#b4c3d8" font-family="Arial" font-size="18">0%</text>
+<text x="658.00" y="1019" text-anchor="middle" fill="#f1f5f9" font-family="Arial" font-size="18">100%</text>
+<text x="988" y="1019" text-anchor="middle" fill="#b4c3d8" font-family="Arial" font-size="18">200%</text>
+<text x="600" y="1063" text-anchor="middle" fill="#cbd5e1" font-family="Arial" font-size="16">Dashed line = 100% break-even · Latest verified site snapshot</text>
 </svg>
