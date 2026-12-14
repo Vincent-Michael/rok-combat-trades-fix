@@ -714,7 +714,7 @@
       "sourceRange": "1m",
       "drastcScore": 8.63,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "619-575": {
       "generatedAtMs": 1797265383859,
@@ -1429,7 +1429,7 @@
       "sourceRange": "1m",
       "drastcScore": 8.22,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "103-575": {
       "generatedAtMs": 1797265383859,
@@ -2144,7 +2144,7 @@
       "sourceRange": "1m",
       "drastcScore": 7.49,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "619-616": {
       "generatedAtMs": 1797265383859,
@@ -2654,7 +2654,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-619": {
       "generatedAtMs": 1797265383859,
@@ -3369,7 +3369,7 @@
       "sourceRange": "1m",
       "drastcScore": 8.13,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-575": {
       "generatedAtMs": 1797265383859,
@@ -4084,7 +4084,7 @@
       "sourceRange": "1m",
       "drastcScore": 7.11,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-579": {
       "generatedAtMs": 1797265383859,
@@ -4799,7 +4799,7 @@
       "sourceRange": "1m",
       "drastcScore": 6.08,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-576": {
       "generatedAtMs": 1797265383859,
@@ -5493,7 +5493,7 @@
       "sourceRange": "1m",
       "drastcScore": 6.52,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-616": {
       "generatedAtMs": 1797265383859,
@@ -6166,7 +6166,7 @@
       "sourceRange": "1m",
       "drastcScore": 6.59,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "575-579": {
       "generatedAtMs": 1797265383859,
@@ -6881,7 +6881,7 @@
       "sourceRange": "1m",
       "drastcScore": 7.0,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "575-616": {
       "generatedAtMs": 1797265383859,
@@ -7484,7 +7484,7 @@
       "sourceRange": "1m",
       "drastcScore": 7.44,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "575-620": {
       "generatedAtMs": 1797265383859,
@@ -8150,7 +8150,7 @@
       "sourceRange": "1m",
       "drastcScore": 7.34,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "620-575": {
       "generatedAtMs": 1797265383859,
@@ -8751,7 +8751,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "620-619": {
       "generatedAtMs": 1797265383859,
@@ -9261,7 +9261,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "575-623": {
       "generatedAtMs": 1797265383859,
@@ -9659,7 +9659,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "619-623": {
       "generatedAtMs": 1797265383859,
@@ -10057,7 +10057,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "540-623": {
       "generatedAtMs": 1797265383859,
@@ -10518,7 +10518,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     },
     "620-623": {
       "generatedAtMs": 1797265383859,
@@ -10797,7 +10797,7 @@
         }
       },
       "sourceRange": "1m",
-      "checkedAtUTC": "2026-12-14T17:24:31Z"
+      "checkedAtUTC": "2026-12-14T17:30:46Z"
     }
   },
   "history": [
@@ -226625,38 +226625,54 @@
       "checkedAtUTC": "2026-12-14T17:24:31Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-14T17:24:31Z",
+  "lastCheckedAtUTC": "2026-12-14T17:30:46Z",
   "lastRunSuccessCount": 18,
-  "lastRunNewCount": 18,
+  "lastRunNewCount": 0,
   "lastRunRevisedCount": 0,
-  "lastRunUnchangedCount": 0,
-  "lastRunFailureCount": 1,
+  "lastRunUnchangedCount": 18,
+  "lastRunFailureCount": 0,
   "lastRunFreshCount": 18,
   "lastRunStaleCount": 0,
-  "lastErrors": {
-    "623-620": "ValueError: No matching 1m/Open field data: 2 chunks, 38 JSON rows; pairs=none; target=0; windows=none; scenarios=none; summaries=0"
+  "lastErrors": {},
+  "lastWarnings": {
+    "619-620": "Site-generated snapshot UNCHANGED; within 8h",
+    "619-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "103-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "619-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-619": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-579": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-576": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-579": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-620": "Site-generated snapshot UNCHANGED; within 8h",
+    "620-575": "Site-generated snapshot UNCHANGED; within 8h",
+    "620-619": "Site-generated snapshot UNCHANGED; within 8h",
+    "575-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "619-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "540-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "620-623": "Site-generated snapshot UNCHANGED; within 8h"
   },
-  "lastWarnings": {},
   "lastRunStatuses": {
-    "619-620": "new",
-    "619-575": "new",
-    "103-575": "new",
-    "619-616": "new",
-    "540-619": "new",
-    "540-575": "new",
-    "540-579": "new",
-    "540-576": "new",
-    "540-616": "new",
-    "575-579": "new",
-    "575-616": "new",
-    "575-620": "new",
-    "620-575": "new",
-    "620-619": "new",
-    "575-623": "new",
-    "619-623": "new",
-    "540-623": "new",
-    "623-620": "error",
-    "620-623": "new"
+    "619-620": "unchanged",
+    "619-575": "unchanged",
+    "103-575": "unchanged",
+    "619-616": "unchanged",
+    "540-619": "unchanged",
+    "540-575": "unchanged",
+    "540-579": "unchanged",
+    "540-576": "unchanged",
+    "540-616": "unchanged",
+    "575-579": "unchanged",
+    "575-616": "unchanged",
+    "575-620": "unchanged",
+    "620-575": "unchanged",
+    "620-619": "unchanged",
+    "575-623": "unchanged",
+    "619-623": "unchanged",
+    "540-623": "unchanged",
+    "620-623": "unchanged"
   },
   "sourceRange": "1m"
 }
