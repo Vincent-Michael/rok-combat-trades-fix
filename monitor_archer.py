@@ -32,6 +32,8 @@ PAIRS = [
     ("Cleopatra VII Prime / Zhuge Liang", 624, 179),
     ("Cleopatra VII Prime / Yi Seong-Gye", 624, 6),
     ("Qin Shi Huang / Cleopatra VII Prime", 509, 624),
+    ("Hermann / Cleopatra VII Prime", 187, 624),
+    ("Cleopatra VII Prime / Hermann", 624, 187),
 ]
 
 
