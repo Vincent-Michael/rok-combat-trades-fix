@@ -552,7 +552,7 @@
       },
       "drastcScore": 6.53,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "621-596": {
       "generatedAtMs": 1797495830477,
@@ -858,7 +858,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "621-185": {
       "generatedAtMs": 1797495830477,
@@ -1572,7 +1572,7 @@
       },
       "drastcScore": 7.07,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-621": {
       "generatedAtMs": 1797495830477,
@@ -2286,7 +2286,7 @@
       },
       "drastcScore": 8.18,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-596": {
       "generatedAtMs": 1797495830477,
@@ -2909,7 +2909,7 @@
       },
       "drastcScore": 7.9,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "545-185": {
       "generatedAtMs": 1797495830477,
@@ -3623,7 +3623,7 @@
       },
       "drastcScore": 6.89,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-545": {
       "generatedAtMs": 1797495830477,
@@ -4337,7 +4337,7 @@
       },
       "drastcScore": 7.44,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "545-621": {
       "generatedAtMs": 1797495830477,
@@ -4918,7 +4918,7 @@
       },
       "drastcScore": 6.71,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-185": {
       "generatedAtMs": 1797495830477,
@@ -5632,7 +5632,7 @@
       },
       "drastcScore": 7.96,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-616": {
       "generatedAtMs": 1797495830477,
@@ -6197,7 +6197,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "545-616": {
       "generatedAtMs": 1797495830477,
@@ -6666,7 +6666,7 @@
       },
       "drastcScore": 6.55,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "545-596": {
       "generatedAtMs": 1797495830477,
@@ -7154,7 +7154,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-194": {
       "generatedAtMs": 1797495830477,
@@ -7868,7 +7868,7 @@
       },
       "drastcScore": 6.9,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "10-621": {
       "generatedAtMs": 1797495830477,
@@ -8251,7 +8251,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "595-623": {
       "generatedAtMs": 1797495830477,
@@ -8830,7 +8830,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     },
     "621-623": {
       "generatedAtMs": 1797495830477,
@@ -9157,7 +9157,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-17T09:31:05Z"
+      "checkedAtUTC": "2026-12-17T15:07:48Z"
     }
   },
   "history": [
@@ -295725,33 +295725,50 @@
       "checkedAtUTC": "2026-12-17T09:31:05Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-17T09:31:05Z",
+  "lastCheckedAtUTC": "2026-12-17T15:07:48Z",
   "lastRunSuccessCount": 16,
   "lastErrors": {},
   "resetNote": "Manual reset requested; the next successful 7-day/Open field API run starts a new comparison baseline.",
   "lastRunFreshCount": 16,
   "lastRunStaleCount": 0,
-  "lastRunNewCount": 16,
-  "lastRunUnchangedCount": 0,
+  "lastRunNewCount": 0,
+  "lastRunUnchangedCount": 16,
   "lastRunFailureCount": 0,
-  "lastWarnings": {},
+  "lastWarnings": {
+    "10-621": "Site-generated snapshot UNCHANGED; within 8h",
+    "621-545": "Site-generated snapshot UNCHANGED; within 8h",
+    "621-596": "Site-generated snapshot UNCHANGED; within 8h",
+    "621-185": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-621": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-596": "Site-generated snapshot UNCHANGED; within 8h",
+    "545-596": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-194": "Site-generated snapshot UNCHANGED; within 8h",
+    "545-185": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-545": "Site-generated snapshot UNCHANGED; within 8h",
+    "545-621": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-185": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "545-616": "Site-generated snapshot UNCHANGED; within 8h",
+    "595-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "621-623": "Site-generated snapshot UNCHANGED; within 8h"
+  },
   "lastRunStatuses": {
-    "10-621": "new",
-    "621-545": "new",
-    "621-596": "new",
-    "621-185": "new",
-    "595-621": "new",
-    "595-596": "new",
-    "545-596": "new",
-    "595-194": "new",
-    "545-185": "new",
-    "595-545": "new",
-    "545-621": "new",
-    "595-185": "new",
-    "595-616": "new",
-    "545-616": "new",
-    "595-623": "new",
-    "621-623": "new"
+    "10-621": "unchanged",
+    "621-545": "unchanged",
+    "621-596": "unchanged",
+    "621-185": "unchanged",
+    "595-621": "unchanged",
+    "595-596": "unchanged",
+    "545-596": "unchanged",
+    "595-194": "unchanged",
+    "545-185": "unchanged",
+    "595-545": "unchanged",
+    "545-621": "unchanged",
+    "595-185": "unchanged",
+    "595-616": "unchanged",
+    "545-616": "unchanged",
+    "595-623": "unchanged",
+    "621-623": "unchanged"
   },
   "lastRunRevisedCount": 0
 }
