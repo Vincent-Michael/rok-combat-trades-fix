@@ -10,7 +10,7 @@ from scripts.should_collect import EXPECTED_COUNTS
 class PairCoverageTests(unittest.TestCase):
     def test_directed_pairs_and_counts(self):
         required = {
-            "inf": {(595, 623), (621, 623)},
+            "inf": {(595, 623), (621, 623), (545, 623)},
             "cav": {(575, 623), (619, 623), (540, 623), (620, 623)},
             "archer": {(624, 611), (611, 624), (624, 623), (624, 179), (624, 6), (509, 624), (187, 624), (624, 187)},
         }
