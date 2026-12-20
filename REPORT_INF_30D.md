@@ -1,25 +1,25 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-19T17:32:26Z
+Checked: 2026-12-20T01:32:18Z
 Source range: 1m / Open Field
 
 Successful retrievals: 16/16
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Charles Martel / Yi Do | 122.7311% | 111010 | new |
-| Yi Do / Bai Qi | 95.095% | 229889 | new |
-| Yi Do / Ivar | 85.7844% | 9683 | new |
-| Yi Do / Liu Che | 92.6728% | 2946808 | new |
-| Sun Tzu / Yi Do | 137.0502% | 3337092 | new |
-| Sun Tzu / Ivar | 120.0555% | 913307 | new |
-| Bai Qi / Ivar | 61.1728% | 117934 | new |
-| Sun Tzu / William Wallace | 87.4045% | 693566 | new |
-| Bai Qi / Liu Che | 76.822% | 2579678 | new |
-| Sun Tzu / Bai Qi | 101.1993% | 4864682 | new |
-| Bai Qi / Yi Do | 101.2401% | 267852 | new |
-| Sun Tzu / Liu Che | 96.3932% | 1271044 | new |
-| Sun Tzu / Vercingetorix | 69.4565% | 63002 | new |
-| Bai Qi / Vercingetorix | 62.5762% | 156605 | new |
-| Sun Tzu / Julius Caesar Prime | 127.1287% | 57998 | new |
-| Yi Do / Julius Caesar Prime | 117.4524% | 20327 | new |
+| Charles Martel / Yi Do | 123.9831% | 109039 | new |
+| Yi Do / Bai Qi | 94.3367% | 227161 | new |
+| Yi Do / Ivar | 84.1984% | 8240 | new |
+| Yi Do / Liu Che | 92.2035% | 2921381 | new |
+| Sun Tzu / Yi Do | 136.4126% | 3430243 | new |
+| Sun Tzu / Ivar | 119.7423% | 890569 | new |
+| Bai Qi / Ivar | 62.5432% | 116062 | new |
+| Sun Tzu / William Wallace | 88.133% | 695595 | new |
+| Bai Qi / Liu Che | 76.2163% | 2606755 | new |
+| Sun Tzu / Bai Qi | 101.2879% | 4817414 | new |
+| Bai Qi / Yi Do | 101.5982% | 273059 | new |
+| Sun Tzu / Liu Che | 96.5895% | 1270944 | new |
+| Sun Tzu / Vercingetorix | 68.9514% | 61848 | new |
+| Bai Qi / Vercingetorix | 61.8922% | 157261 | new |
+| Sun Tzu / Julius Caesar Prime | 125.5866% | 68069 | new |
+| Yi Do / Julius Caesar Prime | 115.4465% | 23566 | new |
