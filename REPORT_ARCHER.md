@@ -1,6 +1,6 @@
 # RoK Combat Lab — Archer Trade Report
 
-**Workflow checked UTC:** 2026-12-20T20:39:12Z  
+**Workflow checked UTC:** 2026-12-20T20:42:49Z  
 **API site-generated UTC:** 2026-12-20 16:26 UTC  
 **Successful monitor checks:** 18/18  
 **Source verification:** API checks: 18/18; distinct site snapshots: 0/18; revised at same timestamp: 0/18; unchanged: 18/18; fresh site timestamps (<=8h): 18/18; stale site timestamps: 0/18  
@@ -70,4 +70,4 @@ KP Gained and KP Lost are in millions (M). DPS, SPS and TPS are per-second rates
 **Largest dataset:** Qin Shi Huang / Zhuge Liang (2,312,312 reports). **Smallest dataset:** Hermann / Ashurbanipal (2,620 reports; interpret cautiously).
 **Distinct-snapshot changes:** Qin Shi Huang / Cleopatra VII Prime -0.68 pp; Qin Shi Huang / Yi Seong-Gye -0.24 pp; Hermann / Cleopatra VII Prime -1.84 pp; Qin Shi Huang / Zhuge Liang +0.26 pp; Cleopatra VII Prime / Alp Arslan +0.38 pp; Cleopatra VII Prime / Julius Caesar Prime +1.90 pp; Cleopatra VII Prime / Yi Seong-Gye -0.26 pp; Alp Arslan / Cleopatra VII Prime +0.41 pp; Cleopatra VII Prime / Hermann -2.82 pp; Cleopatra VII Prime / Zhuge Liang +0.51 pp; Alp Arslan / Zhuge Liang -1.07 pp; Hermann / Alp Arslan -0.54 pp; Hermann / Zhuge Liang -0.80 pp; Alp Arslan / Yi Seong-Gye +0.01 pp; Alp Arslan / Hermann +0.52 pp; Zhuge Liang / Hermann -0.05 pp; Hermann / Ashurbanipal -0.25 pp; Zhuge Liang / Philip II +0.29 pp.
 
-**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-20T20:39:12Z · API generated: 2026-12-20 16:26 UTC · Retrievals: 18/18 · Fresh site data: 18/18 · Stale source: 0/18 · Historical data preserved; no 1-year baselines.
+**Source / monitor status:** [trades_archer.json](data/trades_archer.json) · [REPORT_ARCHER.md](REPORT_ARCHER.md) · Workflow checked: 2026-12-20T20:42:49Z · API generated: 2026-12-20 16:26 UTC · Retrievals: 18/18 · Fresh site data: 18/18 · Stale source: 0/18 · Historical data preserved; no 1-year baselines.

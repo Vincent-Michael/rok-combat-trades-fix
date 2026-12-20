@@ -643,7 +643,7 @@
       },
       "drastcScore": 6.51,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "621-596": {
       "generatedAtMs": 1797783984699,
@@ -956,7 +956,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "621-185": {
       "generatedAtMs": 1797783984699,
@@ -1670,7 +1670,7 @@
       },
       "drastcScore": 7.11,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-621": {
       "generatedAtMs": 1797783984699,
@@ -2384,7 +2384,7 @@
       },
       "drastcScore": 8.19,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-596": {
       "generatedAtMs": 1797783984699,
@@ -2965,7 +2965,7 @@
       },
       "drastcScore": 7.91,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "545-185": {
       "generatedAtMs": 1797783984699,
@@ -3679,7 +3679,7 @@
       },
       "drastcScore": 6.88,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-545": {
       "generatedAtMs": 1797783984699,
@@ -4393,7 +4393,7 @@
       },
       "drastcScore": 7.44,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "545-621": {
       "generatedAtMs": 1797783984699,
@@ -5016,7 +5016,7 @@
       },
       "drastcScore": 6.78,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-185": {
       "generatedAtMs": 1797783984699,
@@ -5730,7 +5730,7 @@
       },
       "drastcScore": 7.94,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-616": {
       "generatedAtMs": 1797783984699,
@@ -6414,7 +6414,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "545-616": {
       "generatedAtMs": 1797783984699,
@@ -7002,7 +7002,7 @@
       },
       "drastcScore": 6.52,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "545-596": {
       "generatedAtMs": 1797783984699,
@@ -7525,7 +7525,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-194": {
       "generatedAtMs": 1797783984699,
@@ -8239,7 +8239,7 @@
       },
       "drastcScore": 6.9,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "10-621": {
       "generatedAtMs": 1797783984699,
@@ -8755,7 +8755,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "595-623": {
       "generatedAtMs": 1797783984699,
@@ -9406,7 +9406,7 @@
       },
       "drastcScore": 8.29,
       "drastcWindow": "1y/openField",
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "621-623": {
       "generatedAtMs": 1797783984699,
@@ -9782,7 +9782,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     },
     "545-623": {
       "generatedAtMs": 1797783984699,
@@ -10298,7 +10298,7 @@
           }
         }
       },
-      "checkedAtUTC": "2026-12-20T20:38:14Z"
+      "checkedAtUTC": "2026-12-20T20:41:45Z"
     }
   },
   "history": [
@@ -300214,14 +300214,14 @@
       "checkedAtUTC": "2026-12-20T20:38:14Z"
     }
   ],
-  "lastCheckedAtUTC": "2026-12-20T20:38:14Z",
+  "lastCheckedAtUTC": "2026-12-20T20:41:45Z",
   "lastRunSuccessCount": 17,
   "lastErrors": {},
   "resetNote": "Manual reset requested; the next successful 7-day/Open field API run starts a new comparison baseline.",
   "lastRunFreshCount": 17,
   "lastRunStaleCount": 0,
-  "lastRunNewCount": 1,
-  "lastRunUnchangedCount": 16,
+  "lastRunNewCount": 0,
+  "lastRunUnchangedCount": 17,
   "lastRunFailureCount": 0,
   "lastWarnings": {
     "10-621": "Site-generated snapshot UNCHANGED; within 8h",
@@ -300239,7 +300239,8 @@
     "595-616": "Site-generated snapshot UNCHANGED; within 8h",
     "545-616": "Site-generated snapshot UNCHANGED; within 8h",
     "595-623": "Site-generated snapshot UNCHANGED; within 8h",
-    "621-623": "Site-generated snapshot UNCHANGED; within 8h"
+    "621-623": "Site-generated snapshot UNCHANGED; within 8h",
+    "545-623": "Site-generated snapshot UNCHANGED; within 8h"
   },
   "lastRunStatuses": {
     "10-621": "unchanged",
@@ -300258,7 +300259,7 @@
     "545-616": "unchanged",
     "595-623": "unchanged",
     "621-623": "unchanged",
-    "545-623": "new"
+    "545-623": "unchanged"
   },
   "lastRunRevisedCount": 0
 }
