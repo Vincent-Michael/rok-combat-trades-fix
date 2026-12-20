@@ -1,6 +1,6 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-20T20:40:39Z
+Checked: 2026-12-20T20:44:23Z
 Source range: 1m / Open Field
 
 Successful retrievals: 18/18

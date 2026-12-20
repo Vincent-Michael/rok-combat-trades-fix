@@ -1,9 +1,9 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-20T20:40:10Z
+Checked: 2026-12-20T20:43:51Z
 Source range: 1m / Open Field
 
-Successful retrievals: 18/18
+Successful retrievals: 19/19
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
@@ -25,3 +25,4 @@ Successful retrievals: 18/18
 | Ivan IV / Julius Caesar Prime | 195.0414% | 40863 | unchanged |
 | Arthur Pendragon / Julius Caesar Prime | 130.1436% | 75141 | unchanged |
 | William Marshal / Julius Caesar Prime | 42.1544% | 6255 | unchanged |
+| Attila / Julius Caesar Prime | 110.3888% | 9946 | new |
