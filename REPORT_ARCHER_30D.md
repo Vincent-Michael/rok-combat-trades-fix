@@ -1,27 +1,27 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-20T20:44:23Z
+Checked: 2026-12-21T01:33:11Z
 Source range: 1m / Open Field
 
 Successful retrievals: 18/18
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Qin Shi Huang / Yi Seong-Gye | 139.742% | 6728025 | unchanged |
-| Qin Shi Huang / Zhuge Liang | 118.9544% | 8071788 | unchanged |
-| Alp Arslan / Zhuge Liang | 60.8787% | 284559 | unchanged |
-| Alp Arslan / Yi Seong-Gye | 61.7746% | 74044 | unchanged |
-| Alp Arslan / Hermann | 57.2479% | 698540 | unchanged |
-| Hermann / Zhuge Liang | 60.1435% | 330869 | unchanged |
-| Hermann / Ashurbanipal | 51.5914% | 48088 | unchanged |
-| Hermann / Alp Arslan | 64.5418% | 513025 | unchanged |
-| Zhuge Liang / Hermann | 48.7737% | 254549 | unchanged |
-| Zhuge Liang / Philip II | 52.4326% | 191318 | unchanged |
-| Cleopatra VII Prime / Alp Arslan | 109.9521% | 370030 | unchanged |
-| Alp Arslan / Cleopatra VII Prime | 96.7323% | 36370 | unchanged |
-| Cleopatra VII Prime / Julius Caesar Prime | 193.5202% | 9849 | unchanged |
-| Cleopatra VII Prime / Zhuge Liang | 97.7878% | 94988 | unchanged |
-| Cleopatra VII Prime / Yi Seong-Gye | 104.9046% | 87586 | unchanged |
-| Qin Shi Huang / Cleopatra VII Prime | 187.7846% | 389241 | unchanged |
-| Hermann / Cleopatra VII Prime | 129.3261% | 29069 | unchanged |
-| Cleopatra VII Prime / Hermann | 102.3956% | 60657 | unchanged |
+| Qin Shi Huang / Yi Seong-Gye | 138.7796% | 6042577 | new |
+| Qin Shi Huang / Zhuge Liang | 117.5759% | 6875997 | new |
+| Alp Arslan / Zhuge Liang | 62.2575% | 241247 | new |
+| Alp Arslan / Yi Seong-Gye | 62.0031% | 60582 | new |
+| Alp Arslan / Hermann | 56.0843% | 568088 | new |
+| Hermann / Zhuge Liang | 60.0569% | 282574 | new |
+| Hermann / Ashurbanipal | 47.2769% | 30253 | new |
+| Hermann / Alp Arslan | 63.9317% | 416631 | new |
+| Zhuge Liang / Hermann | 46.9305% | 200523 | new |
+| Zhuge Liang / Philip II | 51.9449% | 158300 | new |
+| Cleopatra VII Prime / Alp Arslan | 110.778% | 396128 | new |
+| Alp Arslan / Cleopatra VII Prime | 96.6959% | 37170 | new |
+| Cleopatra VII Prime / Julius Caesar Prime | 195.5012% | 10571 | new |
+| Cleopatra VII Prime / Zhuge Liang | 98.2631% | 100599 | new |
+| Cleopatra VII Prime / Yi Seong-Gye | 106.0195% | 97226 | new |
+| Qin Shi Huang / Cleopatra VII Prime | 187.5396% | 416129 | new |
+| Hermann / Cleopatra VII Prime | 127.4802% | 32203 | new |
+| Cleopatra VII Prime / Hermann | 100.3088% | 67058 | new |

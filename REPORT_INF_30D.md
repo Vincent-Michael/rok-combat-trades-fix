@@ -1,26 +1,26 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-20T20:43:22Z
+Checked: 2026-12-21T01:32:18Z
 Source range: 1m / Open Field
 
 Successful retrievals: 17/17
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Charles Martel / Yi Do | 124.1062% | 110950 | unchanged |
-| Yi Do / Bai Qi | 94.3377% | 231064 | unchanged |
-| Yi Do / Ivar | 83.904% | 8326 | unchanged |
-| Yi Do / Liu Che | 92.0726% | 2970797 | unchanged |
-| Sun Tzu / Yi Do | 136.4754% | 3537314 | unchanged |
-| Sun Tzu / Ivar | 119.6036% | 908452 | unchanged |
-| Bai Qi / Ivar | 62.4859% | 119596 | unchanged |
-| Sun Tzu / William Wallace | 87.9483% | 711436 | unchanged |
-| Bai Qi / Liu Che | 76.0312% | 2682172 | unchanged |
-| Sun Tzu / Bai Qi | 101.2461% | 4905155 | unchanged |
-| Bai Qi / Yi Do | 101.3831% | 278404 | unchanged |
-| Sun Tzu / Liu Che | 96.8366% | 1298274 | unchanged |
-| Sun Tzu / Vercingetorix | 68.8879% | 62587 | unchanged |
-| Bai Qi / Vercingetorix | 61.7101% | 158854 | unchanged |
-| Sun Tzu / Julius Caesar Prime | 125.4019% | 72295 | unchanged |
-| Yi Do / Julius Caesar Prime | 119.6512% | 25616 | unchanged |
-| Bai Qi / Julius Caesar Prime | 107.0403% | 42649 | unchanged |
+| Charles Martel / Yi Do | 124.3281% | 109237 | new |
+| Yi Do / Bai Qi | 93.5039% | 203258 | new |
+| Yi Do / Ivar | 85.9085% | 7325 | new |
+| Yi Do / Liu Che | 91.642% | 2510113 | new |
+| Sun Tzu / Yi Do | 135.4134% | 3223879 | new |
+| Sun Tzu / Ivar | 120.9245% | 789503 | new |
+| Bai Qi / Ivar | 63.6729% | 97080 | new |
+| Sun Tzu / William Wallace | 88.2893% | 573327 | new |
+| Bai Qi / Liu Che | 75.2664% | 2319525 | new |
+| Sun Tzu / Bai Qi | 100.4293% | 4242917 | new |
+| Bai Qi / Yi Do | 102.2131% | 248520 | new |
+| Sun Tzu / Liu Che | 97.2634% | 1141492 | new |
+| Sun Tzu / Vercingetorix | 70.7364% | 56614 | new |
+| Bai Qi / Vercingetorix | 61.6025% | 142271 | new |
+| Sun Tzu / Julius Caesar Prime | 125.2668% | 74187 | new |
+| Yi Do / Julius Caesar Prime | 119.465% | 25941 | new |
+| Bai Qi / Julius Caesar Prime | 106.9352% | 43822 | new |
