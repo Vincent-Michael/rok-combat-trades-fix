@@ -1,26 +1,26 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-21T01:32:18Z
+Checked: 2026-12-21T09:32:33Z
 Source range: 1m / Open Field
 
 Successful retrievals: 17/17
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Charles Martel / Yi Do | 124.3281% | 109237 | new |
-| Yi Do / Bai Qi | 93.5039% | 203258 | new |
+| Charles Martel / Yi Do | 124.8358% | 110082 | new |
+| Yi Do / Bai Qi | 93.4295% | 203392 | new |
 | Yi Do / Ivar | 85.9085% | 7325 | new |
-| Yi Do / Liu Che | 91.642% | 2510113 | new |
-| Sun Tzu / Yi Do | 135.4134% | 3223879 | new |
-| Sun Tzu / Ivar | 120.9245% | 789503 | new |
-| Bai Qi / Ivar | 63.6729% | 97080 | new |
-| Sun Tzu / William Wallace | 88.2893% | 573327 | new |
-| Bai Qi / Liu Che | 75.2664% | 2319525 | new |
-| Sun Tzu / Bai Qi | 100.4293% | 4242917 | new |
-| Bai Qi / Yi Do | 102.2131% | 248520 | new |
-| Sun Tzu / Liu Che | 97.2634% | 1141492 | new |
-| Sun Tzu / Vercingetorix | 70.7364% | 56614 | new |
-| Bai Qi / Vercingetorix | 61.6025% | 142271 | new |
-| Sun Tzu / Julius Caesar Prime | 125.2668% | 74187 | new |
-| Yi Do / Julius Caesar Prime | 119.465% | 25941 | new |
-| Bai Qi / Julius Caesar Prime | 106.9352% | 43822 | new |
+| Yi Do / Liu Che | 91.6269% | 2518599 | new |
+| Sun Tzu / Yi Do | 135.4474% | 3242803 | new |
+| Sun Tzu / Ivar | 120.7576% | 792944 | new |
+| Bai Qi / Ivar | 64.0035% | 97543 | new |
+| Sun Tzu / William Wallace | 88.1578% | 574997 | new |
+| Bai Qi / Liu Che | 75.1424% | 2331027 | new |
+| Sun Tzu / Bai Qi | 100.3444% | 4259654 | new |
+| Bai Qi / Yi Do | 102.6932% | 250366 | new |
+| Sun Tzu / Liu Che | 97.5778% | 1146905 | new |
+| Sun Tzu / Vercingetorix | 70.6237% | 56651 | new |
+| Bai Qi / Vercingetorix | 61.5521% | 142474 | new |
+| Sun Tzu / Julius Caesar Prime | 125.0614% | 74756 | new |
+| Yi Do / Julius Caesar Prime | 120.6474% | 26998 | new |
+| Bai Qi / Julius Caesar Prime | 107.1261% | 45049 | new |
