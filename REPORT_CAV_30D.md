@@ -1,28 +1,28 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-27T17:32:41Z
+Checked: 2026-12-28T01:32:57Z
 Source range: 1m / Open Field
 
 Successful retrievals: 19/19
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Ivan IV / William Marshal | 137.8748% | 620933 | new |
-| Ivan IV / Achilles | 117.5969% | 1679516 | new |
-| Attila / Achilles | 93.3508% | 209721 | new |
-| Ivan IV / Vercingetorix | 73.5226% | 9168 | new |
-| Arthur Pendragon / Ivan IV | 111.5165% | 2724145 | new |
-| Arthur Pendragon / Achilles | 80.7706% | 883416 | new |
-| Arthur Pendragon / Gang Gamchan | 44.3984% | 68783 | new |
-| Arthur Pendragon / Hector | 72.7042% | 225945 | new |
-| Arthur Pendragon / Vercingetorix | 58.6319% | 142009 | new |
-| Achilles / Gang Gamchan | 78.819% | 1263029 | new |
-| Achilles / Vercingetorix | 81.8164% | 70762 | new |
-| Achilles / William Marshal | 97.5531% | 194149 | new |
-| William Marshal / Achilles | 110.1301% | 151134 | new |
-| William Marshal / Ivan IV | 159.7964% | 219431 | new |
-| Achilles / Julius Caesar Prime | 128.7575% | 261215 | new |
-| Ivan IV / Julius Caesar Prime | 206.3374% | 50466 | new |
-| Arthur Pendragon / Julius Caesar Prime | 128.7385% | 82096 | new |
+| Ivan IV / William Marshal | 137.3655% | 584256 | new |
+| Ivan IV / Achilles | 117.4106% | 1531164 | new |
+| Attila / Achilles | 94.4368% | 188205 | new |
+| Ivan IV / Vercingetorix | 75.8291% | 8340 | new |
+| Arthur Pendragon / Ivan IV | 110.1292% | 2426411 | new |
+| Arthur Pendragon / Achilles | 81.6983% | 797708 | new |
+| Arthur Pendragon / Gang Gamchan | 43.4851% | 62221 | new |
+| Arthur Pendragon / Hector | 73.0208% | 201051 | new |
+| Arthur Pendragon / Vercingetorix | 58.8593% | 135266 | new |
+| Achilles / Gang Gamchan | 78.5007% | 1094849 | new |
+| Achilles / Vercingetorix | 81.852% | 66569 | new |
+| Achilles / William Marshal | 97.1542% | 177191 | new |
+| William Marshal / Achilles | 109.2427% | 142687 | new |
+| William Marshal / Ivan IV | 162.2831% | 205492 | new |
+| Achilles / Julius Caesar Prime | 128.8084% | 261469 | new |
+| Ivan IV / Julius Caesar Prime | 206.7972% | 50628 | new |
+| Arthur Pendragon / Julius Caesar Prime | 128.7383% | 82133 | new |
 | William Marshal / Julius Caesar Prime | 43.1272% | 6399 | new |
 | Attila / Julius Caesar Prime | 114.2826% | 10904 | new |
