@@ -1,27 +1,27 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-28T17:33:14Z
+Checked: 2026-12-29T01:33:44Z
 Source range: 1m / Open Field
 
 Successful retrievals: 18/18
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Qin Shi Huang / Yi Seong-Gye | 133.0534% | 3686462 | new |
-| Qin Shi Huang / Zhuge Liang | 114.6951% | 4370444 | new |
-| Alp Arslan / Zhuge Liang | 65.8261% | 75006 | new |
-| Alp Arslan / Yi Seong-Gye | 62.9514% | 20869 | new |
-| Alp Arslan / Hermann | 52.7232% | 228223 | new |
-| Hermann / Zhuge Liang | 59.299% | 131250 | new |
-| Hermann / Ashurbanipal | 46.5641% | 4836 | new |
-| Hermann / Alp Arslan | 62.7814% | 88737 | new |
-| Zhuge Liang / Hermann | 44.8691% | 109520 | new |
-| Zhuge Liang / Philip II | 49.9993% | 52872 | new |
-| Cleopatra VII Prime / Alp Arslan | 112.1727% | 427183 | new |
-| Alp Arslan / Cleopatra VII Prime | 95.3034% | 38420 | new |
+| Qin Shi Huang / Yi Seong-Gye | 131.958% | 3468926 | new |
+| Qin Shi Huang / Zhuge Liang | 114.3497% | 4092798 | new |
+| Alp Arslan / Zhuge Liang | 66.362% | 69286 | new |
+| Alp Arslan / Yi Seong-Gye | 55.1689% | 17893 | new |
+| Alp Arslan / Hermann | 51.3548% | 201924 | new |
+| Hermann / Zhuge Liang | 59.344% | 123553 | new |
+| Hermann / Ashurbanipal | 46.7302% | 4722 | new |
+| Hermann / Alp Arslan | 62.6682% | 80368 | new |
+| Zhuge Liang / Hermann | 44.7397% | 99748 | new |
+| Zhuge Liang / Philip II | 49.816% | 45654 | new |
+| Cleopatra VII Prime / Alp Arslan | 112.1719% | 427197 | new |
+| Alp Arslan / Cleopatra VII Prime | 95.3015% | 38445 | new |
 | Cleopatra VII Prime / Julius Caesar Prime | 200.2517% | 14301 | new |
-| Cleopatra VII Prime / Zhuge Liang | 96.7862% | 114376 | new |
-| Cleopatra VII Prime / Yi Seong-Gye | 111.5748% | 107634 | new |
-| Qin Shi Huang / Cleopatra VII Prime | 185.5354% | 466182 | new |
+| Cleopatra VII Prime / Zhuge Liang | 96.7838% | 114377 | new |
+| Cleopatra VII Prime / Yi Seong-Gye | 111.5476% | 107676 | new |
+| Qin Shi Huang / Cleopatra VII Prime | 185.517% | 466200 | new |
 | Hermann / Cleopatra VII Prime | 125.1187% | 39352 | new |
 | Cleopatra VII Prime / Hermann | 99.6492% | 71024 | new |
