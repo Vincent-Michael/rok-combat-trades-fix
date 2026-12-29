@@ -1,14 +1,14 @@
 # RoK Combat Lab — 30 Days / Open Field
 
-Checked: 2026-12-29T01:33:44Z
+Checked: 2026-12-29T09:33:22Z
 Source range: 1m / Open Field
 
 Successful retrievals: 18/18
 
 | Pairing | Trade | Battles | Status |
 |---|---:|---:|---|
-| Qin Shi Huang / Yi Seong-Gye | 131.958% | 3468926 | new |
-| Qin Shi Huang / Zhuge Liang | 114.3497% | 4092798 | new |
+| Qin Shi Huang / Yi Seong-Gye | 131.9575% | 3468931 | new |
+| Qin Shi Huang / Zhuge Liang | 114.3492% | 4092808 | new |
 | Alp Arslan / Zhuge Liang | 66.362% | 69286 | new |
 | Alp Arslan / Yi Seong-Gye | 55.1689% | 17893 | new |
 | Alp Arslan / Hermann | 51.3548% | 201924 | new |
@@ -22,6 +22,6 @@ Successful retrievals: 18/18
 | Cleopatra VII Prime / Julius Caesar Prime | 200.2517% | 14301 | new |
 | Cleopatra VII Prime / Zhuge Liang | 96.7838% | 114377 | new |
 | Cleopatra VII Prime / Yi Seong-Gye | 111.5476% | 107676 | new |
-| Qin Shi Huang / Cleopatra VII Prime | 185.517% | 466200 | new |
+| Qin Shi Huang / Cleopatra VII Prime | 185.5021% | 466202 | new |
 | Hermann / Cleopatra VII Prime | 125.1187% | 39352 | new |
 | Cleopatra VII Prime / Hermann | 99.6492% | 71024 | new |
